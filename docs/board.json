@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 14:39 UTC",
+ "generated": "2026-11-28 15:10 UTC",
  "rows": [
   {
    "group": "team",
@@ -4235,14 +4235,14 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/209",
    "owner": "allanclempe",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "50e6bf5744aede304da2c3d1ccabd90a3d28290c",
+   "sha": "1be7a41e438e8be795a89248fa3844f80fc2ecb1",
    "evidence": "",
    "waiting": "Waiting on allanclempe to mark it ready",
    "act": false,
