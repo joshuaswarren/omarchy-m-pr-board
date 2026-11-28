@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 21:39 UTC",
+ "generated": "2026-11-28 22:53 UTC",
  "rows": [
   {
    "group": "team",
@@ -3740,10 +3740,10 @@
    "can_merge": true,
    "sha": "8ace74893d590e33f8c3ab3905f7970a693231f0",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-24"
+   "updated": "2026-11-28"
   },
   {
    "group": "contributor",
@@ -4266,7 +4266,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "1be7a41e438e8be795a89248fa3844f80fc2ecb1",
+   "sha": "48ad4d7a98bdc578838f5dcc5631595014d043de",
    "evidence": "",
    "waiting": "Waiting on allanclempe to mark it ready",
    "act": false,
