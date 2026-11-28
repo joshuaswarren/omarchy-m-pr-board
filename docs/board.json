@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 21:16 UTC",
+ "generated": "2026-11-28 21:39 UTC",
  "rows": [
   {
    "group": "team",
@@ -1260,7 +1260,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "failing: pr-text / pr-text",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Failing check",
