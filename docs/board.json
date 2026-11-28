@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 15:22 UTC",
+ "generated": "2026-11-28 15:42 UTC",
  "rows": [
   {
    "group": "team",
@@ -4583,7 +4583,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-26"
+   "updated": "2026-11-28"
   },
   {
    "group": "other",
