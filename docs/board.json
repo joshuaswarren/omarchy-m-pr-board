@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 16:41 UTC",
+ "generated": "2026-11-28 17:11 UTC",
  "rows": [
   {
    "group": "team",
@@ -595,6 +595,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "52a52475333683c422ee67caa6a8cabf0bfcfe3e",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-28"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 269,
+   "draft": false,
+   "state": "needs review",
+   "title": "image-builder: retire the J700 audio package builder",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/269",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "b82873123542a3365247034198ef7dccbecb1b20",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
    "act": true,
@@ -1391,7 +1415,7 @@
    "waiting": "Waiting on joshuaswarren to fix the failing check: ci / host tests (tools), ci / commits, ci / compile, ci / package, ci / KUnit, ci / result",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-22"
+   "updated": "2026-11-28"
   },
   {
    "group": "team",
@@ -6587,7 +6611,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/224",
    "owner": "jgoyvaerts",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "failing: macOS checks",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
