@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 17:06 UTC",
+ "generated": "2026-11-29 19:10 UTC",
  "rows": [
   {
    "group": "team",
@@ -826,7 +826,7 @@
    "title": ".github: add a pull request template that asks what was booted",
    "url": "https://github.com/omacom/linux-aurora/pull/471",
    "owner": "malik-na",
-   "merge": "mergeable",
+   "merge": "unknown",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
@@ -4690,7 +4690,7 @@
    "title": "soc: apple: sep: extend idle verification within a fixed deadline",
    "url": "https://github.com/omacom/linux-aurora/pull/252",
    "owner": "mmdisbrow",
-   "merge": "mergeable",
+   "merge": "unknown",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
@@ -5122,7 +5122,7 @@
    "title": "rust: drm: gpuvm: lock a shared reservation once in exec_lock()",
    "url": "https://github.com/omacom/linux-aurora/pull/438",
    "owner": "edimoldovan",
-   "merge": "mergeable",
+   "merge": "unknown",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
