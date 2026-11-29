@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 23:40 UTC",
+ "generated": "2026-11-29 00:10 UTC",
  "rows": [
   {
    "group": "team",
@@ -3507,6 +3507,30 @@
   },
   {
    "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 209,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "First boot enables greetd's login screen since omarchy#20404 replaced SDDM",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/209",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "48ad4d7a98bdc578838f5dcc5631595014d043de",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-28"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 127,
    "draft": false,
@@ -3936,30 +3960,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-10-28"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 209,
-   "draft": false,
-   "state": "waiting",
-   "title": "First boot enables greetd's login screen since omarchy#20404 replaced SDDM",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/209",
-   "owner": "allanclempe",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "48ad4d7a98bdc578838f5dcc5631595014d043de",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-11-28"
   },
   {
    "group": "contributor",
