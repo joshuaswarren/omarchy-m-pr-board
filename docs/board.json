@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 06:32 UTC",
+ "generated": "2026-11-29 07:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -504,6 +504,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-28"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 214,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Wait for snd-soc-macaudio before starting speakersafetyd",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/214",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "31e6b93275f34f5c3c8de9abfb112fdd57bfec64",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-29"
   },
   {
    "group": "team",
