@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 03:09 UTC",
+ "generated": "2026-11-29 03:25 UTC",
  "rows": [
   {
    "group": "team",
@@ -888,6 +888,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-14"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 538,
+   "draft": false,
+   "state": "needs review",
+   "title": "CODEOWNERS: replace chriskearney with malik-na",
+   "url": "https://github.com/omacom/linux-aurora/pull/538",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "4fdea834c16ee36cc6671b5038c8ae92d53a2f22",
+   "evidence": "",
+   "waiting": "Waiting on scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-29"
   },
   {
    "group": "team",
