@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 08:07 UTC",
+ "generated": "2026-11-29 08:26 UTC",
  "rows": [
   {
    "group": "team",
@@ -240,6 +240,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-28"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 539,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry.toml: carry #3605, #3606, #3607, #3608 (M2 Max / 4.6 RC kernel fixes)",
+   "url": "https://github.com/omacom/linux-aurora/pull/539",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "bf4b11c99d1eba35a5f5639bdd7a5b55dd68338d",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-29"
   },
   {
    "group": "team",
@@ -2016,30 +2040,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-23"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 539,
-   "draft": false,
-   "state": "waiting",
-   "title": "carry.toml: carry #3605, #3606, #3607, #3608 (M2 Max / 4.6 RC kernel fixes)",
-   "url": "https://github.com/omacom/linux-aurora/pull/539",
-   "owner": "maralcbr",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "bf4b11c99d1eba35a5f5639bdd7a5b55dd68338d",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-11-29"
   },
   {
    "group": "team",
