@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 01:23 UTC",
+ "generated": "2026-11-29 01:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -6720,6 +6720,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-06"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 256,
+   "draft": true,
+   "state": "held",
+   "title": "installer: reflect model refusals in the support badge",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/256",
+   "owner": "johnturek",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "21a7d1856c82c1049298a4f5a48b52286c715775",
+   "evidence": "",
+   "waiting": "Waiting on johnturek to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-11-29"
   },
   {
    "group": "other",
