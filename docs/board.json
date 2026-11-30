@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 11:36 UTC",
+ "generated": "2026-11-30 12:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -501,6 +501,30 @@
    "sha": "614810f6c15d3971e50a864a23be6ca7574d16c1",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-30"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 196,
+   "draft": false,
+   "state": "needs review",
+   "title": "Pin installer Aura to 1.0.0b17",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/196",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "66dca5c1db7e05b2fb7b98633ed67f2656afb4fd",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-30"
@@ -2112,30 +2136,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-26"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 196,
-   "draft": true,
-   "state": "held",
-   "title": "Pin installer Aura to 1.0.0b17",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/196",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Draft",
-   "blocker": "Draft",
-   "can_merge": false,
-   "sha": "66dca5c1db7e05b2fb7b98633ed67f2656afb4fd",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to mark it ready",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-11-30"
   },
   {
    "group": "team",
