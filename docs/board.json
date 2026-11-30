@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 10:24 UTC",
+ "generated": "2026-11-30 10:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -2723,7 +2723,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/258",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -3552,6 +3552,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-17"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 259,
+   "draft": false,
+   "state": "needs review",
+   "title": "Pin app 2.3.17 in the release pipeline",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/259",
+   "owner": "github-actions",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "7243e29ae5ed21d413b98b480d589e401824c944",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-30"
   },
   {
    "group": "contributor",
