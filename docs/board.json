@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 00:05 UTC",
+ "generated": "2026-11-30 00:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -144,30 +144,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-10-31"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 506,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "soc: apple: sep: xart_guard_pin on the M1 Air: hold the window through the first activation, pin up to three lockers (builds on #486)",
-   "url": "https://github.com/omacom/linux-aurora/pull/506",
-   "owner": "malik-na",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "56b08faee168cfce4e35ea5fba0f6c0375a5bb47",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-11-27"
   },
   {
    "group": "team",
@@ -1200,54 +1176,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-10-31"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 340,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "drm/asahi: g15: admit a third J516C GPU firmware TEXT (125f0497)",
-   "url": "https://github.com/omacom/linux-aurora/pull/340",
-   "owner": "malik-na",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "b33057c8536c4c1016cec4e5c73aff81adb7d268",
-   "evidence": "",
-   "waiting": "Waiting on malik-na to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-11-16"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 362,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "Merge Linux v7.2.15 into integration/aurora (with perf mmap accounting test)",
-   "url": "https://github.com/omacom/linux-aurora/pull/362",
-   "owner": "malik-na",
-   "merge": "mergeable",
-   "checks": "failing: ci / CI self-test, ci / result",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: ci / CI self-test, ci / result",
-   "can_merge": false,
-   "sha": "e8208db10fe9f8ff7c78c68472c40959ea3916ea",
-   "evidence": "",
-   "waiting": "Waiting on malik-na to fix the failing check: ci / CI self-test, ci / result",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-11-05"
   },
   {
    "group": "team",
@@ -3983,7 +3911,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-27"
+   "updated": "2026-11-30"
   },
   {
    "group": "other",
@@ -4556,10 +4484,10 @@
    "can_merge": true,
    "sha": "d52a4b9a7930418c9533f88a33198b686a680c6e",
    "evidence": "",
-   "waiting": "Waiting on malik-na, maralcbr and scottjones to merge",
+   "waiting": "Waiting on malik-na and maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "group": "other",
