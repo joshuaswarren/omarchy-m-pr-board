@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 17:06 UTC",
+ "generated": "2026-11-30 17:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -2634,7 +2634,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "4883146b013b993d9b450be1611a1c096a960b98",
+   "sha": "b98e71ad86ca4d7dac1a0e408452dba92a2b1d8e",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
@@ -5808,6 +5808,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-17"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 545,
+   "draft": false,
+   "state": "needs review",
+   "title": "Magic Keyboard with Touch ID: USB and Bluetooth support (hid-apple-ta, HIDP, SEP stac/sbio)",
+   "url": "https://github.com/omacom/linux-aurora/pull/545",
+   "owner": "maxberggren",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "c9cddaa46b2b84bc71faf0723ca07ff2ccb7d2c0",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr, malik-na and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-30"
   },
   {
    "group": "other",
