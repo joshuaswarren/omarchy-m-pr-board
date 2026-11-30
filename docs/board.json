@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 12:29 UTC",
+ "generated": "2026-11-30 12:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -3309,6 +3309,30 @@
    "sha": "358e695df82d637080d801867eaf717a0fbbe947",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-11-30"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 277,
+   "draft": false,
+   "state": "needs review",
+   "title": "ci: bundle the three Debian profiles in native-installer-dmg.yml",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/277",
+   "owner": "sithglan",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "16d24d7d249c4893dcf21a7b43025887d2688d6b",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide and DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-30"
