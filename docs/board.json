@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 03:39 UTC",
+ "generated": "2026-11-30 04:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -3394,7 +3394,7 @@
    "title": "pmdomain: apple: pmp-report: hold a wakeup-path consumer's request through sleep",
    "url": "https://github.com/omacom/linux-aurora/pull/401",
    "owner": "briantoll",
-   "merge": "unknown",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
@@ -3562,7 +3562,7 @@
    "title": "media: apple: avd: av1: do not index reference_frame_ts with ref_frame_idx -1",
    "url": "https://github.com/omacom/linux-aurora/pull/260",
    "owner": "samucarre",
-   "merge": "unknown",
+   "merge": "mergeable",
    "checks": "failing: ci / host tests (tools), ci / result",
    "approvals": "approved by 1",
    "maclab": "not run",
@@ -5170,7 +5170,7 @@
    "title": "t6022-j475d: enable die-0 dcpext2/3, five displays on the M2 Ultra Mac Studio",
    "url": "https://github.com/omacom/linux-aurora/pull/467",
    "owner": "jcrowthe",
-   "merge": "unknown",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
@@ -6274,7 +6274,7 @@
    "title": "soc: apple: sep: Let a cold-boot Mac's owner pin the one shared xART locker",
    "url": "https://github.com/omacom/linux-aurora/pull/486",
    "owner": "poulguoskov",
-   "merge": "unknown",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
