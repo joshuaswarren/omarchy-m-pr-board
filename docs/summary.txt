@@ -2,6 +2,6 @@
 Can merge now: maclab 69, 70; linux-aurora 232, 245, 271, 277, 529, 532; mesa 6, 18, 21, 22, and 48 more.
 Needs review (88): silicon-aurora-installer 188, 196, 263, 276, 278, 279, 280, 281, 282, 283; linux-aurora 110, 155, and 76 more.
 Branch rules (6): linux-aurora 257, 481, 488, 489, 490, 491.
-Waiting on the author or a run: Draft 75, Merge conflicts 38, Changes requested 10, Failing check 8.
+Waiting on the author or a run: Draft 74, Merge conflicts 39, Changes requested 10, Failing check 8.
 Team 137, existing contributors 33, everyone else 115.
 Each PR and what it needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
