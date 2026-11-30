@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 19:05 UTC",
+ "generated": "2026-11-30 19:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -2647,7 +2647,7 @@
    "number": 285,
    "draft": true,
    "state": "held",
-   "title": "Read full macOS installers for a Custom stub (part 1)",
+   "title": "Custom macOS stub from Apple's catalog; warn before block",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/285",
    "owner": "RyanTheTide",
    "merge": "mergeable",
