@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 09:30 UTC",
+ "generated": "2026-11-30 10:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -2663,7 +2663,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-22"
+   "updated": "2026-11-30"
   },
   {
    "group": "team",
@@ -2712,6 +2712,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 258,
+   "draft": true,
+   "state": "held",
+   "title": "Point manual downloads at the stable catalog's installer",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/258",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "b5d7108e9046036c7d762e1403f8895bf03e423f",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-11-30"
   },
   {
    "group": "team",
@@ -2855,7 +2879,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-22"
+   "updated": "2026-11-30"
   },
   {
    "group": "team",
