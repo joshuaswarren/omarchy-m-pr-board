@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 04:05 UTC",
+ "generated": "2026-11-30 06:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -3693,6 +3693,30 @@
    "sha": "a4b2a48c5e9c9f09ec7eed2fac2755a5f8739321",
    "evidence": "",
    "waiting": "Waiting on allanclempe to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-11-30"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 222,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: auto-select 3.5 mm headphone jack on plug-in",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/222",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "358e695df82d637080d801867eaf717a0fbbe947",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-30"
