@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 14:36 UTC",
+ "generated": "2026-11-30 15:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -636,7 +636,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -660,7 +660,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -684,7 +684,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
