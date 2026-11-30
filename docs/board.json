@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 02:06 UTC",
+ "generated": "2026-11-30 02:29 UTC",
  "rows": [
   {
    "group": "team",
@@ -4506,7 +4506,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "d52a4b9a7930418c9533f88a33198b686a680c6e",
+   "sha": "060262e2b176bcecb7313d48bd5f0f9bf1e64d7a",
    "evidence": "",
    "waiting": "Waiting on malik-na and maralcbr to merge",
    "act": true,
@@ -5544,30 +5544,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-17"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
-   "number": 525,
-   "draft": false,
-   "state": "needs review",
-   "title": "soc: apple: sep: Retry T6000 sensor registration for verification and enrollment",
-   "url": "https://github.com/omacom/linux-aurora/pull/525",
-   "owner": "acrogenesis",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "f0956f34f2b03700d5e8dd36ac3c698f35777c8b",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-11-30"
   },
   {
    "group": "other",
