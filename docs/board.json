@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 08:07 UTC",
+ "generated": "2026-12-01 08:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -1317,30 +1317,6 @@
    "sha": "9ba7e197c9fa37f2f0356259cd26320f4f54bc9c",
    "evidence": "",
    "waiting": "Waiting on joshuaswarren to address the changes chriskearney, maralcbr asked for",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-01"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/mesa",
-   "number": 56,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "integration/aurora-7.3: sync aurora-wip 8a40c215dec9 and link #1465",
-   "url": "https://github.com/omacom/mesa/pull/56",
-   "owner": "maralcbr",
-   "merge": "mergeable",
-   "checks": "failing: policy",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: policy",
-   "can_merge": false,
-   "sha": "110e15c6ca7ae777254b0a46ca14b3c42aac6192",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
@@ -4367,7 +4343,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "other",
@@ -6247,7 +6223,7 @@
    "number": 227,
    "draft": false,
    "state": "needs fixes",
-   "title": "omarchy-mac: enable fullscreen HDR video at defaults on J604",
+   "title": "omarchy-mac: switch mpv default to gpu-next over OpenGL and sync untouched defaults on upgrade",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/227",
    "owner": "IronsideXXVI",
    "merge": "mergeable",
@@ -6258,7 +6234,7 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by scottjones",
    "can_merge": false,
-   "sha": "c48178cd708da739c1785230aba46bc7c26a9ba8",
+   "sha": "1a50a22eadbb3d8c325b6ebffaf5583d8ae3aa3d",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to address the changes scottjones asked for",
    "act": false,
@@ -6682,7 +6658,7 @@
    "title": "Name the 14-inch MacBook Pro M4 panel: 10-bit, Display P3",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/134",
    "owner": "IronsideXXVI",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "none",
    "approvals": "not required",
    "maclab": "",
@@ -6690,12 +6666,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "42f45035248c9ac82455962886cbce162464d354",
+   "sha": "b35544fdad24399b3327f61c80f6c7d5a0d317a0",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "other",
