@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 04:37 UTC",
+ "generated": "2026-12-01 05:08 UTC",
  "rows": [
   {
    "group": "team",
@@ -491,8 +491,8 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/188",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
+   "checks": "running",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -503,7 +503,7 @@
    "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "team",
@@ -539,8 +539,8 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/278",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
+   "checks": "running",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -551,7 +551,7 @@
    "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "team",
@@ -621,6 +621,54 @@
    "sha": "56a6ec2961eea0230a9d3061e63c43f5834fd355",
    "evidence": "",
    "waiting": "Waiting on Acelogic and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 292,
+   "draft": false,
+   "state": "needs review",
+   "title": "asahi_firmware: say this is the one home of the vendored readers",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/292",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "81f265403037811a866b27b755f2ae02c95c9551",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 293,
+   "draft": false,
+   "state": "needs review",
+   "title": "tests: drop the source-text wiring test from ReleaseChannelPreferenceTests",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/293",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "7838218b9204464ab2acdadfb486a5d75db16eb3",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-01"
@@ -1168,11 +1216,11 @@
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
-   "blocker": "Changes requested by DjDeveloperr, satchlj, aurora-silicon-review",
+   "blocker": "Changes requested by DjDeveloperr, satchlj",
    "can_merge": false,
    "sha": "5f88da7cb914b5829893a5c84c88a783d9d5506c",
    "evidence": "",
-   "waiting": "Waiting on LiamRay11 to address the changes DjDeveloperr, satchlj, aurora-silicon-review asked for",
+   "waiting": "Waiting on LiamRay11 to address the changes DjDeveloperr, satchlj asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
@@ -1188,7 +1236,7 @@
    "owner": "DjDeveloperr",
    "merge": "conflicts",
    "checks": "passing",
-   "approvals": "changes requested",
+   "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Merge conflicts",
@@ -1199,7 +1247,7 @@
    "waiting": "Waiting on DjDeveloperr to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "team",
@@ -1212,18 +1260,18 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "failing: pr-text / pr-text",
-   "approvals": "changes requested",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Changes requested",
-   "blocker": "Changes requested by aurora-silicon-review",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
    "can_merge": false,
    "sha": "a9f9e3ca45f75c05527da4d63596e30012613ebf",
    "evidence": "",
-   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-28"
+   "updated": "2026-12-01"
   },
   {
    "group": "team",
@@ -2555,8 +2603,8 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/285",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "changes requested",
+   "checks": "running",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
@@ -2567,7 +2615,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "team",
@@ -6347,19 +6395,19 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/224",
    "owner": "jgoyvaerts",
    "merge": "conflicts",
-   "checks": "failing: macOS checks",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "11985d3489b82388f64119a8dc34b09b15ad2ad1",
+   "sha": "3051afe18fc2f6a8d44e523e45c196b8e91a900d",
    "evidence": "",
    "waiting": "Waiting on jgoyvaerts to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-28"
+   "updated": "2026-12-01"
   },
   {
    "group": "other",
