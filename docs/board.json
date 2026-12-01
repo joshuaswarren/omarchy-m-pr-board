@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 15:03 UTC",
+ "generated": "2026-12-01 15:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -570,7 +570,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "4f95a35d2bdf646a3c5ad4aebddf98f0bd873914",
+   "sha": "ac4505bfb2f128f15aa170cdd7d65dccf5207290",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
    "act": true,
@@ -1149,6 +1149,30 @@
    "sha": "fcd537588e1d952faa04d08379b3b7594fcf5100",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to address the changes DjDeveloperr asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 301,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "macOS: reduce inflated staging free-space floor and AEA decode headroom",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/301",
+   "owner": "DjDeveloperr",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "cb4e71d8c7c9be362dfe2b753e38ddbd103606a4",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
