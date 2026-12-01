@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 01:36 UTC",
+ "generated": "2026-12-01 02:11 UTC",
  "rows": [
   {
    "group": "team",
@@ -3059,7 +3059,7 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/156",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "failing: Scope and architecture gates",
+   "checks": "failing: Scope and architecture gates, Package, integration and tooling suites",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
@@ -3779,7 +3779,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/259",
    "owner": "github-actions",
    "merge": "mergeable",
-   "checks": "none",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -3791,7 +3791,7 @@
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   {
    "group": "contributor",
@@ -4056,30 +4056,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-10-11"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
-   "number": 251,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "soc: apple: sep: wipe capture buffers on rejected reads",
-   "url": "https://github.com/omacom/linux-aurora/pull/251",
-   "owner": "mmdisbrow",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "9e899a87332584704a189548549ff40c5ae1e16c",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and chriskearney to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-10-29"
   },
   {
    "group": "other",
@@ -5963,7 +5939,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/229",
    "owner": "allanclempe",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -6384,6 +6360,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-23"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 251,
+   "draft": false,
+   "state": "waiting",
+   "title": "soc: apple: sep: wipe capture buffers on rejected reads",
+   "url": "https://github.com/omacom/linux-aurora/pull/251",
+   "owner": "mmdisbrow",
+   "merge": "unknown",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Mergeability unknown",
+   "blocker": "GitHub has not computed mergeability yet",
+   "can_merge": false,
+   "sha": "9e899a87332584704a189548549ff40c5ae1e16c",
+   "evidence": "",
+   "waiting": "Waiting on GitHub to compute the merge state",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-10-29"
   },
   {
    "group": "other",
