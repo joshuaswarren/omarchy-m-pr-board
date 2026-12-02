@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 23:12 UTC",
+ "generated": "2026-12-02 23:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -552,6 +552,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-29"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 243,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Boot linux-aurora with user4k=on (#46 merged with main)",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/243",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "5fcff5bead2935cceabf63ce1c89d3d511ee7ea2",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-02"
   },
   {
    "group": "team",
@@ -1987,30 +2011,6 @@
    "blocker": "Checks still running",
    "can_merge": false,
    "sha": "1464d090842beb6ae4e8045da5680d439d0f1bb0",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-02"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 243,
-   "draft": false,
-   "state": "waiting",
-   "title": "Boot linux-aurora with user4k=on (#46 merged with main)",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/243",
-   "owner": "malik-na",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "5fcff5bead2935cceabf63ce1c89d3d511ee7ea2",
    "evidence": "",
    "waiting": "Waiting on CI to finish",
    "act": false,
@@ -4535,7 +4535,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-25"
+   "updated": "2026-12-02"
   },
   {
    "group": "other",
@@ -5615,7 +5615,7 @@
    "waiting": "Waiting on maralcbr and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-24"
+   "updated": "2026-12-02"
   },
   {
    "group": "other",
