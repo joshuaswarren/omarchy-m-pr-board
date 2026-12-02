@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 15:29 UTC",
+ "generated": "2026-12-02 15:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -532,11 +532,11 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 335,
+   "number": 336,
    "draft": false,
    "state": "needs review",
-   "title": "Reset: keep the enrolled Stage 1 only when it is padded for the execute window",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/335",
+   "title": "policy: pin macOS 27.2 (26B123) stub as default for M2 (T8112) Macs",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/336",
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
@@ -546,7 +546,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "1464d090842beb6ae4e8045da5680d439d0f1bb0",
+   "sha": "b69c2946f2f8be88c9dfd4afa1a6e2375b741819",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
    "act": true,
@@ -1992,6 +1992,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 335,
+   "draft": false,
+   "state": "waiting",
+   "title": "Reset: keep the enrolled Stage 1 only when it is padded for the execute window",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/335",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "1464d090842beb6ae4e8045da5680d439d0f1bb0",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-02"
   },
   {
    "group": "team",
