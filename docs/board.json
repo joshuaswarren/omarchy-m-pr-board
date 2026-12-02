@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 21:11 UTC",
+ "generated": "2026-12-02 21:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -552,6 +552,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-29"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 243,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Boot linux-aurora with user4k=on (#46 merged with main)",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/243",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "d0902d95174a67ac116b975635c37bfa316f30e2",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-02"
   },
   {
    "group": "team",
@@ -3981,6 +4005,30 @@
    "sha": "f5065e50b12a91c9d7707d3052ec3350a878e979",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to address the changes scottjones asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-02"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 338,
+   "draft": false,
+   "state": "waiting",
+   "title": "macos: promote Debian testing out of Developer mode",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/338",
+   "owner": "sithglan",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "cace86e5373cbaffe445b5539864b1a6f50bdf6a",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-02"
