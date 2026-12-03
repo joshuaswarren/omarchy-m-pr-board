@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 23:30 UTC",
+ "generated": "2026-12-03 00:11 UTC",
  "rows": [
   {
    "group": "team",
@@ -516,7 +516,7 @@
    "owner": "themartiano",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -524,7 +524,7 @@
    "can_merge": true,
    "sha": "1719f5a9357570d8fe04117db681d97b31ec6589",
    "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-02"
@@ -575,7 +575,7 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "group": "team",
