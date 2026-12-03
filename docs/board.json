@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 01:07 UTC",
+ "generated": "2026-12-03 01:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -6059,7 +6059,7 @@
    "url": "https://github.com/omacom/linux-aurora/pull/560",
    "owner": "acrogenesis",
    "merge": "conflicts",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "not run",
    "maclab_title": "",
