@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 11:07 UTC",
+ "generated": "2026-12-03 11:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -3364,6 +3364,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 199,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac-boot: test the Limine comparison on the Aurora boot-check path",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/199",
+   "owner": "only21mil",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "e7e4792a91a446b72088ed307eabb382a48c3651",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-03"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 222,
    "draft": false,
    "state": "ready to merge",
@@ -4008,30 +4032,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-30"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 199,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac-boot: test the Limine comparison on the Aurora boot-check path",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/199",
-   "owner": "only21mil",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "fc3baac6e4ff438744f70fc9060ed274d0374f7c",
-   "evidence": "",
-   "waiting": "Waiting on only21mil to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-11-24"
   },
   {
    "group": "contributor",
