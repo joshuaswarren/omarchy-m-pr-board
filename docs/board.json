@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 02:08 UTC",
+ "generated": "2026-12-03 02:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -1272,6 +1272,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-28"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 546,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry.toml: 14\" M3 Max parity with the 16\" (display records, GPU guards)",
+   "url": "https://github.com/omacom/linux-aurora/pull/546",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "changes requested",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by scottjones",
+   "can_merge": false,
+   "sha": "dacb3519d7329ef18b7b246a20fdb38a739eb87d",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to address the changes scottjones asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-03"
   },
   {
    "group": "team",
@@ -2739,30 +2763,6 @@
   },
   {
    "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 546,
-   "draft": true,
-   "state": "held",
-   "title": "carry.toml: 14\" M3 Max parity with the 16\" (display records, GPU guards)",
-   "url": "https://github.com/omacom/linux-aurora/pull/546",
-   "owner": "maralcbr",
-   "merge": "conflicts",
-   "checks": "none",
-   "approvals": "changes requested",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Draft",
-   "blocker": "Draft",
-   "can_merge": false,
-   "sha": "f82bb3b435d78923762128ae11620ea102e14e0e",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr to mark it ready",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-01"
-  },
-  {
-   "group": "team",
    "repo": "omacom/mesa",
    "number": 7,
    "draft": true,
@@ -4175,7 +4175,7 @@
    "waiting": "Waiting on allanclempe to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-01"
+   "updated": "2026-12-03"
   },
   {
    "group": "other",
