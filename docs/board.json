@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 04:09 UTC",
+ "generated": "2026-12-03 05:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -3546,7 +3546,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "c305a554c79d0d051b29014be748db91bb8288dc",
+   "sha": "25b0dff27517b21e41d56e1199ae0252ba573a48",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
@@ -4631,7 +4631,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-13"
+   "updated": "2026-12-03"
   },
   {
    "group": "other",
@@ -4775,7 +4775,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "group": "other",
@@ -4799,7 +4799,7 @@
    "waiting": "Waiting on Acelogic and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "group": "other",
@@ -5955,6 +5955,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 272,
+   "draft": false,
+   "state": "needs review",
+   "title": "Add MacBook Pro 14-inch (M5, 2025) (apple,j704) model name",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/272",
+   "owner": "tony-nexartis",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "5a47a87b7160ddcf8c8dfaaf02e504f1c01395b3",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-03"
+  },
+  {
+   "group": "other",
    "repo": "aurora-silicon/aurora-installer",
    "number": 290,
    "draft": false,
@@ -6552,6 +6576,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-02"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 565,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry aurora-silicon/linux#4060 (Touch ID: enrol a second finger)",
+   "url": "https://github.com/omacom/linux-aurora/pull/565",
+   "owner": "e-fu",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "0dcf231cfc2bff0338176f5c919720abaf862a87",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-03"
   },
   {
    "group": "other",
