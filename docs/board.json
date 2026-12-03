@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 09:33 UTC",
+ "generated": "2026-12-03 09:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -4803,6 +4803,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 238,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Offer Touch ID on the 14-inch M4 Pro (J614s)",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/238",
+   "owner": "e-fu",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "0240bf5aa7bd34c6c6b317e4ccb0cdf3a677ee35",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-03"
+  },
+  {
+   "group": "other",
    "repo": "aurora-silicon/aurora-installer",
    "number": 289,
    "draft": false,
@@ -6600,30 +6624,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-02"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 238,
-   "draft": false,
-   "state": "waiting",
-   "title": "Offer Touch ID on the 14-inch M4 Pro (J614s)",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/238",
-   "owner": "e-fu",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "0240bf5aa7bd34c6c6b317e4ccb0cdf3a677ee35",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-03"
   },
   {
    "group": "other",
