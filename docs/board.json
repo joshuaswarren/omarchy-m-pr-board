@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 08:37 UTC",
+ "generated": "2026-12-04 09:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -3316,6 +3316,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 246,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac-boot, omarchy-mac: persist LUKS2 allow-discards and enable fstrim.timer",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/246",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "8dbe97c559f24489335f0d447ac5e383c92aa9c7",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-04"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 251,
    "draft": false,
    "state": "ready to merge",
@@ -3792,30 +3816,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-02"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 246,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac-boot, omarchy-mac: persist LUKS2 allow-discards and enable fstrim.timer",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/246",
-   "owner": "IronsideXXVI",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "25b0dff27517b21e41d56e1199ae0252ba573a48",
-   "evidence": "",
-   "waiting": "Waiting on IronsideXXVI to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-03"
   },
   {
    "group": "contributor",
