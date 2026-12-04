@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 23:38 UTC",
+ "generated": "2026-12-04 00:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -18,7 +18,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "453671530c159d123ea56a1f349b4d7e7263b635",
+   "sha": "70dfc1c318b8bf2c32ad782bb63f3ec48aecb7b3",
    "evidence": "",
    "waiting": "Waiting on Acelogic, malik-na and satchlj to merge",
    "act": true,
