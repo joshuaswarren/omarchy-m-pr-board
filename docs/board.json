@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 20:37 UTC",
+ "generated": "2026-12-04 21:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -3384,6 +3384,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-03"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 259,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: add hardware True Tone daemon using DCP panel_adaptation",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/259",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "19843204125f2fc45766157f622f36dcf74ba627",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-04"
   },
   {
    "group": "contributor",
