@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 15:24 UTC",
+ "generated": "2026-12-04 17:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -3844,6 +3844,30 @@
   {
    "group": "contributor",
    "repo": "omacom/linux-aurora",
+   "number": 574,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry aurora-silicon/linux#4030 (T8122 14.7: scanout through the external display DART)",
+   "url": "https://github.com/omacom/linux-aurora/pull/574",
+   "owner": "GehrmannSolutions",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "885b3d3520c86415acd94d30856abcb0b074be4f",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-04"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/linux-aurora",
    "number": 218,
    "draft": true,
    "state": "held",
@@ -4079,7 +4103,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-13"
+   "updated": "2026-12-04"
   },
   {
    "group": "other",
@@ -4103,7 +4127,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-13"
+   "updated": "2026-12-04"
   },
   {
    "group": "other",
@@ -4668,7 +4692,7 @@
    "owner": "tony-nexartis",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -5375,7 +5399,7 @@
    "waiting": "Waiting on maralcbr and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-13"
+   "updated": "2026-12-04"
   },
   {
    "group": "other",
@@ -5399,7 +5423,7 @@
    "waiting": "Waiting on maralcbr and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-13"
+   "updated": "2026-12-04"
   },
   {
    "group": "other",
