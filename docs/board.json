@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 00:07 UTC",
+ "generated": "2026-12-04 00:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -23,7 +23,7 @@
    "waiting": "Waiting on Acelogic, malik-na and satchlj to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   },
   {
    "group": "team",
@@ -42,12 +42,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "c92f956fea6729a42ecf80f39cd0a1316ba78d3c",
+   "sha": "9e8ada658f18619aa0eced42141ffc4719dea584",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   },
   {
    "group": "team",
