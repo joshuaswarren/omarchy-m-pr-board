@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 16:37 UTC",
+ "generated": "2026-12-05 17:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -3525,6 +3525,30 @@
    "sha": "61b653c1bd86cf6f1ba9f6aceffa7af69cc8bfe1",
    "evidence": "",
    "waiting": "Waiting on LiamRay11, malik-na and satchlj for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 362,
+   "draft": false,
+   "state": "needs review",
+   "title": "policy: pin macOS 27.2 (26B123) stub for J514s (14-inch M3 Pro)",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/362",
+   "owner": "sithglan",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "cb2262bad9c5c65982ef159162e4cedab086d636",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-05"
