@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 01:06 UTC",
+ "generated": "2026-12-05 01:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -2218,20 +2218,20 @@
    "title": "installer: record CPU and byte counts in phase logs",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/254",
    "owner": "RyanTheTide",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "cf9f8055ce24ff1c487b1e495c6265e43b4fe048",
+   "sha": "3e269b2972fcf095997d2d565ab9494bfefacff5",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-27"
+   "updated": "2026-12-05"
   },
   {
    "group": "team",
@@ -2243,19 +2243,19 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/256",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "b9eff76c35534c1af01544a21065a501bb84c9bf",
+   "sha": "5d6d0b9eba7db3764cee7448181010ebf72fd2eb",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-27"
+   "updated": "2026-12-05"
   },
   {
    "group": "team",
@@ -2267,7 +2267,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/348",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
