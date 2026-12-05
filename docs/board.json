@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 14:08 UTC",
+ "generated": "2026-12-05 14:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -2640,6 +2640,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-02"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 587,
+   "draft": true,
+   "state": "held",
+   "title": "carry: aurora-silicon/linux#2989 (Apple NVMe flush/FUA durability)",
+   "url": "https://github.com/omacom/linux-aurora/pull/587",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "1038c2de0a979a67ad943993a4764a19870d04b2",
+   "evidence": "",
+   "waiting": "Waiting on malik-na to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
   },
   {
    "group": "team",
