@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 05:23 UTC",
+ "generated": "2026-12-05 05:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -211,6 +211,30 @@
    "blocker": "None: can merge now",
    "can_merge": true,
    "sha": "57fb7bea221f5b298e807614d1b1aa70ff179951",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 579,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry: aurora-silicon/linux#4424 (G15 GPU hang recovery fixes)",
+   "url": "https://github.com/omacom/linux-aurora/pull/579",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "72c38ab0c9d7199f6d6c964dfbcc018b9bdc0fa8",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
@@ -1659,6 +1683,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 277,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "Canonicalize macOS owner username and preflight native Recovery bootstrap",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/277",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: Image builder source checks",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: Image builder source checks",
+   "can_merge": false,
+   "sha": "f2c351989492bd252729fb3fa7ed9343bc9e424f",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: Image builder source checks",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
    "number": 2,
    "draft": false,
@@ -2831,7 +2879,7 @@
    "waiting": "Waiting on themartiano to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
    "group": "team",
