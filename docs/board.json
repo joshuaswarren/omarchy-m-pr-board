@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 03:24 UTC",
+ "generated": "2026-12-05 03:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -144,30 +144,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-10-31"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 576,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "carry.toml: carry aurora-silicon/linux#4381 (G15 14.x boot-filled TEXT normalization)",
-   "url": "https://github.com/omacom/linux-aurora/pull/576",
-   "owner": "maralcbr",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "7ebdceb90ecc5d70935efad9cdc2fb994f4f0301",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-05"
   },
   {
    "group": "team",
@@ -1872,6 +1848,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 576,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry aurora-silicon/linux#4381 (G15 14.x boot-filled TEXT normalization)",
+   "url": "https://github.com/omacom/linux-aurora/pull/576",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "e5cb8b1af523693569a9457400e7b922cbbe890d",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
   },
   {
    "group": "team",
@@ -4643,7 +4643,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/341",
    "owner": "NotASithLord",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
