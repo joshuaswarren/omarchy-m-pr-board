@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 04:24 UTC",
+ "generated": "2026-12-05 04:41 UTC",
  "rows": [
   {
    "group": "team",
@@ -522,7 +522,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "89bc8eb6dae6078c01d040c233f62d9117372872",
+   "sha": "bc59cf14547b6e2e6302dc923e3b168c2f61a3c7",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
    "act": true,
@@ -1872,6 +1872,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 577,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry aurora-silicon/linux#4410 (J504 120 Hz swap timestamps)",
+   "url": "https://github.com/omacom/linux-aurora/pull/577",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "e5679435700cd8fe07277ecb8273b17b00d6ee85",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
   },
   {
    "group": "team",
