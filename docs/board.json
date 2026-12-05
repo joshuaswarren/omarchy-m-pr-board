@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 05:08 UTC",
+ "generated": "2026-12-05 05:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -187,6 +187,30 @@
    "blocker": "None: can merge now",
    "can_merge": true,
    "sha": "e5679435700cd8fe07277ecb8273b17b00d6ee85",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 578,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry: aurora-silicon/linux#2407 (t603x CPU cooling devices)",
+   "url": "https://github.com/omacom/linux-aurora/pull/578",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "57fb7bea221f5b298e807614d1b1aa70ff179951",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
