@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 23:37 UTC",
+ "generated": "2026-12-06 00:08 UTC",
  "rows": [
   {
    "group": "team",
@@ -563,7 +563,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/363",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -575,7 +575,7 @@
    "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
@@ -1440,6 +1440,54 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/mesa",
+   "number": 61,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry: add aurora-silicon/mesa#1788 (AGX3B high-byte u2f32 half-shift lowering)",
+   "url": "https://github.com/omacom/mesa/pull/61",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: policy",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy",
+   "can_merge": false,
+   "sha": "7386915b72e7f5e0d29fd3a9aebfaa4690f0132e",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/mesa",
+   "number": 62,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry: add aurora-silicon/mesa#1789 (soft-fault large bounded compute loops)",
+   "url": "https://github.com/omacom/mesa/pull/62",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: policy, pr-text / pr-text",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy, pr-text / pr-text",
+   "can_merge": false,
+   "sha": "904713091ea46ee6b8db8fb7e398c7fefb100af6",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
