@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 19:23 UTC",
+ "generated": "2026-12-06 20:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1890,7 +1890,7 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy, pr-text / pr-text",
    "can_merge": false,
-   "sha": "d73926944f192812722d2d321ddfe97cae871473",
+   "sha": "8d701e8f4e20fecac65ebd39afb3de8828dd5b79",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
    "act": false,
@@ -1939,6 +1939,30 @@
    "blocker": "Failing check: policy, pr-text / pr-text",
    "can_merge": false,
    "sha": "e5061e84c1b9bdd7a2a29a1f1c88f834a51ebe96",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/mesa",
+   "number": 81,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry: add aurora-silicon/mesa#1968 (fast VB/IB rebinds on native AGX3)",
+   "url": "https://github.com/omacom/mesa/pull/81",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: policy, pr-text / pr-text",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy, pr-text / pr-text",
+   "can_merge": false,
+   "sha": "b8e986179c6fd430fc047a039ec9e193ed521f9d",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
    "act": false,
@@ -3804,7 +3828,7 @@
    "owner": "IronsideXXVI",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -3815,7 +3839,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-02"
+   "updated": "2026-12-06"
   },
   {
    "group": "contributor",
@@ -3828,7 +3852,7 @@
    "owner": "IronsideXXVI",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -3839,7 +3863,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-02"
+   "updated": "2026-12-06"
   },
   {
    "group": "contributor",
