@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 15:23 UTC",
+ "generated": "2026-12-06 16:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -1722,7 +1722,7 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "fe3217feed9358728f0ae69a5f96a9a7811cf1c2",
+   "sha": "1c83aa4ea13f5e134e0f7c5a93a46036c8f182d0",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
@@ -5091,6 +5091,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 277,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac-boot: list aura and uboot-aurora in the snapshot refusal",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/277",
+   "owner": "Grieveren",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "51868f62834a61b8f8833f8328d748bc54fcac54",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "other",
    "repo": "omacom/linux-aurora",
    "number": 200,
    "draft": false,
@@ -7224,6 +7248,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-23"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 278,
+   "draft": true,
+   "state": "held",
+   "title": "omarchy-mac: re-apply the NVMe queue depth after a controller reset",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/278",
+   "owner": "Grieveren",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "b75d182ff391d4c6a18a3dff8e45438cfb9a3fb8",
+   "evidence": "",
+   "waiting": "Waiting on Grieveren to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
   }
  ],
  "unreadable": []
