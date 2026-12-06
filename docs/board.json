@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 00:08 UTC",
+ "generated": "2026-12-06 00:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -4890,12 +4890,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "b902a7520364518952b94359f8f3ecf36d0f1f9a",
+   "sha": "015f81ac8412401e0b3301ead8da413fb6f3be86",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "group": "other",
