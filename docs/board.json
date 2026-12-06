@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 15:06 UTC",
+ "generated": "2026-12-06 15:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -503,7 +503,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-28"
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
@@ -1723,6 +1723,30 @@
    "blocker": "Failing check: policy",
    "can_merge": false,
    "sha": "fe3217feed9358728f0ae69a5f96a9a7811cf1c2",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/mesa",
+   "number": 73,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry: add aurora-silicon/mesa#1945 (preserve vector store_global for bounded SSBO stores)",
+   "url": "https://github.com/omacom/mesa/pull/73",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: policy",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy",
+   "can_merge": false,
+   "sha": "ade378fc2ad6c0554fa8e8f72fb9f2f7678222dc",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
@@ -4367,7 +4391,7 @@
    "waiting": "Waiting on allanclempe to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-04"
+   "updated": "2026-12-06"
   },
   {
    "group": "contributor",
@@ -6359,7 +6383,7 @@
    "waiting": "Waiting on e-fu to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-03"
+   "updated": "2026-12-06"
   },
   {
    "group": "other",
