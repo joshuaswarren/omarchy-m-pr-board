@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 18:23 UTC",
+ "generated": "2026-12-06 18:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -2879,7 +2879,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
@@ -3420,7 +3420,7 @@
    "owner": "jgoyvaerts",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "approved by 2",
+   "approvals": "approved by 3",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -3431,7 +3431,7 @@
    "waiting": "Waiting on Acelogic and maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "group": "contributor",
