@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 23:06 UTC",
+ "generated": "2026-12-06 23:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -595,6 +595,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "587abe6cfb44453f5c31ba61c246da21e255b095",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 368,
+   "draft": false,
+   "state": "needs review",
+   "title": "macOS: detect multi-device Btrfs roots on Reset and warn on per-row Erase",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/368",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "425219a02569dae0fb77917338cc243dbaf5cfbb",
    "evidence": "",
    "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
