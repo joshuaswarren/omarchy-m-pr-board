@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 19:08 UTC",
+ "generated": "2026-12-06 19:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -1915,6 +1915,30 @@
    "blocker": "Failing check: policy, pr-text / pr-text",
    "can_merge": false,
    "sha": "27fc56e3fb4b1fd1032fec1c4f9325cab4c533bb",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/mesa",
+   "number": 80,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry: add aurora-silicon/mesa#1965 (fast direct compute dispatches on native AGX3)",
+   "url": "https://github.com/omacom/mesa/pull/80",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: policy, pr-text / pr-text",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy, pr-text / pr-text",
+   "can_merge": false,
+   "sha": "e5061e84c1b9bdd7a2a29a1f1c88f834a51ebe96",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
    "act": false,
@@ -5303,7 +5327,7 @@
    "waiting": "Waiting on maralcbr and chriskearney for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-10-28"
+   "updated": "2026-12-06"
   },
   {
    "group": "other",
