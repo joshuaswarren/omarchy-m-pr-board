@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 01:37 UTC",
+ "generated": "2026-12-06 02:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -563,7 +563,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/188",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -596,7 +596,7 @@
    "can_merge": false,
    "sha": "41ebf0658cfe4bd31e9c09926313d91adf8bf42e",
    "evidence": "",
-   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
+   "waiting": "Waiting on LiamRay11, scottjones and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
@@ -611,7 +611,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/356",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -1175,7 +1175,31 @@
    "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 364,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "Retry firmware recipe ranges like restore-image ranges; report network drops as interrupted downloads",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/364",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "de18d88b709750accc0c150a7d55355dca5d998f",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
