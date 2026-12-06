@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 17:24 UTC",
+ "generated": "2026-12-06 17:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -1827,6 +1827,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/mesa",
+   "number": 77,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "carry: add aurora-silicon/mesa#1953 (robust2 narrow SSBO bit-size preservation + 8/16-bit load merge)",
+   "url": "https://github.com/omacom/mesa/pull/77",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: policy",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy",
+   "can_merge": false,
+   "sha": "2f7203583cdccf231affe29fc8a3d014a9d4f908",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
    "repo": "omacom/omarchy-mac-installer",
    "number": 45,
    "draft": false,
@@ -3034,20 +3058,20 @@
    "title": "Show an untested Mac's catalog note and fold it into the approval",
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/240",
    "owner": "scottjones",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "0ce8c33558c846ea2c3f9da0c0220a55fc039721",
+   "sha": "267148fba301802cb94a280140446a7bb00cc5ac",
    "evidence": "",
    "waiting": "Waiting on scottjones to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-21"
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
@@ -3178,7 +3202,7 @@
    "title": "Write the Mac's Limine command line with += so drop-ins reach its entries",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/44",
    "owner": "scottjones",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "not required",
    "maclab": "",
@@ -3186,12 +3210,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "f3c55dbe9e04380123f6f7f3e71cfe57dc037be6",
+   "sha": "dd03794a9628ab7cbd6d105e0c324a4675b7b687",
    "evidence": "",
    "waiting": "Waiting on scottjones to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "group": "team",
@@ -3383,7 +3407,7 @@
    "waiting": "Waiting on LiamRay11, malik-na and satchlj to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "group": "contributor",
