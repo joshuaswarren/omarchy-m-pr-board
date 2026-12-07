@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 08:30 UTC",
+ "generated": "2026-12-07 09:28 UTC",
  "rows": [
   {
    "group": "team",
@@ -1447,20 +1447,20 @@
    "number": 89,
    "draft": false,
    "state": "needs fixes",
-   "title": "carry.toml: carry AGX spilling (#2023, #2024) and raw image copy (#2025) optimizations",
+   "title": "carry: AGX spill reductions (#2023, #2024), overlapped image copies (#2025), and ZERO_INITIALIZED_EXT compression (#2032)",
    "url": "https://github.com/omacom/mesa/pull/89",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "failing: policy, pr-text / pr-text",
+   "checks": "failing: policy",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
    "kind": "Failing check",
-   "blocker": "Failing check: policy, pr-text / pr-text",
+   "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "a665e77321d12c25492ef934964ba4f5b865e51e",
+   "sha": "3370a4c4e263ca47729d84f1978910011ddf11af",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-07"
