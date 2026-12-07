@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 04:08 UTC",
+ "generated": "2026-12-07 04:27 UTC",
  "rows": [
   {
    "group": "team",
@@ -2611,6 +2611,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "fb865090be497f9d2385f06b137ede1dc7a244f5",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 604,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: intake aurora-silicon main 5a097faf8d8d, retire 32, rebase 7, add 5 carries",
+   "url": "https://github.com/omacom/linux-aurora/pull/604",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "3acc265c541582838c08c55896d0f658127f247b",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
