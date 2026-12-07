@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 20:23 UTC",
+ "generated": "2026-12-07 20:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -3528,6 +3528,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 376,
+   "draft": false,
+   "state": "needs review",
+   "title": "firmware: prores: extract T8152 (M6) APRI initialization rows",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/376",
+   "owner": "sithglan",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "697082e27351a862744e11ad8a8d1b033853fa59",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
   },
   {
    "group": "contributor",
