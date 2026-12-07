@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 13:34 UTC",
+ "generated": "2026-12-07 14:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -548,7 +548,7 @@
    "can_merge": true,
    "sha": "f9eb7f788e708cb44bb9c39954998e39a1f42160",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-07"
@@ -645,6 +645,30 @@
    "sha": "1eb14f543fac2f7abf89a62019883878a6b94335",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 372,
+   "draft": false,
+   "state": "needs review",
+   "title": "docs: startup firmware: upgrades and Asahi converts from Linux",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/372",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "6de7085ab652b0dcbd8dfb36997dac590dffb12b",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-07"
@@ -6503,7 +6527,7 @@
    "waiting": "Waiting on BTNG-studio to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-22"
+   "updated": "2026-12-07"
   },
   {
    "group": "other",
