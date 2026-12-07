@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 02:29 UTC",
+ "generated": "2026-12-07 02:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -4852,6 +4852,30 @@
   {
    "group": "other",
    "repo": "omacom/linux-aurora",
+   "number": 560,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry.toml: carry Aurora arm64 BPF tracing compatibility",
+   "url": "https://github.com/omacom/linux-aurora/pull/560",
+   "owner": "acrogenesis",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "23431688e9443c092780c7dad3b68f8ccb791792",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
    "number": 563,
    "draft": false,
    "state": "ready to merge",
@@ -7008,30 +7032,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-05"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
-   "number": 560,
-   "draft": false,
-   "state": "waiting",
-   "title": "carry.toml: carry Aurora arm64 BPF tracing compatibility",
-   "url": "https://github.com/omacom/linux-aurora/pull/560",
-   "owner": "acrogenesis",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "23431688e9443c092780c7dad3b68f8ccb791792",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-07"
   },
   {
    "group": "other",
