@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 13:24 UTC",
+ "generated": "2026-12-07 13:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -528,6 +528,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 170,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Follow the room light's colour with the display white point, off by default",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/170",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "f9eb7f788e708cb44bb9c39954998e39a1f42160",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
@@ -2064,30 +2088,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 170,
-   "draft": false,
-   "state": "waiting",
-   "title": "Follow the room light's colour with the display white point, off by default",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/170",
-   "owner": "malik-na",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "f9eb7f788e708cb44bb9c39954998e39a1f42160",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-07"
   },
   {
    "group": "team",
