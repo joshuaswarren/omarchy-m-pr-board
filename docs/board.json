@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 20:06 UTC",
+ "generated": "2026-12-07 20:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -3528,30 +3528,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/linux-aurora",
-   "number": 127,
-   "draft": false,
-   "state": "needs review",
-   "title": "j613: second external display with the lid closed (internal pipe on the left-front port)",
-   "url": "https://github.com/omacom/linux-aurora/pull/127",
-   "owner": "GehrmannSolutions",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "268800455b3b5d87f79d4dc6f478094e0eef7beb",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-02"
   },
   {
    "group": "contributor",
