@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 00:07 UTC",
+ "generated": "2026-12-07 00:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -527,7 +527,7 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
@@ -551,7 +551,7 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
@@ -1140,7 +1140,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "failing: pr-text / pr-text",
-   "approvals": "approved by 1",
+   "approvals": "approved by 2",
    "maclab": "",
    "maclab_title": "",
    "kind": "Failing check",
@@ -1151,31 +1151,7 @@
    "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 368,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "macOS: detect multi-device Btrfs roots on Reset and warn on per-row Erase",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/368",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "failing: Conformance matrix",
-   "approvals": "changes requested",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Changes requested",
-   "blocker": "Changes requested by aurora-silicon-review",
-   "can_merge": false,
-   "sha": "425219a02569dae0fb77917338cc243dbaf5cfbb",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
@@ -2711,7 +2687,7 @@
    "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
@@ -2731,6 +2707,30 @@
    "blocker": "Checks still running",
    "can_merge": false,
    "sha": "587abe6cfb44453f5c31ba61c246da21e255b095",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 368,
+   "draft": false,
+   "state": "waiting",
+   "title": "macOS: detect multi-device Btrfs roots on Reset and warn on per-row Erase",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/368",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "b8e537eb746138dafa1c43954929f8dbc1a499f4",
    "evidence": "",
    "waiting": "Waiting on CI to finish",
    "act": false,
@@ -3287,7 +3287,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
@@ -3599,7 +3599,7 @@
    "waiting": "Waiting on themartiano to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
