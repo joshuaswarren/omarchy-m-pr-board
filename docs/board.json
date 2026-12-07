@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 09:28 UTC",
+ "generated": "2026-12-07 11:25 UTC",
  "rows": [
   {
    "group": "team",
@@ -636,7 +636,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -4296,6 +4296,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 605,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "drm/apple, dts: enable T6034 (J514M/J516M) dual external displays and HPD-gated 14.7 pipelines",
+   "url": "https://github.com/omacom/linux-aurora/pull/605",
+   "owner": "aednzxy",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "f02466c74a1bd4336c33e996a5bd51801dd7fd72",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
   },
   {
    "group": "other",
