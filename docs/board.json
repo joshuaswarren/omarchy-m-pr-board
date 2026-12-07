@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 18:27 UTC",
+ "generated": "2026-12-07 19:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -2568,6 +2568,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 375,
+   "draft": true,
+   "state": "held",
+   "title": "aurora-restore: media: write a macOS installer USB disk from Linux",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/375",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "03e955afe1032d512e71f184a634c621dd048020",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-07"
   },
   {
    "group": "team",
