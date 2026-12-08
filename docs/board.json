@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:34 UTC",
+ "generated": "2026-12-08 15:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -2699,7 +2699,7 @@
    "url": "https://github.com/omacom/linux-aurora/pull/592",
    "owner": "maralcbr",
    "merge": "conflicts",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "not run",
    "maclab_title": "",
@@ -2711,7 +2711,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "group": "team",
