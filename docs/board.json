@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 20:35 UTC",
+ "generated": "2026-12-08 21:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -2531,7 +2531,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/375",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -6600,6 +6600,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-05"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 293,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: accept the login screen's fingerprint block in touchid-pam",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/293",
+   "owner": "swperb",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "c54438be04c916449e210c8a087afb7222c20e9c",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-08"
   },
   {
    "group": "other",
