@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 12:29 UTC",
+ "generated": "2026-12-08 12:39 UTC",
  "rows": [
   {
    "group": "team",
@@ -754,7 +754,7 @@
    "title": "Apple M6 (T8152) Type-C PHY: driver, binding, dwc3 changes, disabled PHY nodes (on top of #191)",
    "url": "https://github.com/omacom/linux-aurora/pull/192",
    "owner": "joshuaswarren",
-   "merge": "mergeable",
+   "merge": "unknown",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "not run",
