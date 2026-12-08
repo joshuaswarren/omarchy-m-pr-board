@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 18:04 UTC",
+ "generated": "2026-12-08 18:26 UTC",
  "rows": [
   {
    "group": "team",
@@ -747,30 +747,6 @@
   },
   {
    "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 377,
-   "draft": false,
-   "state": "needs review",
-   "title": "wifi-firmware: accept /boot{,/efi}/aurora in find_esp fallback",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/377",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "0124a8d1927e70c63e29c17dec0a8d988bcf827f",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic and malik-na for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-08"
-  },
-  {
-   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 110,
    "draft": false,
@@ -1151,7 +1127,7 @@
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "group": "team",
@@ -2755,6 +2731,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "3acc265c541582838c08c55896d0f658127f247b",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-08"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 617,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: carry the T602x Neural Engine completion fix",
+   "url": "https://github.com/omacom/linux-aurora/pull/617",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "f232b2ae16aa2ce34b9914c5f4bc9d87adbbecaa",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
