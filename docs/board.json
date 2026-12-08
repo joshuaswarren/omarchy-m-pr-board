@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 21:09 UTC",
+ "generated": "2026-12-08 00:09 UTC",
  "rows": [
   {
    "group": "team",
@@ -1567,7 +1567,7 @@
    "number": 89,
    "draft": false,
    "state": "needs fixes",
-   "title": "Sync aurora-wip 29802156c4a6 (upstream AGX spill, RA, and Honeykrisp optimizations)",
+   "title": "Sync aurora-wip 3c242260677c and carry #2101, #2103, #2104, #2105",
    "url": "https://github.com/omacom/mesa/pull/89",
    "owner": "maralcbr",
    "merge": "mergeable",
@@ -1578,12 +1578,12 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy, pr-text / pr-text",
    "can_merge": false,
-   "sha": "0411ee3c3a6893d5df231f5ca54498a8a0c7c864",
+   "sha": "181235556e22bcd14a1efccc2c0fb671ccc1cea9",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "group": "team",
