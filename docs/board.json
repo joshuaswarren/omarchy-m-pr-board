@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 22:06 UTC",
+ "generated": "2026-12-08 23:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -723,6 +723,30 @@
   },
   {
    "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 380,
+   "draft": false,
+   "state": "needs review",
+   "title": "ci: raise macOS native-checks timeout from 30 to 45 minutes",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/380",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "4fdc397b034f32124de284410a78c25af687f672",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-08"
+  },
+  {
+   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 110,
    "draft": false,
@@ -1224,6 +1248,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-07"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 381,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "recovery: close inherited file descriptors before exec in Authorization.c",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/381",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "changes requested",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by aurora-silicon-review",
+   "can_merge": false,
+   "sha": "397eda8ccdca054296e9af3f2b0785f45cbb7493",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-08"
   },
   {
    "group": "team",
