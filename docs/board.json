@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:08 UTC",
+ "generated": "2026-12-08 06:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -1578,7 +1578,7 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "c585a2e1ab47f8fd8883d488db7f77ca670ec814",
+   "sha": "facbf8aaf9edbad501b9c6927822c4bc2f20d5d0",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
