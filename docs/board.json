@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 11:07 UTC",
+ "generated": "2026-12-08 12:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1471,7 +1471,7 @@
    "number": 89,
    "draft": false,
    "state": "needs fixes",
-   "title": "carry.toml: intake 82c24960530f, retire merged #2112, carry #2114/#2115",
+   "title": "carry.toml: intake 71e78342c9f9, retire merged #2115, carry #2114/#2123",
    "url": "https://github.com/omacom/mesa/pull/89",
    "owner": "maralcbr",
    "merge": "mergeable",
@@ -1482,7 +1482,7 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "071fb29f556493f5763bbb63144fb6fd3d24a56c",
+   "sha": "88e5d86c0cf6991409715c1d35a9304dc68903b7",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
@@ -2778,12 +2778,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "c6d82890eac74c673b703f9659e045f5c2ac5812",
+   "sha": "25cf0f60d654bd393662d66086fb43300fc9dc65",
    "evidence": "",
    "waiting": "Waiting on themartiano to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "group": "team",
