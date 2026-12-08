@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 00:09 UTC",
+ "generated": "2026-12-08 00:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -1567,20 +1567,20 @@
    "number": 89,
    "draft": false,
    "state": "needs fixes",
-   "title": "Sync aurora-wip 3c242260677c and carry #2101, #2103, #2104, #2105",
+   "title": "Sync aurora-wip ed5dfe0ccd5c and carry #2101, #2103",
    "url": "https://github.com/omacom/mesa/pull/89",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "failing: policy, pr-text / pr-text",
+   "checks": "failing: policy",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
    "kind": "Failing check",
-   "blocker": "Failing check: policy, pr-text / pr-text",
+   "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "181235556e22bcd14a1efccc2c0fb671ccc1cea9",
+   "sha": "c585a2e1ab47f8fd8883d488db7f77ca670ec814",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the failing check: policy, pr-text / pr-text",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-08"
@@ -4055,7 +4055,7 @@
    "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "group": "contributor",
@@ -5903,7 +5903,7 @@
    "waiting": "Waiting on a maintainer for a required check or review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "group": "other",
