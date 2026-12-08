@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 10:23 UTC",
+ "generated": "2026-12-08 10:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -693,30 +693,6 @@
    "sha": "394e4f20053c0ad2e07b3ae0102dbe35fb8ab6b6",
    "evidence": "",
    "waiting": "Waiting on Acelogic, maralcbr and satchlj for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-07"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 374,
-   "draft": false,
-   "state": "needs review",
-   "title": "firmware-inventory, docs: prefer aurora/all_firmware.tar.gz and update whole-disk docs",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/374",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "c9a797da4f2ff17bf4516345eb60f06f2d4a6a5f",
-   "evidence": "",
-   "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-07"
