@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 02:35 UTC",
+ "generated": "2026-12-09 02:58 UTC",
  "rows": [
   {
    "group": "team",
@@ -3947,19 +3947,19 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/274",
    "owner": "tony-nexartis",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "none",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "81c06c4fe7a95845a0bd5da3407c9d4a207e7a7a",
+   "sha": "0ebec6669ff5419a0593a88c8bc2322e20e359c2",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-09"
   },
   {
    "group": "contributor",
