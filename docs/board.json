@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 00:41 UTC",
+ "generated": "2026-12-09 01:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -572,7 +572,7 @@
    "can_merge": true,
    "sha": "b516d7f56e7e1328acffe4dfef805cbb88cc058a",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-09"
@@ -1295,7 +1295,7 @@
    "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
@@ -1578,7 +1578,7 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "cf219cef5f210c3652478ed284b09a4eb38f918c",
+   "sha": "5a460dc8669491dcc5acea36942d6b8f34cc9328",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
