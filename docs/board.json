@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 09:29 UTC",
+ "generated": "2026-12-09 10:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -748,11 +748,11 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 385,
+   "number": 387,
    "draft": false,
    "state": "needs review",
-   "title": "Collect camera ANE networks for the M6 MacBook Pro and iMac (26B7124)",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/385",
+   "title": "Track Aura 1.0.0b20-94-g3e3cc568 (3e3cc568)",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/387",
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
@@ -762,9 +762,9 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "9ebfa5906608b42a9ba04b4dafb4988f432b802d",
+   "sha": "67fd0dc014a0a30eda88613dac5345f32971e296",
    "evidence": "",
-   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
+   "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-09"
