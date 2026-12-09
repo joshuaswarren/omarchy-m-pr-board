@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 12:07 UTC",
+ "generated": "2026-12-09 13:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -2955,6 +2955,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 628,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: carry SEP media-key provisioning from Aurora #4997",
+   "url": "https://github.com/omacom/linux-aurora/pull/628",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "f72cb9aa06df6d79e4eb09c1847e63a83e5f2621",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "team",
    "repo": "omacom/mesa",
    "number": 7,
    "draft": true,
@@ -3034,7 +3058,7 @@
    "title": "M4 Air: collect the M4 camera tuning",
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/251",
    "owner": "themartiano",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
@@ -3042,12 +3066,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "25cf0f60d654bd393662d66086fb43300fc9dc65",
+   "sha": "34e18df9001896b2489493f9f87752fd42d19899",
    "evidence": "",
    "waiting": "Waiting on themartiano to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
