@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 19:22 UTC",
+ "generated": "2026-12-09 22:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1200,6 +1200,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-05"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 289,
+   "draft": false,
+   "state": "needs review",
+   "title": "Use Namespace default kernel for Mac image builds",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/289",
+   "owner": "emirb",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "a0815e9064d8aeee774a64efd7365a8fee86b12f",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
