@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 16:05 UTC",
+ "generated": "2026-12-09 17:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -4170,7 +4170,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "0ebec6669ff5419a0593a88c8bc2322e20e359c2",
+   "sha": "831edc07cb92da26fe266f9c50ec051d85dad9c0",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
@@ -4775,7 +4775,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "group": "other",
@@ -5106,7 +5106,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "01304a73888da77d050c56c97be49be3bef805a1",
+   "sha": "6c61069ce925381a616bd13a1ecedb359aa24636",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
