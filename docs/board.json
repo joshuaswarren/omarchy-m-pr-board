@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 22:05 UTC",
+ "generated": "2026-12-09 22:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -1203,30 +1203,6 @@
   },
   {
    "group": "team",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 289,
-   "draft": false,
-   "state": "needs review",
-   "title": "Use Namespace default kernel for Mac image builds",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/289",
-   "owner": "emirb",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "a0815e9064d8aeee774a64efd7365a8fee86b12f",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-09"
-  },
-  {
-   "group": "team",
    "repo": "aurora-silicon/aurora-installer",
    "number": 181,
    "draft": false,
@@ -2280,6 +2256,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 633,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry aurora-silicon/linux#5377 (enable CONFIG_USERFAULTFD in asahi.config)",
+   "url": "https://github.com/omacom/linux-aurora/pull/633",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "87323906f957da4989d92960a0ac265a807c10bb",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
@@ -6839,7 +6839,7 @@
    "waiting": "Waiting on riopierrefrancois to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-09"
   },
   {
    "group": "other",

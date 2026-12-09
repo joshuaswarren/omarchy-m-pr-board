@@ -20,7 +20,7 @@ PR installer 128 by joshuaswarren: Needs an approving review.
 PR installer 166 by maralcbr: Needs an approving review.
 PR installer 280 by maralcbr: Needs an approving review.
 PR installer 281 by maralcbr: Needs an approving review.
-PR installer 289 by emirb: Needs an approving review.
+PR silicon-aurora-installer 181 by LiamRay11: Merge conflicts with the base branch.
 ...and 44 more on the board.
 45 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
