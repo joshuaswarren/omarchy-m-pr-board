@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 22:37 UTC",
+ "generated": "2026-12-09 23:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -3891,6 +3891,54 @@
   },
   {
    "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 300,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: wait for M5 root-level display-subsystem DRM card in wait-for-display",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/300",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "e29e52f426faf4e9c73b6067bd792a70d93bf57c",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 301,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: add M5 two-card DCP display environment for user sessions and greetd",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/301",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "6d8e504826646936e66c745fab4543f61bf0ab65",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 154,
    "draft": false,
@@ -6503,7 +6551,7 @@
    "waiting": "Waiting on digital-brew to address the changes chriskearney asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "group": "other",
