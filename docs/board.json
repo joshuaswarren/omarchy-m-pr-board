@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 03:30 UTC",
+ "generated": "2026-12-09 04:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -765,6 +765,30 @@
    "sha": "355ec0b840c772857aaaeca4fb9a124631729651",
    "evidence": "",
    "waiting": "Waiting on LiamRay11, maralcbr and joshuaswarren for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 382,
+   "draft": false,
+   "state": "needs review",
+   "title": "ci: pr-readiness on the buildbox readiness runner, one run per pull request",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/382",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "176e9f6165cde68aa9c12ede21f342e23e2c230c",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-09"
