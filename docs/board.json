@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 02:26 UTC",
+ "generated": "2026-12-09 02:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -2853,6 +2853,30 @@
    "sha": "eb93300544d12350d581fe8eb31a04d632d9811b",
    "evidence": "",
    "waiting": "Waiting on scottjones to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 622,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: carry the bulk dm-crypt read capacity hint",
+   "url": "https://github.com/omacom/linux-aurora/pull/622",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "38975b893531f469fc6120d20e3f7a521c31ad02",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-09"
