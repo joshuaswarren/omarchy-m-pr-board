@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 14:27 UTC",
+ "generated": "2026-12-09 15:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -575,7 +575,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
@@ -4722,7 +4722,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "fbd821925673cc3f00cd06aee4bfc7ae91b63751",
+   "sha": "f240931c8c590694ec1b02981d6d609153117671",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr to merge",
    "act": true,
@@ -5251,6 +5251,30 @@
    "blocker": "None: can merge now",
    "can_merge": true,
    "sha": "8329dc74c514001f08cefbef579ab4136936ee7d",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 298,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: override UPower DMI product_name for macsmc battery percentage",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/298",
+   "owner": "neilofneils404",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "c7de92ac6da46d2d294a1c7c4ef4205ad112b0ef",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
