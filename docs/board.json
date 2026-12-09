@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 00:05 UTC",
+ "generated": "2026-12-09 00:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -743,31 +743,7 @@
    "waiting": "Waiting on LiamRay11, maralcbr and joshuaswarren for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 380,
-   "draft": false,
-   "state": "needs review",
-   "title": "ci: raise macOS native-checks timeout from 30 to 45 minutes",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/380",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 2",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "4fdc397b034f32124de284410a78c25af687f672",
-   "evidence": "",
-   "waiting": "Waiting on DjDeveloperr for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
@@ -1283,7 +1259,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/381",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1, changes requested",
    "maclab": "",
    "maclab_title": "",
@@ -1578,12 +1554,12 @@
    "kind": "Failing check",
    "blocker": "Failing check: policy",
    "can_merge": false,
-   "sha": "0727a04094aad540936a808eee9a4292a7639b6a",
+   "sha": "cf219cef5f210c3652478ed284b09a4eb38f918c",
    "evidence": "",
    "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "group": "team",
