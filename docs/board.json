@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 07:04 UTC",
+ "generated": "2026-12-09 07:28 UTC",
  "rows": [
   {
    "group": "team",
@@ -789,6 +789,30 @@
    "sha": "295a8eab0e8cd57354fc4b9cbe3e87c96ed1e42a",
    "evidence": "",
    "waiting": "Waiting on Acelogic and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-09"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 385,
+   "draft": false,
+   "state": "needs review",
+   "title": "Collect camera ANE networks for the M6 MacBook Pro and iMac (26B7124)",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/385",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "f6097c32c55e50e9abfa9f2f01e2c0bed7884876",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-09"
