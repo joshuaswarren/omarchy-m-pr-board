@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 14:05 UTC",
+ "generated": "2026-12-10 14:31 UTC",
  "rows": [
   {
    "group": "team",
@@ -885,30 +885,6 @@
    "sha": "d38219506ebf066475c960f2b734ab4d41d745fa",
    "evidence": "",
    "waiting": "Waiting on Acelogic, malik-na and maralcbr for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-10"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 389,
-   "draft": false,
-   "state": "needs review",
-   "title": "wifi-firmware: do not hold the boot while it checks",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/389",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "4f9f31ffb120f7e65bd5d803a31f4f41b6babecb",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-10"
