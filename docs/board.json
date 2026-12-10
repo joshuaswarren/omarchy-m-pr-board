@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 20:06 UTC",
+ "generated": "2026-12-10 20:28 UTC",
  "rows": [
   {
    "group": "team",
@@ -7560,6 +7560,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-29"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 293,
+   "draft": true,
+   "state": "held",
+   "title": "feat(installer,image-builder): add catalog-gated macOS VM beta option and developer-trust packaging",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/293",
+   "owner": "sapoepsilon",
+   "merge": "conflicts",
+   "checks": "none",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "c24b9b343445e47e24e9ae312a150065501dd47b",
+   "evidence": "",
+   "waiting": "Waiting on sapoepsilon to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-10"
   },
   {
    "group": "other",
