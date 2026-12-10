@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 00:35 UTC",
+ "generated": "2026-12-10 01:31 UTC",
  "rows": [
   {
    "group": "team",
@@ -3072,6 +3072,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-09"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 634,
+   "draft": true,
+   "state": "held",
+   "title": "Carry the opt-in Btrfs write pipeline for 7.3 qualification",
+   "url": "https://github.com/omacom/linux-aurora/pull/634",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "bafc8c618f299e41d651e0014f265c51daf1d6a9",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-10"
   },
   {
    "group": "team",
