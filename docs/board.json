@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 03:32 UTC",
+ "generated": "2026-12-10 03:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -5688,30 +5688,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-09"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
-   "number": 389,
-   "draft": false,
-   "state": "needs review",
-   "title": "drm/asahi: g15: budget compute flights while another VM waits",
-   "url": "https://github.com/omacom/linux-aurora/pull/389",
-   "owner": "crybo-rybo",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "bed2d45390f9cf3e994570cd563a778bb993da81",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr, chriskearney and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-10"
   },
   {
    "group": "other",
