@@ -15,12 +15,12 @@ PR linux-aurora 283 by erykwieliczko: Needs an approving review.
 PR linux-aurora 348 by satchlj: Needs an approving review.
 PR linux-aurora 359 by joshuaswarren: Needs an approving review.
 PR linux-aurora 457 by scottjones: Needs an approving review.
-PR installer 49 by maralcbr: Needs an approving review.
-PR installer 50 by maralcbr: Needs an approving review.
 PR installer 107 by maralcbr: Needs an approving review.
-PR installer 114 by Acelogic: Needs an approving review.
-PR installer 115 by maralcbr: Needs an approving review.
 PR installer 128 by joshuaswarren: Needs an approving review.
+PR installer 280 by maralcbr: Needs an approving review.
+PR installer 281 by maralcbr: Needs an approving review.
+PR installer 294 by emirb: Needs an approving review.
+PR installer 296 by maralcbr: Needs an approving review.
 ...and 43 more on the board.
 48 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
