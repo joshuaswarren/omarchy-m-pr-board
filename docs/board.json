@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 23:24 UTC",
+ "generated": "2026-12-10 00:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -803,7 +803,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/387",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "none",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -812,10 +812,10 @@
    "can_merge": false,
    "sha": "d38219506ebf066475c960f2b734ab4d41d745fa",
    "evidence": "",
-   "waiting": "Waiting on Acelogic and malik-na for an approving review",
+   "waiting": "Waiting on Acelogic, malik-na and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "group": "team",
@@ -1247,7 +1247,7 @@
    "waiting": "Waiting on LiamRay11 to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-10"
   },
   {
    "group": "team",
@@ -1288,14 +1288,14 @@
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
-   "blocker": "Changes requested by aurora-silicon-review",
+   "blocker": "Changes requested by aurora-silicon-review, satchlj",
    "can_merge": false,
    "sha": "18e91597708fff55fbc736dc66fee1852339349f",
    "evidence": "",
-   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
+   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review, satchlj asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "group": "team",
@@ -2970,12 +2970,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "933a18442ee159e1073e0b2d0123a05668550922",
+   "sha": "6422f616cd2dc2331af0de682a8d5dc703110647",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "group": "team",
