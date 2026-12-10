@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 06:35 UTC",
+ "generated": "2026-12-10 07:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -3360,6 +3360,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 302,
+   "draft": true,
+   "state": "held",
+   "title": "Use native 4K encryption sectors on first boot",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/302",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "d666aae25977255c18cdc7587ab88f5897df3959",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-10"
   },
   {
    "group": "contributor",
