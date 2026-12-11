@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 19:24 UTC",
+ "generated": "2026-12-11 20:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -5207,7 +5207,7 @@
    "waiting": "Waiting on DjDeveloperr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-09"
+   "updated": "2026-12-11"
   },
   {
    "group": "other",
@@ -6863,7 +6863,7 @@
    "waiting": "Waiting on digital-brew to address the changes chriskearney asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "other",
