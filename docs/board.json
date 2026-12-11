@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 17:34 UTC",
+ "generated": "2026-12-11 18:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -671,7 +671,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "team",
@@ -836,10 +836,10 @@
    "can_merge": true,
    "sha": "25abded685e6ffc8eacbabff4b993818cdc19eb9",
    "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "team",
@@ -5724,7 +5724,7 @@
    "owner": "gohv",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -5732,7 +5732,7 @@
    "can_merge": true,
    "sha": "6e4448854f6bdda1e4a8d9b837b554b3961397b1",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-11"
