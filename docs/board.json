@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 07:38 UTC",
+ "generated": "2026-12-11 08:08 UTC",
  "rows": [
   {
    "group": "team",
@@ -1338,7 +1338,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "575556977471ee8223a4a5aa0ff8e56fc2d630c2",
+   "sha": "7f6d6e7db68c1dea88fba61256e0c5f40cda6633",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
@@ -3215,7 +3215,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "team",
@@ -4523,7 +4523,7 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/142",
    "owner": "IronsideXXVI",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
