@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 00:07 UTC",
+ "generated": "2026-12-11 02:41 UTC",
  "rows": [
   {
    "group": "team",
@@ -4487,7 +4487,7 @@
    "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "contributor",
@@ -4595,19 +4595,19 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/300",
    "owner": "allanclempe",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
    "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "e29e52f426faf4e9c73b6067bd792a70d93bf57c",
+   "sha": "25aaa757670706a20374d791f9590343ae22cc08",
    "evidence": "",
    "waiting": "Waiting on allanclempe to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "contributor",
