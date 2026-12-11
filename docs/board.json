@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 03:06 UTC",
+ "generated": "2026-12-11 03:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -4323,6 +4323,30 @@
   },
   {
    "group": "contributor",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 286,
+   "draft": false,
+   "state": "needs review",
+   "title": "Add developer admission for MacBook Pro 14-inch M5 Pro (apple,j714s)",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/286",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "dcf2e26f1a8eaa0aa0fc6eaece9b1a06c84b4a58",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-11"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 180,
    "draft": false,
@@ -4416,30 +4440,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-10-30"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 286,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "Add developer admission for MacBook Pro 14-inch M5 Pro (apple,j714s)",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/286",
-   "owner": "allanclempe",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "393ea3a7b426b61a6f7d4aab7e4450e0f9a5348a",
-   "evidence": "",
-   "waiting": "Waiting on allanclempe to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-10"
   },
   {
    "group": "contributor",
