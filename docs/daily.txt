@@ -21,6 +21,6 @@ PR installer 280 by maralcbr: Needs an approving review.
 PR installer 281 by maralcbr: Needs an approving review.
 PR installer 294 by emirb: Needs an approving review.
 PR silicon-aurora-installer 181 by LiamRay11: Changes requested by DjDeveloperr, satchlj.
-...and 45 more on the board.
-54 team drafts are not listed.
+...and 46 more on the board.
+53 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
