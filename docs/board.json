@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 06:36 UTC",
+ "generated": "2026-12-11 07:09 UTC",
  "rows": [
   {
    "group": "team",
@@ -2088,6 +2088,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 298,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "UI: native macOS polish for Stage 1, Stage 2 Recovery, APFS shrink UX, and removal sheet",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/298",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "failing: macOS checks",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: macOS checks",
+   "can_merge": false,
+   "sha": "9ff8ed8671049e1e4977cd1a9b4b1c5809acb7ee",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to fix the failing check: macOS checks",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-11"
   },
   {
    "group": "team",
