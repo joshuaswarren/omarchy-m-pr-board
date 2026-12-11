@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 09:09 UTC",
+ "generated": "2026-12-11 10:08 UTC",
  "rows": [
   {
    "group": "team",
@@ -6484,30 +6484,6 @@
   {
    "group": "other",
    "repo": "omacom/linux-aurora",
-   "number": 545,
-   "draft": false,
-   "state": "needs review",
-   "title": "Magic Keyboard with Touch ID: USB and Bluetooth support (hid-apple-ta, HIDP, SEP stac/sbio)",
-   "url": "https://github.com/omacom/linux-aurora/pull/545",
-   "owner": "maxberggren",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "d0dc67498e4d7bfddf88ba573e939ae17a1c65e3",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr, malik-na and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-11-30"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
    "number": 568,
    "draft": false,
    "state": "needs review",
@@ -7200,6 +7176,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-05"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 545,
+   "draft": false,
+   "state": "waiting",
+   "title": "Magic Keyboard with Touch ID: USB and Bluetooth support (hid-apple-ta, HIDP, SEP stac/sbio)",
+   "url": "https://github.com/omacom/linux-aurora/pull/545",
+   "owner": "maxberggren",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "bc0cc3c45772f4a970182d7e927bad327fa20db5",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-11"
   },
   {
    "group": "other",
