@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 18:29 UTC",
+ "generated": "2026-12-11 19:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -5135,7 +5135,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-11"
   },
   {
    "group": "other",
