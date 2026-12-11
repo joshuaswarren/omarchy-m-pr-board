@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 13:26 UTC",
+ "generated": "2026-12-11 14:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -6924,7 +6924,7 @@
    "owner": "DanteCpp",
    "merge": "conflicts",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Merge conflicts",
@@ -6935,7 +6935,7 @@
    "waiting": "Waiting on DanteCpp to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-06"
+   "updated": "2026-12-11"
   },
   {
    "group": "other",
