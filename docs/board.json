@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 14:04 UTC",
+ "generated": "2026-12-11 15:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -3283,6 +3283,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "8f291678e8d5caea422ff521b5da13f8b213db8f",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-11"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 653,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: stage synchronous Apple SSD polling for 7.3",
+   "url": "https://github.com/omacom/linux-aurora/pull/653",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "45e152f6e5b4fb23312b38ecc4ec8b4749cf5d3b",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
