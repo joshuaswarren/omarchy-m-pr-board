@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 16:04 UTC",
+ "generated": "2026-12-11 16:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -786,12 +786,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "0085701f5535a759e6d2cbeefdcb0d170f29f97d",
+   "sha": "65d4262b3417f7a386537ab25e5065a8ba7e3e88",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "group": "team",
