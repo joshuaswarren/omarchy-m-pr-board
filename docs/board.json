@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 01:05 UTC",
+ "generated": "2026-12-12 01:28 UTC",
  "rows": [
   {
    "group": "team",
@@ -755,7 +755,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/396",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -1583,7 +1583,7 @@
    "waiting": "Waiting on joshuaswarren to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -3411,6 +3411,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 661,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: try inline XTS for trailing verified reads on 7.3",
+   "url": "https://github.com/omacom/linux-aurora/pull/661",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "0ee50d3f49e59f627792c7ecb90ff4536c628456",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-12"
+  },
+  {
+   "group": "team",
    "repo": "omacom/mesa",
    "number": 7,
    "draft": true,
@@ -4220,10 +4244,10 @@
    "can_merge": true,
    "sha": "8be6254b23a7eb4db6cf15a278c330887b535144",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "group": "contributor",
