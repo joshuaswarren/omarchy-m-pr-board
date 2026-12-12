@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 02:34 UTC",
+ "generated": "2026-12-12 03:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -695,7 +695,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -1170,7 +1170,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "0cd0c30f777dcc9932d5f988ab319212b6942b8d",
+   "sha": "588cb0f3e20db73abed7d6060aff12d092d26176",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
@@ -3391,7 +3391,7 @@
    "number": 660,
    "draft": true,
    "state": "held",
-   "title": "carry.toml: intake aurora-silicon main c0f2c875bcdd, retire 32, rebase 7 carries",
+   "title": "carry.toml: intake aurora-silicon main c0f2c875bcdd, retire 31, rebase 8 carries",
    "url": "https://github.com/omacom/linux-aurora/pull/660",
    "owner": "maralcbr",
    "merge": "mergeable",
@@ -3402,7 +3402,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "95efba66f868bd588002afebdf62447d5989cf16",
+   "sha": "9ff87eaccffb508654922b446b65455225bfa256",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
