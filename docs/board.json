@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 11:34 UTC",
+ "generated": "2026-12-12 12:31 UTC",
  "rows": [
   {
    "group": "team",
@@ -528,6 +528,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 205,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "M4 Air: Touch ID on the 13-inch M4 MacBook Air (J713)",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/205",
+   "owner": "themartiano",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "368e5c772154281553cf1360dd2856825ddb1885",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2092,30 +2116,6 @@
   {
    "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 205,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "M4 Air: Touch ID on the 13-inch M4 MacBook Air (J713)",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/205",
-   "owner": "themartiano",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "9b9fd09c2648ecba697c4aa83be147dea3097855",
-   "evidence": "",
-   "waiting": "Waiting on themartiano to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-11"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 233,
    "draft": false,
    "state": "needs fixes",
@@ -3047,7 +3047,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -5375,7 +5375,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-12"
   },
   {
    "group": "other",
