@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 09:26 UTC",
+ "generated": "2026-12-12 11:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -2026,17 +2026,17 @@
    "title": "Follow the room light's colour with the display white point, off by default",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/170",
    "owner": "malik-na",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by scottjones",
    "can_merge": false,
-   "sha": "85cf450ca2e2ed3509f611dfb254d2a4eaf7b758",
+   "sha": "f71e32830214f3ce69edddd722b0042c5782953c",
    "evidence": "",
-   "waiting": "Waiting on malik-na to fix the conflicts",
+   "waiting": "Waiting on malik-na to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
