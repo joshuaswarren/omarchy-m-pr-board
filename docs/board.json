@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 02:30 UTC",
+ "generated": "2026-12-12 02:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -1152,6 +1152,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-10"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 299,
+   "draft": false,
+   "state": "needs review",
+   "title": "Recovery UI polish for 2.4.0 and CHANGELOG-driven release notes",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/299",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "0cd0c30f777dcc9932d5f988ab319212b6942b8d",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -4703,7 +4727,7 @@
    "waiting": "Waiting on IronsideXXVI to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "group": "contributor",
