@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 03:36 UTC",
+ "generated": "2026-12-12 04:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -23,7 +23,7 @@
    "waiting": "Waiting on LiamRay11, malik-na and DjDeveloperr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-07"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -690,7 +690,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "8fec34d0acaed48909dc48ff53924a41155f3fcc",
+   "sha": "f81a2e848f049cee2a69559df5bf350ab2443628",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
@@ -2327,7 +2327,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-24"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2351,7 +2351,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2362,20 +2362,20 @@
    "title": "Collect Touch ID calibration on every Mac with the sensor",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/183",
    "owner": "DjDeveloperr",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "3003d8440feb7c4a0add8c5bdf795ccc68e6dd6e",
+   "sha": "c005bd1707c71932d71db5e140a919fa7d286b6d",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-01"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2399,7 +2399,7 @@
    "waiting": "Waiting on DjDeveloperr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-23"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2423,7 +2423,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2435,19 +2435,19 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/192",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "57caa5a8be398a1cae8027d086e7b7bc4bf58a87",
+   "sha": "96042c066f65e65c16f2c9677db6e1ab97ec7fc8",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2471,7 +2471,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2495,7 +2495,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2519,7 +2519,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2543,7 +2543,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2567,7 +2567,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2591,7 +2591,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2615,7 +2615,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-05"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2639,7 +2639,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2663,7 +2663,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-08"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2687,7 +2687,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2700,7 +2700,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
