@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 06:06 UTC",
+ "generated": "2026-12-12 06:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -2231,7 +2231,7 @@
    "waiting": "Waiting on malik-na to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-09"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2483,7 +2483,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/194",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -2771,7 +2771,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/400",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
@@ -3523,6 +3523,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "bbe4dea5315f835ae48b31c9750b7a99a98b46f7",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-12"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 664,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: stage high-capacity ANS2 XTS queue placement for 7.3",
+   "url": "https://github.com/omacom/linux-aurora/pull/664",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "3e102f17709ea1fb8b8ff25a1a80990155d13256",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
