@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 15:04 UTC",
+ "generated": "2026-12-12 15:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -5308,6 +5308,30 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 294,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: accept aurora-g15 render driver in J514C wait-for-display",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/294",
+   "owner": "crkva",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "0e9193f6cabdf16d85c291bc9be9b95f36a958f3",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-12"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 296,
    "draft": false,
    "state": "ready to merge",
@@ -7080,30 +7104,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-08"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 294,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: accept aurora-g15 render driver in J514C wait-for-display",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/294",
-   "owner": "crkva",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "c9a414350367edb21c951073b2db32572b9934aa",
-   "evidence": "",
-   "waiting": "Waiting on crkva to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-10"
   },
   {
    "group": "other",
