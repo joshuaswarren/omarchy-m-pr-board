@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 00:47 UTC",
+ "generated": "2026-12-12 01:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -748,23 +748,23 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 395,
+   "number": 396,
    "draft": false,
    "state": "needs review",
-   "title": "tools/upgrade: add in-place stub grow preflight and 27.2 1TR pairing steps",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/395",
+   "title": "docs: distinguish Linux slot inputs from in-place upgrade checks",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/396",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "928ac5b000c87951c5f5799ea39476716f8864ff",
+   "sha": "6064af2fa92d9c2bb36228a3d987ac5962b06a6f",
    "evidence": "",
-   "waiting": "Waiting on Acelogic and scottjones for an approving review",
+   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-12"
