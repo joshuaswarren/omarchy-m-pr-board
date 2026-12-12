@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 02:04 UTC",
+ "generated": "2026-12-12 02:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -5307,6 +5307,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 663,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry.toml: carry Apple Silicon HDMI HDR (#3777, #5721) and fw 13.5 panel EDR (#5748)",
+   "url": "https://github.com/omacom/linux-aurora/pull/663",
+   "owner": "avillagran",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "9a537bba1f1b21b30ca53bab43df8832889de8cb",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-12"
+  },
+  {
+   "group": "other",
    "repo": "omacom/mesa",
    "number": 26,
    "draft": false,
@@ -8010,7 +8034,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "27de3659edbeda013a11b4ea8cdcfe242fa781dc",
+   "sha": "2db470ba97b9f0848b1e84d515910f0d9c5c191a",
    "evidence": "",
    "waiting": "Waiting on sapoepsilon to mark it ready",
    "act": false,
