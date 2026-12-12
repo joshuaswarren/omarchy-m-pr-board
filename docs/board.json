@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 05:34 UTC",
+ "generated": "2026-12-12 06:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -239,7 +239,7 @@
    "waiting": "Waiting on DjDeveloperr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-09"
+   "updated": "2026-12-12"
   },
   {
    "group": "team",
@@ -2675,7 +2675,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/256",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -2723,7 +2723,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/397",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -3463,7 +3463,7 @@
    "number": 660,
    "draft": true,
    "state": "held",
-   "title": "carry.toml: intake aurora-silicon main c0f2c875bcdd, retire 31, rebase 8 carries",
+   "title": "carry.toml: intake aurora-silicon main c0f2c875bcdd, retire 31, rebase 8 carries + #5856",
    "url": "https://github.com/omacom/linux-aurora/pull/660",
    "owner": "maralcbr",
    "merge": "mergeable",
@@ -3474,7 +3474,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "9ff87eaccffb508654922b446b65455225bfa256",
+   "sha": "22cfb236476a9423e4e870f209616047c87b538f",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
@@ -7906,7 +7906,7 @@
    "title": "KVM: arm64: handle Apple PAuth state for VMs that enable KVM_CAP_ARM_APPLE_PAUTH (stacked on #647)",
    "url": "https://github.com/omacom/linux-aurora/pull/649",
    "owner": "sapoepsilon",
-   "merge": "unknown",
+   "merge": "mergeable",
    "checks": "none",
    "approvals": "not required",
    "maclab": "not run",
@@ -7914,12 +7914,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "7db7f1aec7ec4b3917bf517cfdb6f83c644bd641",
+   "sha": "b66d341570efd8808a9df5c683adc6da128846ed",
    "evidence": "",
    "waiting": "Waiting on sapoepsilon to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "group": "other",
