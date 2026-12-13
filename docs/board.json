@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 01:04 UTC",
+ "generated": "2026-12-13 01:29 UTC",
  "rows": [
   {
    "group": "team",
@@ -7639,7 +7639,7 @@
    "number": 303,
    "draft": true,
    "state": "held",
-   "title": "Allow opt-in side-by-side Omarchy installs on any build",
+   "title": "Offer a checkbox to install a second copy of Omarchy",
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/303",
    "owner": "sapoepsilon",
    "merge": "mergeable",
