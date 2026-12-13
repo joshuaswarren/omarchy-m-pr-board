@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 04:28 UTC",
+ "generated": "2026-12-13 06:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -1128,6 +1128,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-10"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 307,
+   "draft": false,
+   "state": "needs review",
+   "title": "docs: update README download links to 2.4.1",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/307",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "51e6190afc4776caf1f3aa70566b511333e15338",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "team",
@@ -4296,6 +4320,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-11"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 306,
+   "draft": false,
+   "state": "needs review",
+   "title": "Pin app 2.4.1 in the release pipeline",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/306",
+   "owner": "github-actions",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "155753b9b165ebaef3a4be132519c8b81a35db21",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "contributor",
