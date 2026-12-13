@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 03:05 UTC",
+ "generated": "2026-12-13 03:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -1163,7 +1163,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/305",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
