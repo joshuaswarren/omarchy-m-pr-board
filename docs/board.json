@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 13:04 UTC",
+ "generated": "2026-12-13 13:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -2709,6 +2709,30 @@
    "sha": "d5490ce833103e95bf39e235f496855b5f78ec90",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 420,
+   "draft": true,
+   "state": "held",
+   "title": "tools/upgrade: reconcile interrupted startup policy renames",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/420",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "5268ce5430c4ec072f3276c4fceb64c8ec4732cb",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-13"
