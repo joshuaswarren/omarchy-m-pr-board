@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 00:04 UTC",
+ "generated": "2026-12-13 00:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -7180,30 +7180,6 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 255,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: offer Touch ID on the 14-inch M5 Pro (J714s)",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/255",
-   "owner": "tony-nexartis",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "6c61069ce925381a616bd13a1ecedb359aa24636",
-   "evidence": "",
-   "waiting": "Waiting on tony-nexartis to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-11"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 293,
    "draft": false,
    "state": "needs fixes",
@@ -7272,6 +7248,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 255,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: offer Touch ID on the 14-inch M5 Pro (J714s)",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/255",
+   "owner": "tony-nexartis",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "93aa8682292a7e59de783604071f1aea3d0d3921",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "other",
