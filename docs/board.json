@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 00:52 UTC",
+ "generated": "2026-12-13 01:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -7632,6 +7632,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 303,
+   "draft": true,
+   "state": "held",
+   "title": "Allow opt-in side-by-side Omarchy installs on any build",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/303",
+   "owner": "sapoepsilon",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "d6e3035038b0a5f77228ea8866b0a56bdc8b115a",
+   "evidence": "",
+   "waiting": "Waiting on sapoepsilon to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "other",
