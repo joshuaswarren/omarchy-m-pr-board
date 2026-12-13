@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 17:34 UTC",
+ "generated": "2026-12-13 18:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -2208,6 +2208,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 669,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry aurora-silicon/linux#6070 (G17 AC inter-frame power hold & warm-resume effort)",
+   "url": "https://github.com/omacom/linux-aurora/pull/669",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "1ede179e60c43e038ffeba3ba34a22dda164b802",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "team",
