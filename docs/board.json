@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 10:34 UTC",
+ "generated": "2026-12-13 11:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -780,13 +780,13 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "cb2cb6a5e8bd39f412d2998865b84464821dac7a",
+   "sha": "3bd12b728626b707491fa89d140c06edf6d2b6b7",
    "evidence": "",
    "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
