@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 07:34 UTC",
+ "generated": "2026-12-13 08:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -732,7 +732,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -5658,7 +5658,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "0c2c0eaa111af1ae2b5c40f54b968dc8bedb2f5c",
+   "sha": "f21ff3083eba935d25cfe4858c91559cb60e5e1e",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
