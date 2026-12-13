@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 11:23 UTC",
+ "generated": "2026-12-13 11:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -779,7 +779,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/406",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -1546,20 +1546,20 @@
    "title": "asahi: don't log the designed DRM_ASAHI_BIND_CACHED refusal as an ioctl failure",
    "url": "https://github.com/omacom/mesa/pull/94",
    "owner": "joshuaswarren",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "failing: policy, pr-text / pr-text",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy, pr-text / pr-text",
    "can_merge": false,
-   "sha": "4048055401133f7d3174f584c308e6f3aacb4b59",
+   "sha": "fadf4c6853b9887c1de0bd582be6eb406d73c90e",
    "evidence": "",
-   "waiting": "Waiting on joshuaswarren to fix the conflicts",
+   "waiting": "Waiting on joshuaswarren to fix the failing check: policy, pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "group": "team",
@@ -4032,6 +4032,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-11"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 413,
+   "draft": false,
+   "state": "needs review",
+   "title": "policy: qualify J813 (13-inch M5 MacBook Air) on the macOS 27.2 (26B123) stub",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/413",
+   "owner": "sithglan",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "d1c1dc337e037b21da7651022448f5bb97331e11",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "contributor",
