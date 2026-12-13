@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 02:04 UTC",
+ "generated": "2026-12-13 02:31 UTC",
  "rows": [
   {
    "group": "team",
@@ -4035,30 +4035,6 @@
   },
   {
    "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 307,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac: map ALT to OPT in platform key-names",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/307",
-   "owner": "IronsideXXVI",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "8be6254b23a7eb4db6cf15a278c330887b535144",
-   "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-12"
-  },
-  {
-   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 154,
    "draft": false,
@@ -4680,6 +4656,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-11"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 307,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: map ALT to OPT in platform key-names",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/307",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "bfc32b5848bef55f8fff6674433cbbe564d9a968",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "contributor",
