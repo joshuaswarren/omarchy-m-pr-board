@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 22:04 UTC",
+ "generated": "2026-12-13 22:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -2619,6 +2619,30 @@
   },
   {
    "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 463,
+   "draft": true,
+   "state": "held",
+   "title": "upgrade: prepare the slim Stage 1 pair for Mach-O launchers",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/463",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "ef98a1018896b68fcbec48914f0ba6fe490c4469",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
+  },
+  {
+   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 122,
    "draft": true,
@@ -3960,6 +3984,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-11"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 313,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: match Apple<chassis>Mic cards in omarchy-audio-asahi-mic-map",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/313",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "a4459a4eabec8038119e91788ee96dc5695d565c",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-13"
   },
   {
    "group": "contributor",
