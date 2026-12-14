@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 23:34 UTC",
+ "generated": "2026-12-14 00:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -787,30 +787,6 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "88de8e999d8ad4d0400e234204526c7cacfb7ab3",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic and malik-na for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-13"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 464,
-   "draft": false,
-   "state": "needs review",
-   "title": "tests/wifi: bind AF_UNIX socket relative to the fixture directory",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/464",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "f5c6fb4accc47eff2703448bd565ec75fa5d8696",
    "evidence": "",
    "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
