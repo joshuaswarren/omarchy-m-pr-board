@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 19:23 UTC",
+ "generated": "2026-12-14 20:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -810,7 +810,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "5e2cc22e57a92a9d879f88ce5a55cce146b8b371",
+   "sha": "6c44c138944ff2b5dffdf83bf15993f6a11161b7",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr for an approving review",
    "act": true,
@@ -3480,6 +3480,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-01"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/mesa",
+   "number": 96,
+   "draft": true,
+   "state": "held",
+   "title": "Sync integration/aurora-7.3 with aurora-wip 2c052ecafefa (aurora-7.3.0-9)",
+   "url": "https://github.com/omacom/mesa/pull/96",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "failing: policy",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "90e59deb10f9ccff9e9c999722c64b7cb76fdf7c",
+   "evidence": "",
+   "waiting": "Waiting on malik-na to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
   },
   {
    "group": "team",
