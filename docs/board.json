@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 14:29 UTC",
+ "generated": "2026-12-14 15:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -1464,30 +1464,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/mesa",
-   "number": 94,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "asahi: don't log the designed DRM_ASAHI_BIND_CACHED refusal as an ioctl failure",
-   "url": "https://github.com/omacom/mesa/pull/94",
-   "owner": "joshuaswarren",
-   "merge": "mergeable",
-   "checks": "failing: policy, pr-text / pr-text",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: policy, pr-text / pr-text",
-   "can_merge": false,
-   "sha": "fadf4c6853b9887c1de0bd582be6eb406d73c90e",
-   "evidence": "",
-   "waiting": "Waiting on joshuaswarren to fix the failing check: policy, pr-text / pr-text",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-14"
   },
   {
    "group": "team",
@@ -3411,6 +3387,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 671,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: intake aurora-silicon main 1ade2939537b, retire 3, rebase 6 carries (aurora-7.3.0-15)",
+   "url": "https://github.com/omacom/linux-aurora/pull/671",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "edddf695d7f0eb0656723bab1c17061b574edf74",
+   "evidence": "",
+   "waiting": "Waiting on malik-na to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
+  },
+  {
+   "group": "team",
    "repo": "omacom/mesa",
    "number": 7,
    "draft": true,
@@ -4220,10 +4220,10 @@
    "can_merge": true,
    "sha": "a4459a4eabec8038119e91788ee96dc5695d565c",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "group": "contributor",
