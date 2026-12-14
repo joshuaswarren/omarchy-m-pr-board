@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 20:24 UTC",
+ "generated": "2026-12-14 21:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -768,6 +768,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-12"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 320,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: expose single stereo built-in microphone via WirePlumber",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/320",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "c938b12560819cef48527f3b917e155de40cc043",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
   },
   {
    "group": "team",
@@ -4611,6 +4635,30 @@
   },
   {
    "group": "contributor",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 314,
+   "draft": false,
+   "state": "needs review",
+   "title": "Pin app 2.4.2 in the release pipeline",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/314",
+   "owner": "github-actions",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "020d51502faff39462b9b1db1cc7be359865fff7",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 180,
    "draft": false,
@@ -5831,7 +5879,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "group": "other",
