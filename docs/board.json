@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 14:04 UTC",
+ "generated": "2026-12-14 14:29 UTC",
  "rows": [
   {
    "group": "team",
@@ -771,6 +771,30 @@
   },
   {
    "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 505,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: land the UI rebuild from next (0.2.0 Alpha 1)",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/505",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "511eec044490d772cbc5d0b980a6bea3fb63bb82",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
+  },
+  {
+   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 110,
    "draft": false,
@@ -1227,30 +1251,6 @@
   },
   {
    "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 500,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "installer: land the UI rebuild from next",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/500",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "failing: pr-text / pr-text",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: pr-text / pr-text",
-   "can_merge": false,
-   "sha": "d11a6c3c3f1271603acc1323628333896aaabec0",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-14"
-  },
-  {
-   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 191,
    "draft": false,
@@ -1487,7 +1487,7 @@
    "waiting": "Waiting on joshuaswarren to fix the failing check: policy, pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "group": "team",
