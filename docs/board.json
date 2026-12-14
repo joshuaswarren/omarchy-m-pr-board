@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 21:05 UTC",
+ "generated": "2026-12-14 21:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -4635,30 +4635,6 @@
   },
   {
    "group": "contributor",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 314,
-   "draft": false,
-   "state": "needs review",
-   "title": "Pin app 2.4.2 in the release pipeline",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/314",
-   "owner": "github-actions",
-   "merge": "mergeable",
-   "checks": "none",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "020d51502faff39462b9b1db1cc7be359865fff7",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-14"
-  },
-  {
-   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 180,
    "draft": false,
@@ -4920,6 +4896,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-13"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 314,
+   "draft": false,
+   "state": "waiting",
+   "title": "Pin app 2.4.2 in the release pipeline",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/314",
+   "owner": "github-actions",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "020d51502faff39462b9b1db1cc7be359865fff7",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
   },
   {
    "group": "contributor",
