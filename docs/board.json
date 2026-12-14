@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 00:04 UTC",
+ "generated": "2026-12-14 00:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -2640,6 +2640,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-13"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 465,
+   "draft": true,
+   "state": "held",
+   "title": "upgrade: check which volume started Linux after Recovery",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/465",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "c21bc3d37aa481edeba110ed314ef4cb3e2ce70a",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-14"
   },
   {
    "group": "team",
