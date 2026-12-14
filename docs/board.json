@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:34 UTC",
+ "generated": "2026-12-14 11:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -791,7 +791,7 @@
    "waiting": "Waiting on LiamRay11, maralcbr and joshuaswarren for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "group": "team",
@@ -1224,30 +1224,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-10-22"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 117,
-   "draft": false,
-   "state": "needs review",
-   "title": "Offer Install or Try in a VM, and run the VM in the installer",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/117",
-   "owner": "themartiano",
-   "merge": "unknown",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "8217b7ff6031359416a4a97295eead3f139b460d",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-10-27"
   },
   {
    "group": "team",
@@ -1728,6 +1704,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-11-05"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 117,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "Offer Install or Try in a VM, and run the VM in the installer",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/117",
+   "owner": "themartiano",
+   "merge": "conflicts",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Merge conflicts",
+   "blocker": "Merge conflicts with the base branch",
+   "can_merge": false,
+   "sha": "8217b7ff6031359416a4a97295eead3f139b460d",
+   "evidence": "",
+   "waiting": "Waiting on themartiano to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-10-27"
   },
   {
    "group": "team",
@@ -2290,20 +2290,20 @@
    "title": "Recovery: lay out a fresh whole disk from recoveryOS (disk stage)",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/192",
    "owner": "RyanTheTide",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "96042c066f65e65c16f2c9677db6e1ab97ec7fc8",
+   "sha": "91129ed750d5e15642cd3c2f3447771388d4f2b8",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-14"
   },
   {
    "group": "team",

@@ -20,7 +20,7 @@ PR installer 50 by maralcbr: Needs an approving review.
 PR installer 107 by maralcbr: Needs an approving review.
 PR installer 114 by Acelogic: Needs an approving review.
 PR installer 115 by maralcbr: Needs an approving review.
-PR installer 117 by themartiano: Needs an approving review.
+PR installer 128 by joshuaswarren: Needs an approving review.
 ...and 40 more on the board.
 62 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
