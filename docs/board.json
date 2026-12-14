@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 20:04 UTC",
+ "generated": "2026-12-14 20:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -812,7 +812,7 @@
    "can_merge": false,
    "sha": "6c44c138944ff2b5dffdf83bf15993f6a11161b7",
    "evidence": "",
-   "waiting": "Waiting on DjDeveloperr for an approving review",
+   "waiting": "Waiting on DjDeveloperr and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-14"
@@ -3487,7 +3487,7 @@
    "number": 96,
    "draft": true,
    "state": "held",
-   "title": "Sync integration/aurora-7.3 with aurora-wip 2c052ecafefa (aurora-7.3.0-9)",
+   "title": "Sync integration/aurora-7.3 with aurora-wip 2c052ecafefa (aurora-7.3.0-11)",
    "url": "https://github.com/omacom/mesa/pull/96",
    "owner": "malik-na",
    "merge": "mergeable",
@@ -3498,7 +3498,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "90e59deb10f9ccff9e9c999722c64b7cb76fdf7c",
+   "sha": "0e921ed75e421326a8eb7b8f23a45aef0ca3a08c",
    "evidence": "",
    "waiting": "Waiting on malik-na to mark it ready",
    "act": false,
