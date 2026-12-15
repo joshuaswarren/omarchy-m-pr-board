@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 18:30 UTC",
+ "generated": "2026-12-15 18:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -3322,20 +3322,20 @@
    "title": "M4 Air: collect the M4 camera tuning",
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/251",
    "owner": "themartiano",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "9aab4e27a5ac0beaca87ec5ad822e55312a6a7d8",
+   "sha": "4a3f2943c20023ab4be6800495add9ddca7b42ea",
    "evidence": "",
    "waiting": "Waiting on themartiano to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "group": "team",
