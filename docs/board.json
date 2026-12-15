@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 00:48 UTC",
+ "generated": "2026-12-15 01:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -2803,6 +2803,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "34ff24f7bea22888a6ee514766949e49df4fda8a",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 533,
+   "draft": true,
+   "state": "held",
+   "title": "Installer: supply the per-Mac certificate chain for Magic Keyboard Touch ID",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/533",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "20d54def70f91af4938b1852a9f54c7803829f25",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
