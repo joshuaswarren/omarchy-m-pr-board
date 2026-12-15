@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 15:26 UTC",
+ "generated": "2026-12-15 16:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -3223,7 +3223,7 @@
    "number": 671,
    "draft": true,
    "state": "held",
-   "title": "carry.toml: intake aurora-silicon main 1ade2939537b, retire 3, carry 7 (aurora-7.3.0-17)",
+   "title": "carry.toml: intake aurora-silicon main 1ade2939537b, retire 3, carry 8 (aurora-7.3.0-18)",
    "url": "https://github.com/omacom/linux-aurora/pull/671",
    "owner": "malik-na",
    "merge": "mergeable",
@@ -7615,10 +7615,10 @@
    "number": 663,
    "draft": true,
    "state": "held",
-   "title": "carry.toml: carry HDMI PQ 4:2:2 fallback (#5721) and fw 13.5 panel EDR (#5748)",
+   "title": "carry.toml: carry HDMI PQ 4:2:2 (#5721) and internal panel EDR (#5675, #5748, #5938)",
    "url": "https://github.com/omacom/linux-aurora/pull/663",
    "owner": "avillagran",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "none",
    "approvals": "not required",
    "maclab": "not run",
@@ -7626,12 +7626,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "5d5f36abfeb9ded28e7bd027c4244a7ac6eba058",
+   "sha": "2583d194a04303a0c9ecb27ca6a4d7c0a392052b",
    "evidence": "",
    "waiting": "Waiting on avillagran to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-15"
   },
   {
    "group": "other",
@@ -7847,7 +7847,7 @@
    "waiting": "Waiting on sapoepsilon to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   }
  ],
  "unreadable": []
