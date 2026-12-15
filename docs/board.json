@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 23:04 UTC",
+ "generated": "2026-12-15 23:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -4557,6 +4557,30 @@
    "sha": "6ecb9c60b3c46681c8dc3fff7afd8a1ece5ba775",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 537,
+   "draft": false,
+   "state": "waiting",
+   "title": "inventory: treat stub volumes as OS containers even without readable SystemVersion",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/537",
+   "owner": "niteria",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "9ceebb88bf4c028fba8c9ecb953f5b77e047335b",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-15"
