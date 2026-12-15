@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 08:04 UTC",
+ "generated": "2026-12-15 08:31 UTC",
  "rows": [
   {
    "group": "team",
@@ -789,6 +789,30 @@
    "sha": "f1cc467eae0829c1a458a2e9dc7113b1799b2e06",
    "evidence": "",
    "waiting": "Waiting on Acelogic and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 398,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: match camera setfiles to the selected restore image",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/398",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "8ff821a14ae49997e99a39863cb0296f2a518ccd",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-15"
@@ -2291,7 +2315,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/190",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -2520,30 +2544,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 398,
-   "draft": true,
-   "state": "held",
-   "title": "installer: match camera setfiles to the selected restore image",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/398",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Draft",
-   "blocker": "Draft",
-   "can_merge": false,
-   "sha": "8ff821a14ae49997e99a39863cb0296f2a518ccd",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to mark it ready",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-15"
   },
   {
    "group": "team",
@@ -4895,7 +4895,7 @@
    "waiting": "Waiting on jgoyvaerts to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -7559,7 +7559,7 @@
    "waiting": "Waiting on Nissoco23 to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "other",
