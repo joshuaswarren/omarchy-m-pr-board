@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 18:04 UTC",
+ "generated": "2026-12-15 18:30 UTC",
  "rows": [
   {
    "group": "team",
@@ -6779,7 +6779,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/303",
    "owner": "sapoepsilon",
    "merge": "conflicts",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
