@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 13:34 UTC",
+ "generated": "2026-12-15 14:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -748,6 +748,30 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
+   "number": 472,
+   "draft": false,
+   "state": "needs review",
+   "title": "Require the matching 27.2 stub for fresh installs on all 65 models",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/472",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "a0e5eb98cc1987a9d5212412826df997a5be01e1",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
    "number": 533,
    "draft": false,
    "state": "needs review",
@@ -1224,30 +1248,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-14"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 472,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "Require the matching 27.2 stub for fresh installs on all 65 models",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/472",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "failing: uefi-only-boot-bin",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: uefi-only-boot-bin",
-   "can_merge": false,
-   "sha": "f13821399e2cc4719c841d6461d816f0c775224b",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to fix the failing check: uefi-only-boot-bin",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-15"
   },
   {
    "group": "team",
