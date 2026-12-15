@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 02:34 UTC",
+ "generated": "2026-12-15 03:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -803,7 +803,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/469",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -3858,12 +3858,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "34b45ce90dbc1ee998d9556f35cb68c0e93cbad6",
+   "sha": "ab4089c45248989728ea276a1581c4e4446cd60f",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -4122,12 +4122,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "fab016d96d4ae093868532697a6a709e0bd5673e",
+   "sha": "0e2f68b8212eb55dd0bffea31e843af99f2bc49e",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -4338,12 +4338,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "a4459a4eabec8038119e91788ee96dc5695d565c",
+   "sha": "6ecb9c60b3c46681c8dc3fff7afd8a1ece5ba775",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -4810,20 +4810,20 @@
    "title": "Follow the room light with the keyboard backlight",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/142",
    "owner": "IronsideXXVI",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "287043a4ef89744f1f62fd0896791d11f92820f9",
+   "sha": "942108dcbcf676582a309d73f8573a87d884fc90",
    "evidence": "",
-   "waiting": "Waiting on IronsideXXVI to fix the conflicts",
+   "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -4871,7 +4871,7 @@
    "waiting": "Waiting on IronsideXXVI to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -4914,12 +4914,12 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "4785bc15cec73aea16b78e5baf735bb2ea26c586",
+   "sha": "4c8a73ec885230701a32d8c61d75d3b77cea2c8c",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
