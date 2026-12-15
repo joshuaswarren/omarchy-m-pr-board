@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 00:05 UTC",
+ "generated": "2026-12-15 00:48 UTC",
  "rows": [
   {
    "group": "team",
@@ -47,7 +47,7 @@
    "waiting": "Waiting on LiamRay11 and malik-na to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "team",
@@ -2791,7 +2791,7 @@
    "number": 524,
    "draft": true,
    "state": "held",
-   "title": "tools/upgrade: preserve backups and recheck power and startup state before growth",
+   "title": "tools/upgrade: guard Linux stub growth, staging and cancellation",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/524",
    "owner": "RyanTheTide",
    "merge": "mergeable",
@@ -2802,55 +2802,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "7eb19e726880b5f56f3fc67f04b0dd81907a8fe7",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to mark it ready",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-14"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 526,
-   "draft": true,
-   "state": "held",
-   "title": "tools/upgrade: verify the live Linux partition mapping before APFS growth",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/526",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Draft",
-   "blocker": "Draft",
-   "can_merge": false,
-   "sha": "102a2013feac50245aeb5715cb0461864fc71058",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to mark it ready",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-14"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 528,
-   "draft": true,
-   "state": "held",
-   "title": "tools/upgrade: require the staging record before cancelling",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/528",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Draft",
-   "blocker": "Draft",
-   "can_merge": false,
-   "sha": "24555cc17cfd276d7ea1f4946e6a1b292a34fa1d",
+   "sha": "34ff24f7bea22888a6ee514766949e49df4fda8a",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
@@ -3511,7 +3463,7 @@
    "number": 671,
    "draft": true,
    "state": "held",
-   "title": "carry.toml: intake aurora-silicon main 1ade2939537b, retire 3, rebase 6 carries (aurora-7.3.0-16)",
+   "title": "carry.toml: intake aurora-silicon main 1ade2939537b, retire 3, carry 7 (aurora-7.3.0-17)",
    "url": "https://github.com/omacom/linux-aurora/pull/671",
    "owner": "malik-na",
    "merge": "mergeable",
@@ -3522,12 +3474,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "b989d07ba014e9fe1f7fe0de680b6afd66427a6f",
+   "sha": "10db1d566975903fbfe039bf26f0a22bd8a1b3d8",
    "evidence": "",
    "waiting": "Waiting on malik-na to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "team",
@@ -4391,7 +4343,7 @@
    "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -4703,7 +4655,7 @@
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "contributor",
@@ -5562,12 +5514,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "ebe486f118b68674554de65fc54e2e936a2e015c",
+   "sha": "c8d95f213fab44373abbf139df9970c35e799da5",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-23"
+   "updated": "2026-12-15"
   },
   {
    "group": "other",
@@ -7434,12 +7386,12 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by scottjones",
    "can_merge": false,
-   "sha": "74ab35f988e330ddd6ac259cec432f8afbaf8c48",
+   "sha": "5c63bb29591f0222044b369bd9c524f2fc9a177d",
    "evidence": "",
    "waiting": "Waiting on chrisohearn to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-15"
   },
   {
    "group": "other",
