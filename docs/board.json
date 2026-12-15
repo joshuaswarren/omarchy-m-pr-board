@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 14:04 UTC",
+ "generated": "2026-12-15 14:27 UTC",
  "rows": [
   {
    "group": "team",
@@ -599,7 +599,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "group": "team",
@@ -741,30 +741,6 @@
    "sha": "8fc3a2deeee4c568075116751bc3fab2c71a1a07",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-15"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 472,
-   "draft": false,
-   "state": "needs review",
-   "title": "Require the matching 27.2 stub for fresh installs on all 65 models",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/472",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "a0e5eb98cc1987a9d5212412826df997a5be01e1",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-15"
@@ -1248,6 +1224,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-14"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 472,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "Require the matching 27.2 stub for fresh installs on all 65 models",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/472",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: uefi-only-boot-bin",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: uefi-only-boot-bin",
+   "can_merge": false,
+   "sha": "a0e5eb98cc1987a9d5212412826df997a5be01e1",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: uefi-only-boot-bin",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
   },
   {
    "group": "team",
@@ -5184,6 +5184,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-12"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 677,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "wifi: mt7932: cap TX0 frames held by the firmware at 128",
+   "url": "https://github.com/omacom/linux-aurora/pull/677",
+   "owner": "NEDOSTUPN0",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "949ef3a6e7260b497ed3d40de45443ec396ac96d",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
   },
   {
    "group": "other",
