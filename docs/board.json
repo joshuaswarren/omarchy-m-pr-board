@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 02:31 UTC",
+ "generated": "2026-12-15 02:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -843,30 +843,6 @@
   },
   {
    "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 524,
-   "draft": false,
-   "state": "needs review",
-   "title": "tools/upgrade: integrate Linux stub growth, staging and cancellation recovery",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/524",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "34ff24f7bea22888a6ee514766949e49df4fda8a",
-   "evidence": "",
-   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-15"
-  },
-  {
-   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 110,
    "draft": false,
@@ -1320,6 +1296,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-14"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 524,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "tools/upgrade: integrate Linux stub growth, staging and cancellation recovery",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/524",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "34ff24f7bea22888a6ee514766949e49df4fda8a",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-15"
   },
   {
    "group": "team",
