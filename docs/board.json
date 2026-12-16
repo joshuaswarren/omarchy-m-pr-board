@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 11:04 UTC",
+ "generated": "2026-12-16 11:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -1378,44 +1378,20 @@
    "title": "carry: add aurora-silicon/mesa#2332 (exact single-VA sparse-buffer alias_live tracking)",
    "url": "https://github.com/omacom/mesa/pull/92",
    "owner": "maralcbr",
-   "merge": "conflicts",
+   "merge": "unknown",
    "checks": "failing: policy",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Failing check",
+   "blocker": "Failing check: policy",
    "can_merge": false,
    "sha": "fe3c2c8795cd9fde536360cae6db8b576b774244",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the conflicts",
+   "waiting": "Waiting on maralcbr to fix the failing check: policy",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/mesa",
-   "number": 96,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "Sync integration/aurora-7.3 with aurora-wip ab76cef20a40 (aurora-7.3.0-13)",
-   "url": "https://github.com/omacom/mesa/pull/96",
-   "owner": "malik-na",
-   "merge": "mergeable",
-   "checks": "failing: policy, pr-text / pr-text",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: policy, pr-text / pr-text",
-   "can_merge": false,
-   "sha": "f70f818334849fc75416d44050895cfe3d972fed",
-   "evidence": "",
-   "waiting": "Waiting on malik-na to fix the failing check: policy, pr-text / pr-text",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-15"
   },
   {
    "group": "team",
@@ -4559,7 +4535,7 @@
    "waiting": "Waiting on IronsideXXVI to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "group": "contributor",
@@ -5508,7 +5484,7 @@
    "owner": "sn0v",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -5516,10 +5492,10 @@
    "can_merge": true,
    "sha": "77f916bfb5e8a730a012de1e4661751847b7460b",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "group": "other",
@@ -5532,7 +5508,7 @@
    "owner": "tony-nexartis",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -5540,7 +5516,7 @@
    "can_merge": true,
    "sha": "2488431bfefd9d5f69e207e7ff2629dd09e68cef",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-16"
@@ -5556,7 +5532,7 @@
    "owner": "tony-nexartis",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -5564,7 +5540,7 @@
    "can_merge": true,
    "sha": "c0f42d296222776af747a391473dc2eb7131195b",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-16"
