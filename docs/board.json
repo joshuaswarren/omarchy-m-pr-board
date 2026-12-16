@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 15:05 UTC",
+ "generated": "2026-12-16 15:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -1123,6 +1123,30 @@
    "blocker": "Failing check: pr-text / pr-text",
    "can_merge": false,
    "sha": "d596ddffd089fed3b2b382d1662d53a11246a76b",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 555,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "upgrade: flush the ESP before reporting a saved Recovery job",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/555",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "f1a75f7f22927b2cc9927a7289bcd23d879ef6b3",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
