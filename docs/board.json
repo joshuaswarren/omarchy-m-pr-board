@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 04:23 UTC",
+ "generated": "2026-12-16 04:34 UTC",
  "rows": [
   {
    "group": "team",
@@ -813,6 +813,30 @@
    "sha": "61ea649c6a1591b11e650181c64ee1c4211f4a63",
    "evidence": "",
    "waiting": "Waiting on Acelogic and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 546,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: show the tool's own error when disk preparation fails",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/546",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "c24c3ea56455c74db6da7a31b2def65e9abb9e17",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-16"
@@ -2555,7 +2579,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/545",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
