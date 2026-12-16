@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 22:05 UTC",
+ "generated": "2026-12-16 22:21 UTC",
  "rows": [
   {
    "group": "team",
@@ -6819,30 +6819,6 @@
   },
   {
    "group": "other",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 552,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "asahi_firmware: ignore macOS AppleDouble and .DS_Store sidecars",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/552",
-   "owner": "tuxpepe1893",
-   "merge": "mergeable",
-   "checks": "failing: Portable checks",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: Portable checks",
-   "can_merge": false,
-   "sha": "98e0db58a8ed49b7b4d469306890613f9a2e5a2d",
-   "evidence": "",
-   "waiting": "Waiting on tuxpepe1893 to fix the failing check: Portable checks",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-16"
-  },
-  {
-   "group": "other",
    "repo": "omacom/linux-aurora",
    "number": 135,
    "draft": false,
@@ -8136,6 +8112,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-15"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 331,
+   "draft": true,
+   "state": "held",
+   "title": "omarchy-mac: offer restricted SEP startup for J313 deep sleep on 13.5",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/331",
+   "owner": "fjordnode",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "fd09535a69df49246d051f0b9fc813a36dca6f6a",
+   "evidence": "",
+   "waiting": "Waiting on fjordnode to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
   }
  ],
  "unreadable": []
