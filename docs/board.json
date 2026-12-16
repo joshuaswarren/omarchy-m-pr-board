@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 13:34 UTC",
+ "generated": "2026-12-16 14:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1104,6 +1104,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-11"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 553,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "upgrade: verify the staged Stage 1 file before replacing the ESP job",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/553",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "d596ddffd089fed3b2b382d1662d53a11246a76b",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
   },
   {
    "group": "team",
@@ -3359,7 +3383,7 @@
    "waiting": "Waiting on themartiano to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-16"
   },
   {
    "group": "team",
@@ -3936,6 +3960,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-14"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 328,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: skip speakersafetyd profiles missing [Globals]/visense_pcm",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/328",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "19958555674b3a728f8a206738d5dad8b8b72b75",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
   },
   {
    "group": "contributor",
@@ -5459,19 +5507,19 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/298",
    "owner": "neilofneils404",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "none",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "c7de92ac6da46d2d294a1c7c4ef4205ad112b0ef",
+   "sha": "c2a95a1e63fd25b110038a09c3e0fc7cef0e67f5",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-16"
   },
   {
    "group": "other",
