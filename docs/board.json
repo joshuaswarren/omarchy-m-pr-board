@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 08:34 UTC",
+ "generated": "2026-12-16 09:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -780,7 +780,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -804,7 +804,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -4331,19 +4331,19 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/286",
    "owner": "allanclempe",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "none",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "4de5069ede99ca2736e7074efe3681bb7ed6c425",
+   "sha": "3b8e306356a0ae015f68b23c1e6c3364c401a3d7",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "group": "contributor",
