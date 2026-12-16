@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 00:40 UTC",
+ "generated": "2026-12-16 01:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -4564,6 +4564,30 @@
   {
    "group": "contributor",
    "repo": "aurora-silicon/aurora-installer",
+   "number": 538,
+   "draft": false,
+   "state": "waiting",
+   "title": "distributions: offer \"Aurora, based on Ubuntu 26.04\" in Developer mode",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/538",
+   "owner": "niteria",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "145d4bae1e52a95a9c5b076415216a75686c7c9f",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
    "number": 224,
    "draft": true,
    "state": "held",
@@ -7314,7 +7338,7 @@
    "kind": "Checks running",
    "blocker": "Checks still running",
    "can_merge": false,
-   "sha": "f411054fa8c056cf7ee4611eb7c258d87855236e",
+   "sha": "30178bf6929ef34e8cb160db958dd4067263badd",
    "evidence": "",
    "waiting": "Waiting on CI to finish",
    "act": false,
