@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 11:34 UTC",
+ "generated": "2026-12-16 12:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -1378,17 +1378,17 @@
    "title": "carry: add aurora-silicon/mesa#2332 (exact single-VA sparse-buffer alias_live tracking)",
    "url": "https://github.com/omacom/mesa/pull/92",
    "owner": "maralcbr",
-   "merge": "unknown",
+   "merge": "conflicts",
    "checks": "failing: policy",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: policy",
+   "kind": "Merge conflicts",
+   "blocker": "Merge conflicts with the base branch",
    "can_merge": false,
    "sha": "fe3c2c8795cd9fde536360cae6db8b576b774244",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the failing check: policy",
+   "waiting": "Waiting on maralcbr to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-12"
@@ -4659,6 +4659,30 @@
   },
   {
    "group": "other",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 547,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "firmware: display: collect per-panel and per-model display calibration",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/547",
+   "owner": "erikwb",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "511b2d8c494af0275c211c0dcc4ec3d2176beffc",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and malik-na to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
+  },
+  {
+   "group": "other",
    "repo": "omacom/linux-aurora",
    "number": 9,
    "draft": false,
@@ -5087,7 +5111,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "group": "other",
@@ -6791,7 +6815,7 @@
    "waiting": "Waiting on sapoepsilon to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "group": "other",
@@ -7317,30 +7341,6 @@
    "sha": "044f5c76b5ab708e6f3f8c1865979c8d6243aa6b",
    "evidence": "",
    "waiting": "Waiting on tony-nexartis to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-16"
-  },
-  {
-   "group": "other",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 547,
-   "draft": false,
-   "state": "waiting",
-   "title": "firmware: display: collect per-panel and per-model display calibration",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/547",
-   "owner": "erikwb",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 2",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "511b2d8c494af0275c211c0dcc4ec3d2176beffc",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-16"
