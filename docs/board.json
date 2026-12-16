@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 07:22 UTC",
+ "generated": "2026-12-16 08:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -748,11 +748,11 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 548,
+   "number": 549,
    "draft": false,
    "state": "needs review",
-   "title": "installer: list orphan Linux partitions as unused space, not a system",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/548",
+   "title": "installer: bring Choose and Space into the new design",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/549",
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
@@ -762,9 +762,9 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "3314424ddbfda7c9e3f298b278d1012274b3b082",
+   "sha": "8fa6929e0a1242c7a81ee94f5a464d39e600fc18",
    "evidence": "",
-   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
+   "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-16"
@@ -1200,6 +1200,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-11"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 548,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "installer: list orphan Linux partitions as unused space, not a system",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/548",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: macOS checks",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: macOS checks",
+   "can_merge": false,
+   "sha": "3314424ddbfda7c9e3f298b278d1012274b3b082",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: macOS checks",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-16"
   },
   {
    "group": "team",
