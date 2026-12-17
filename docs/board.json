@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 00:05 UTC",
+ "generated": "2026-12-17 00:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -4132,6 +4132,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 313,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: match Apple<chassis>Mic cards in omarchy-audio-asahi-mic-map",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/313",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "d6a9491b5feae6c2f188051e74dcb763656b7eec",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 328,
    "draft": false,
    "state": "ready to merge",
@@ -4626,12 +4650,12 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "942108dcbcf676582a309d73f8573a87d884fc90",
+   "sha": "cba130dbe8d78c4363fa7e0c186688705cb61166",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
@@ -4642,20 +4666,20 @@
    "title": "omarchy-mac: give Apple Silicon power profiles the CPU frequency floor",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/143",
    "owner": "IronsideXXVI",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "failing: Package, integration and tooling suites",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Failing check",
+   "blocker": "Failing check: Package, integration and tooling suites",
    "can_merge": false,
-   "sha": "ab4089c45248989728ea276a1581c4e4446cd60f",
+   "sha": "467399d63de06891c0d71b1b2b8f88d0da6a4efa",
    "evidence": "",
-   "waiting": "Waiting on IronsideXXVI to fix the conflicts",
+   "waiting": "Waiting on IronsideXXVI to fix the failing check: Package, integration and tooling suites",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
@@ -4703,7 +4727,7 @@
    "waiting": "Waiting on IronsideXXVI to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
@@ -4762,20 +4786,20 @@
    "title": "omarchy-mac: offer Touch ID on the 14-inch M4 MacBook Pro (J604)",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/288",
    "owner": "IronsideXXVI",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "4c8a73ec885230701a32d8c61d75d3b77cea2c8c",
+   "sha": "f5a1a7fd7c6f58b49459cf93b368d575c0a715df",
    "evidence": "",
-   "waiting": "Waiting on IronsideXXVI to fix the conflicts",
+   "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
@@ -4848,30 +4872,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-13"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 313,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: match Apple<chassis>Mic cards in omarchy-audio-asahi-mic-map",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/313",
-   "owner": "IronsideXXVI",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "6ecb9c60b3c46681c8dc3fff7afd8a1ece5ba775",
-   "evidence": "",
-   "waiting": "Waiting on IronsideXXVI to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-16"
   },
   {
    "group": "contributor",
@@ -5002,7 +5002,7 @@
    "title": "Name the 14-inch MacBook Pro M4 panel: 10-bit, Display P3",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/134",
    "owner": "IronsideXXVI",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "passing",
    "approvals": "not required",
    "maclab": "",
@@ -5010,12 +5010,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "ea288f7441197bbe96088292254d052bac84bc99",
+   "sha": "3c27fdd708c6766b8c7a9fe5081dc907c7ce87d1",
    "evidence": "",
    "waiting": "Waiting on IronsideXXVI to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-06"
+   "updated": "2026-12-17"
   },
   {
    "group": "other",
