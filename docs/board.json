@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 11:05 UTC",
+ "generated": "2026-12-17 11:21 UTC",
  "rows": [
   {
    "group": "team",
@@ -3431,7 +3431,7 @@
    "waiting": "Waiting on malik-na to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "group": "team",
@@ -4151,7 +4151,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
