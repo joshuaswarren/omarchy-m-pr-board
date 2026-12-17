@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 16:04 UTC",
+ "generated": "2026-12-17 16:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -2851,6 +2851,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "d298144aee5be888780ea29e3eabf4ef2879cedd",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 599,
+   "draft": true,
+   "state": "held",
+   "title": "installer: overlap stub cache warming and vendor firmware prefetch with local disk stages",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/599",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "9a4e0c5101ccd4f2180baa8acf5030cdcd6f64c2",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
