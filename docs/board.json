@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 02:34 UTC",
+ "generated": "2026-12-17 03:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4164,7 +4164,7 @@
    "owner": "allanclempe",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -4172,10 +4172,10 @@
    "can_merge": true,
    "sha": "7e0ac100c601fcc8c74f5613b37d67f27418b56e",
    "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
