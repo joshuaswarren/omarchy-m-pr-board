@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:05 UTC",
+ "generated": "2026-12-17 04:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -6747,6 +6747,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 303,
+   "draft": false,
+   "state": "needs review",
+   "title": "Offer a checkbox to install a second copy of Omarchy",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/303",
+   "owner": "sapoepsilon",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "680255362535b24f4f852e889150e60fb6ff6d95",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "other",
    "repo": "omacom/linux-aurora",
    "number": 135,
    "draft": false,
@@ -7008,30 +7032,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-01"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 303,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "Offer a checkbox to install a second copy of Omarchy",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/303",
-   "owner": "sapoepsilon",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "2f60a6393e0cdb6701364c18d77c8a2f964ec126",
-   "evidence": "",
-   "waiting": "Waiting on sapoepsilon to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-16"
   },
   {
    "group": "other",
@@ -8050,7 +8050,7 @@
    "title": "omarchy-mac-boot: give each install its own file system identities",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/319",
    "owner": "sapoepsilon",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "none",
    "approvals": "not required",
    "maclab": "",
@@ -8058,12 +8058,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "ae52c1c1da8206a81d07b7634060bea2c7203449",
+   "sha": "4b857c6c9ca98b100be48ae1093d256b5ead6506",
    "evidence": "",
    "waiting": "Waiting on sapoepsilon to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-17"
   }
  ],
  "unreadable": []
