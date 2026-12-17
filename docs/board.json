@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 17:21 UTC",
+ "generated": "2026-12-17 17:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -2867,7 +2867,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/599",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -3819,30 +3819,6 @@
   },
   {
    "group": "contributor",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 577,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "Add Single Boot installer option and one-shot initramfs root migration",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/577",
-   "owner": "thomasbrugman",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "8b31cb5ea3a6c8c23e7925a65fc6f4557866b0d5",
-   "evidence": "",
-   "waiting": "Waiting on LiamRay11 and maralcbr to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-17"
-  },
-  {
-   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 284,
    "draft": false,
@@ -4341,6 +4317,30 @@
    "sha": "d6a9491b5feae6c2f188051e74dcb763656b7eec",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 577,
+   "draft": false,
+   "state": "needs review",
+   "title": "Add Single Boot installer option and one-shot initramfs root migration",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/577",
+   "owner": "thomasbrugman",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "a1fe1084595f20bceb62db128eb8a50965aa3c9b",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-17"
@@ -5231,7 +5231,7 @@
    "waiting": "Waiting on LiamRay11 and malik-na to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "group": "other",
