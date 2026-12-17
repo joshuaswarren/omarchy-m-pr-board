@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 06:29 UTC",
+ "generated": "2026-12-17 07:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -1300,12 +1300,12 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 580,
+   "number": 581,
    "draft": false,
    "state": "needs fixes",
-   "title": "macOS tests: wait for both prefetch observers before releasing the replan gate",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/580",
-   "owner": "DjDeveloperr",
+   "title": "installer: fall back to filesystem free space for the staging folder",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/581",
+   "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "failing: pr-text / pr-text",
    "approvals": "approved by 1",
@@ -1314,9 +1314,9 @@
    "kind": "Failing check",
    "blocker": "Failing check: pr-text / pr-text",
    "can_merge": false,
-   "sha": "e51d69dbffec5bd17b8089bb97e4b7d834182298",
+   "sha": "2600cc375d047e3c3d106ed3b61f4437fd5fd07e",
    "evidence": "",
-   "waiting": "Waiting on DjDeveloperr to fix the failing check: pr-text / pr-text",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-17"
