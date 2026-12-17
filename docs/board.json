@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 02:05 UTC",
+ "generated": "2026-12-17 02:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -604,30 +604,6 @@
   {
    "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 286,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac-boot: add arm64.nosme default on linux-aurora",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/286",
-   "owner": "scottjones",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "f81a2e848f049cee2a69559df5bf350ab2443628",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-16"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 291,
    "draft": false,
    "state": "ready to merge",
@@ -695,7 +671,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "group": "team",
@@ -2304,6 +2280,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 286,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac-boot: add arm64.nosme default on linux-aurora",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/286",
+   "owner": "scottjones",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "2cb47482d5e0a49c8d201a74e633c26493d39004",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
   },
   {
    "group": "team",
@@ -4871,7 +4871,7 @@
    "waiting": "Waiting on allanclempe to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-13"
+   "updated": "2026-12-17"
   },
   {
    "group": "contributor",
