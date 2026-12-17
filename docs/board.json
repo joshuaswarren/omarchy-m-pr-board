@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 10:35 UTC",
+ "generated": "2026-12-17 11:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -819,6 +819,30 @@
   },
   {
    "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 585,
+   "draft": false,
+   "state": "needs review",
+   "title": "Recovery: restart with a Stage 2 the distribution updated",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/585",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "0df8c99ec05702ed50a9cf6b4bfd9bcb46ed5c61",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 110,
    "draft": false,
@@ -1187,7 +1211,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/278",
    "owner": "malik-na",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
