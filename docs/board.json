@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 07:04 UTC",
+ "generated": "2026-12-17 08:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -813,6 +813,30 @@
    "sha": "4e5d9ab28cc443f3a7eb6422ff5c3b07551be457",
    "evidence": "",
    "waiting": "Waiting on Acelogic and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 582,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: give each installation its own filesystem IDs",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/582",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "c84430d87190863138bba8ffa98ed5a0921856da",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-17"
@@ -4464,30 +4488,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-12"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/linux-aurora",
-   "number": 502,
-   "draft": false,
-   "state": "needs review",
-   "title": "net: atlantic: keep AQC113 filters above the firmware base index",
-   "url": "https://github.com/omacom/linux-aurora/pull/502",
-   "owner": "ludagoo",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "abcb70291106f790a5274db0cc76115cea549085",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-03"
   },
   {
    "group": "contributor",
