@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 05:04 UTC",
+ "generated": "2026-12-17 06:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -795,6 +795,30 @@
   },
   {
    "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 579,
+   "draft": false,
+   "state": "needs review",
+   "title": "upgrade: serialize Stage 1 job writers on the ESP",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/579",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "4e5d9ab28cc443f3a7eb6422ff5c3b07551be457",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 110,
    "draft": false,
@@ -1247,7 +1271,7 @@
    "waiting": "Waiting on RyanTheTide to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "group": "team",
@@ -1272,6 +1296,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-16"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 580,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "macOS tests: wait for both prefetch observers before releasing the replan gate",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/580",
+   "owner": "DjDeveloperr",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "e51d69dbffec5bd17b8089bb97e4b7d834182298",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr to fix the failing check: pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
   },
   {
    "group": "team",
