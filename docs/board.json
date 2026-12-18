@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 03:05 UTC",
+ "generated": "2026-12-18 03:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -940,30 +940,6 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 616,
-   "draft": false,
-   "state": "needs review",
-   "title": "Conformance: distinguish space refusals and check each desktop\u2019s published evidence",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/616",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "841292fe27369fe42adf0b2244700f2c08070fcb",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic and malik-na for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-17"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
    "number": 638,
    "draft": false,
    "state": "needs review",
@@ -1487,7 +1463,7 @@
    "waiting": "Waiting on RyanTheTide to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "group": "team",
@@ -2688,30 +2664,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-06"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 648,
-   "draft": false,
-   "state": "waiting",
-   "title": "upgrade: select the 27.2 restore build from the running Mac board",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/648",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 2",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "cb8299603d6a769ba299cadcee8ea95de7bef694",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-18"
   },
   {
    "group": "team",
