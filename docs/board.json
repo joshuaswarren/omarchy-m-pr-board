@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 04:23 UTC",
+ "generated": "2026-12-18 05:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -4588,30 +4588,6 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 300,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac: wait for M5 root-level display-subsystem DRM card in wait-for-display",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/300",
-   "owner": "allanclempe",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "25aaa757670706a20374d791f9590343ae22cc08",
-   "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-14"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 307,
    "draft": false,
    "state": "ready to merge",
@@ -5400,6 +5376,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-16"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 300,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: wait for M5 root-level display-subsystem DRM card in wait-for-display",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/300",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "f4084a61e7a07f7445aed8b5c4f322114a220f58",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-18"
   },
   {
    "group": "contributor",
