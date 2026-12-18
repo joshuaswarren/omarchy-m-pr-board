@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 16:35 UTC",
+ "generated": "2026-12-18 18:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4372,6 +4372,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 263,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac-boot: drop leftover x-systemd.growfs on encrypted upgrades",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/263",
+   "owner": "Sedmio",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "954f4fe709db88a0368c975d59aa2915cfc9b4b6",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-18"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 271,
    "draft": false,
    "state": "ready to merge",
@@ -5112,30 +5136,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-16"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 263,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac-boot: drop leftover x-systemd.growfs on encrypted upgrades",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/263",
-   "owner": "Sedmio",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "0da1b4c3da93cf8fab20c735cbc79081456fec22",
-   "evidence": "",
-   "waiting": "Waiting on Sedmio to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-06"
   },
   {
    "group": "contributor",
