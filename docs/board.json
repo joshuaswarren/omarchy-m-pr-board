@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 03:23 UTC",
+ "generated": "2026-12-18 03:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -957,6 +957,30 @@
    "sha": "34685e433afe1e915365ac7abc944649b784edbb",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-18"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 649,
+   "draft": false,
+   "state": "needs review",
+   "title": "chore: align Aura Stage 1 and UEFI Stage 2 pins to v1.0.0b23",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/649",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "6b7629b1f2d89f7576f901bdec6f6139c70d21d4",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-18"
