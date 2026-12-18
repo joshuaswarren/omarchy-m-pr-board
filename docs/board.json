@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 09:07 UTC",
+ "generated": "2026-12-18 10:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4872,6 +4872,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-12"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 322,
+   "draft": false,
+   "state": "needs review",
+   "title": "Pin engine v0.9.2-omarchy.20261216.12a0cadddbbd in the release pipeline",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/322",
+   "owner": "github-actions",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "5c978e748c19d4bc5adddea59d4785e0052229fc",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-18"
   },
   {
    "group": "contributor",
