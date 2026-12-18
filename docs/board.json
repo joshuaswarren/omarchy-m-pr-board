@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 01:05 UTC",
+ "generated": "2026-12-18 01:24 UTC",
  "rows": [
   {
    "group": "team",
@@ -167,7 +167,7 @@
    "waiting": "Waiting on Acelogic and malik-na to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "group": "team",
@@ -983,7 +983,7 @@
    "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "group": "team",
@@ -3179,7 +3179,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/643",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -8586,7 +8586,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "7f1f958421ff3c2ac2341b79132374a2636eda4d",
+   "sha": "733944eae81a82192bea45d877e80bfdc721209d",
    "evidence": "",
    "waiting": "Waiting on bedair81 to mark it ready",
    "act": false,
