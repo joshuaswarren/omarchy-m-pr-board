@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 23:35 UTC",
+ "generated": "2026-12-18 00:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -141,6 +141,30 @@
    "sha": "54a6e08390582560980997c31139a3445021347e",
    "evidence": "",
    "waiting": "Waiting on LiamRay11 and malik-na to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-17"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 641,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Select the macOS 27.2 restore build for each supported board",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/641",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "efddc4a83597f89c09bcc574a7ef85925166479b",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and malik-na to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-17"
@@ -947,7 +971,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/638",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -1439,7 +1463,7 @@
    "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "group": "team",
