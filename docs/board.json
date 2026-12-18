@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 05:35 UTC",
+ "generated": "2026-12-18 06:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -95,7 +95,7 @@
    "waiting": "Waiting on LiamRay11, scottjones and DjDeveloperr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "group": "team",
@@ -4588,6 +4588,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 300,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: wait for M5 root-level display-subsystem DRM card in wait-for-display",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/300",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "f4084a61e7a07f7445aed8b5c4f322114a220f58",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-18"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 307,
    "draft": false,
    "state": "ready to merge",
@@ -5335,7 +5359,7 @@
    "number": 301,
    "draft": false,
    "state": "needs fixes",
-   "title": "omarchy-mac: add M5 two-card DCP display environment for user sessions and greetd",
+   "title": "omarchy-mac: add M5 two-card DCP display environment for user sessions",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/301",
    "owner": "allanclempe",
    "merge": "mergeable",
@@ -5346,12 +5370,12 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by scottjones",
    "can_merge": false,
-   "sha": "ef5abe3e180c362a7ced3f4a88372d2fcd5ddc61",
+   "sha": "8851787738d701db5f8c196fa13bb06db618b5a4",
    "evidence": "",
    "waiting": "Waiting on allanclempe to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "group": "contributor",
@@ -5376,30 +5400,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-16"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 300,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: wait for M5 root-level display-subsystem DRM card in wait-for-display",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/300",
-   "owner": "allanclempe",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "f4084a61e7a07f7445aed8b5c4f322114a220f58",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-18"
   },
   {
    "group": "contributor",
