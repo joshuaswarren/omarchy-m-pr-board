@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 18:22 UTC",
+ "generated": "2026-12-19 19:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4341,6 +4341,30 @@
    "sha": "572c9ddb30744c6ac6792dcae658fb4402a337fc",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-19"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 668,
+   "draft": false,
+   "state": "needs review",
+   "title": "native: report earlierStage1 on same-distro Reset with older valid Stage 1",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/668",
+   "owner": "niteria",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "84543a8ed5e3a0e2f0e6dcd4c8d10bc715b284d9",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and maralcbr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-19"
