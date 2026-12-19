@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 19:22 UTC",
+ "generated": "2026-12-19 20:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -4356,7 +4356,7 @@
    "owner": "niteria",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
