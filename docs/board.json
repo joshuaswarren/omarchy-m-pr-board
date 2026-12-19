@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 16:05 UTC",
+ "generated": "2026-12-19 16:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -4332,7 +4332,7 @@
    "owner": "allanclempe",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
