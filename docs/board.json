@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 20:22 UTC",
+ "generated": "2026-12-19 21:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4677,6 +4677,30 @@
    "sha": "dc0c642c3ef84c8a5e9b2c51d0d5277929244fa0",
    "evidence": "",
    "waiting": "Waiting on AxxzyWasTaken to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-19"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 669,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "native: allow Erase with root-only or padded stub boot.bin",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/669",
+   "owner": "niteria",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "d2dc849ffbaedbc92f426c734b88b7b611803fc9",
+   "evidence": "",
+   "waiting": "Waiting on niteria to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-19"
