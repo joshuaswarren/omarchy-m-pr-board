@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 06:35 UTC",
+ "generated": "2026-12-19 07:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -2479,7 +2479,7 @@
    "number": 662,
    "draft": false,
    "state": "waiting",
-   "title": "installer: detect skewed system clock via SNTP and TLS cert-date errors",
+   "title": "installer: surface Date & Time guidance on TLS cert-date and signed catalog time failures",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/662",
    "owner": "DjDeveloperr",
    "merge": "mergeable",
@@ -2490,7 +2490,7 @@
    "kind": "Checks running",
    "blocker": "Checks still running",
    "can_merge": false,
-   "sha": "09fe9a93f4685f94c6583decfed3e9e92946a48c",
+   "sha": "48dd3e80ca4c5375a5a4155223e7e5ba5658bf7a",
    "evidence": "",
    "waiting": "Waiting on CI to finish",
    "act": false,
