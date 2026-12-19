@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 17:05 UTC",
+ "generated": "2026-12-19 17:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -5107,6 +5107,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "74e4107f5c9daa5c243d0b6dd0d86456db404a98",
+   "evidence": "",
+   "waiting": "Waiting on thomasbrugman to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-19"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 667,
+   "draft": true,
+   "state": "held",
+   "title": "WIP: recovery-first fresh whole-disk installation",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/667",
+   "owner": "thomasbrugman",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "666f3ae4b01b3ea467579105abd2b8dd4a425d91",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to mark it ready",
    "act": false,
