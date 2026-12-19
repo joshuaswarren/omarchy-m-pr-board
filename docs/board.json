@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 18:05 UTC",
+ "generated": "2026-12-19 18:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -5499,6 +5499,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 684,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "drm/apple, soc: enable T6031 dcpext0 on 14.7.0 firmware",
+   "url": "https://github.com/omacom/linux-aurora/pull/684",
+   "owner": "paganotoni",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "3b54fc4109e915c0a948190743b07a1142d0ef6c",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-19"
+  },
+  {
+   "group": "other",
    "repo": "omacom/mesa",
    "number": 26,
    "draft": false,
@@ -7680,30 +7704,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-17"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
-   "number": 684,
-   "draft": false,
-   "state": "waiting",
-   "title": "drm/apple, soc: enable T6031 dcpext0 on 14.7.0 firmware",
-   "url": "https://github.com/omacom/linux-aurora/pull/684",
-   "owner": "paganotoni",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "ca09ec73a74f87fd39438cba61d5c34ba2aaecde",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-19"
   },
   {
    "group": "other",
