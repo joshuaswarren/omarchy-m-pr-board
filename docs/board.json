@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 01:23 UTC",
+ "generated": "2026-12-19 01:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -8603,7 +8603,7 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/333",
    "owner": "bedair81",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
