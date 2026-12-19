@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 21:05 UTC",
+ "generated": "2026-12-19 21:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -4363,6 +4363,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "84543a8ed5e3a0e2f0e6dcd4c8d10bc715b284d9",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-19"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 670,
+   "draft": false,
+   "state": "needs review",
+   "title": "native: fix dangling pointer after mkdtemp in privateMountPoint",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/670",
+   "owner": "niteria",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "2ea042f3d046a3f7bb0b637b320fca90778d6204",
    "evidence": "",
    "waiting": "Waiting on Acelogic and maralcbr for an approving review",
    "act": true,
