@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 11:21 UTC",
+ "generated": "2026-12-19 13:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1365,30 +1365,6 @@
    "sha": "a97a7c8e9f6a7b9ada0c1c67ac8a6b9b99a5feef",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-19"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 666,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "docs: add release notes for v0.2.0-beta.2",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/666",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "failing: pr-text / pr-text",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Failing check",
-   "blocker": "Failing check: pr-text / pr-text",
-   "can_merge": false,
-   "sha": "d5105e7b4ed95b31a7964b6a515af5c99b1cc13e",
-   "evidence": "",
-   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-19"
@@ -5682,7 +5658,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "0bd08bd4a7a7eac683f1a9fbbdc9a3d4f448b0f7",
+   "sha": "ca202d304768b05d2c5e796a2d150b73a74e7905",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
