@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 22:05 UTC",
+ "generated": "2026-12-19 00:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4659,6 +4659,30 @@
   },
   {
    "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 656,
+   "draft": false,
+   "state": "needs review",
+   "title": "upgrade: preserve recovery guidance when startup selection is unreadable",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/656",
+   "owner": "AxxzyWasTaken",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "a415a5b74fd5ce0d769113a40268cde8d3ac3589",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-18"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 154,
    "draft": false,
@@ -4992,30 +5016,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-10-30"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 274,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "Add MacBook Pro 14-inch (M5 Pro, 2026) (apple,j714s) model name",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/274",
-   "owner": "tony-nexartis",
-   "merge": "conflicts",
-   "checks": "none",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "228ec4792fcc8322d3deb51efe5860195418841d",
-   "evidence": "",
-   "waiting": "Waiting on tony-nexartis to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-16"
   },
   {
    "group": "contributor",
