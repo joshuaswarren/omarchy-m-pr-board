@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 06:26 UTC",
+ "generated": "2026-12-19 06:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -2472,6 +2472,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 662,
+   "draft": false,
+   "state": "waiting",
+   "title": "installer: detect skewed system clock via SNTP and TLS cert-date errors",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/662",
+   "owner": "DjDeveloperr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "09fe9a93f4685f94c6583decfed3e9e92946a48c",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-19"
   },
   {
    "group": "team",
