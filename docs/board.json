@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 15:05 UTC",
+ "generated": "2026-12-20 15:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -899,8 +899,8 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/709",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
-   "approvals": "none yet",
+   "checks": "passing",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -1331,7 +1331,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/334",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -5442,7 +5442,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "d1b8d3510806e45c50d42eed4999f253c74c0f3b",
+   "sha": "5ea9e99a69b8b2b473eca03d5992eed68f07eb37",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to mark it ready",
    "act": false,
