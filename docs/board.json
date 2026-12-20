@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 18:23 UTC",
+ "generated": "2026-12-20 19:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -4653,6 +4653,30 @@
    "sha": "ff0da4db360b417b8f5a5c9f8eccb8f3ff2b86fa",
    "evidence": "",
    "waiting": "Waiting on Acelogic and malik-na for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-20"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 710,
+   "draft": false,
+   "state": "needs review",
+   "title": "tests: avoid 4-char hex passwords in test_stage1_owner_enrol",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/710",
+   "owner": "niteria",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "1f88aaccb58aa8c4188491939d383e979ad7c058",
+   "evidence": "",
+   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-20"
