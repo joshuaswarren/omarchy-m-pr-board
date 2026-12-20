@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 23:22 UTC",
+ "generated": "2026-12-20 23:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -551,7 +551,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "group": "team",
@@ -5202,7 +5202,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "5ea9e99a69b8b2b473eca03d5992eed68f07eb37",
+   "sha": "6a9f82276f16236c16f698139f91f0632332c9af",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to mark it ready",
    "act": false,
@@ -5904,6 +5904,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-06"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 276,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: set GST_VA_ALL_DRIVERS=1 for GStreamer VA-API on Apple Silicon",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/276",
+   "owner": "AxxzyWasTaken",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "51bc0d84a0ef83701a5f91bc2fa875bf72b940e8",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-20"
   },
   {
    "group": "other",
@@ -7656,30 +7680,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-05"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 276,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: set GST_VA_ALL_DRIVERS=1 for GStreamer VA-API on Apple Silicon",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/276",
-   "owner": "AxxzyWasTaken",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "563cb9967cd700af20d95f46f4f50ee89a57207c",
-   "evidence": "",
-   "waiting": "Waiting on AxxzyWasTaken to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-12"
   },
   {
    "group": "other",
