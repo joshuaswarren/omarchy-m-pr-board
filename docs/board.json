@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 16:04 UTC",
+ "generated": "2026-12-20 16:27 UTC",
  "rows": [
   {
    "group": "team",
@@ -1314,7 +1314,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "bd9bfcdc6b75079c28ada36a314063065190eab7",
+   "sha": "92090f263d78348459b0dfcea1728b3cefc9f9d3",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
@@ -4643,7 +4643,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/651",
    "owner": "thomasbrugman",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
