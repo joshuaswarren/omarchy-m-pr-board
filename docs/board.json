@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 21:06 UTC",
+ "generated": "2026-12-20 21:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -1384,14 +1384,14 @@
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
-   "blocker": "Changes requested by aurora-silicon-review",
+   "blocker": "Changes requested by aurora-silicon-review, DjDeveloperr",
    "can_merge": false,
    "sha": "5baec2d4aff2ab2a0911984013c48bb781913316",
    "evidence": "",
-   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
+   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review, DjDeveloperr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "group": "team",
@@ -1408,14 +1408,14 @@
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
-   "blocker": "Changes requested by aurora-silicon-review",
+   "blocker": "Changes requested by aurora-silicon-review, DjDeveloperr",
    "can_merge": false,
    "sha": "7ed74bbe0e65e753fc70cfc4f18b6908ea5435f5",
    "evidence": "",
-   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
+   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review, DjDeveloperr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "group": "team",
@@ -1432,11 +1432,11 @@
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
-   "blocker": "Changes requested by aurora-silicon-review",
+   "blocker": "Changes requested by aurora-silicon-review, DjDeveloperr",
    "can_merge": false,
    "sha": "0c28e1c1cfd8f2428dc40345d72ebea174a1c487",
    "evidence": "",
-   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
+   "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review, DjDeveloperr asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-20"
@@ -4698,7 +4698,7 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by DjDeveloperr",
    "can_merge": false,
-   "sha": "311f69dfaf29966abc26042847e4003ff7643756",
+   "sha": "2750d28833c79863c452e7a9e455227908481367",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to address the changes DjDeveloperr asked for",
    "act": false,
