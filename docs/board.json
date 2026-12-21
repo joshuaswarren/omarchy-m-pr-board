@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 12:27 UTC",
+ "generated": "2026-12-21 12:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -765,30 +765,6 @@
    "sha": "e4e4ab639b89ce334726afc9d5176c37243d1f86",
    "evidence": "",
    "waiting": "Waiting on Acelogic, malik-na and DjDeveloperr for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-21"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 719,
-   "draft": false,
-   "state": "needs review",
-   "title": "installer: say the Mac may pause while macOS makes room",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/719",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "1471df9e6262683988e3d31f7d780b8ea7f37ffc",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-21"
