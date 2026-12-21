@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 11:35 UTC",
+ "generated": "2026-12-21 12:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -780,7 +780,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "running",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -789,6 +789,30 @@
    "sha": "dc80703e99fcd1511f6867059472caf6cc189988",
    "evidence": "",
    "waiting": "Waiting on Acelogic and scottjones for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 719,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: say the Mac may pause while macOS makes room",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/719",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "1471df9e6262683988e3d31f7d780b8ea7f37ffc",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-21"
@@ -6291,6 +6315,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 355,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "mac-manual: stop `</proc` in inline code from truncating the hardware page",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/355",
+   "owner": "YU08142010",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "6216768db7ca50d9c566639fc70ffaf825723b16",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
+  },
+  {
+   "group": "other",
    "repo": "omacom/linux-aurora",
    "number": 200,
    "draft": false,
@@ -7919,7 +7967,7 @@
    "waiting": "Waiting on gohv to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-21"
   },
   {
    "group": "other",
