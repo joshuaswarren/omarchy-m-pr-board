@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 14:35 UTC",
+ "generated": "2026-12-21 15:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -2639,7 +2639,7 @@
    "waiting": "Waiting on malik-na to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-19"
+   "updated": "2026-12-21"
   },
   {
    "group": "team",
@@ -4763,7 +4763,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/724",
    "owner": "thomasbrugman",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -5394,7 +5394,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "cc228befe2c26d55c4a0b80aa142926ae52d6fb8",
+   "sha": "976e00b6065877883470db75df65701a07124e29",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to mark it ready",
    "act": false,
