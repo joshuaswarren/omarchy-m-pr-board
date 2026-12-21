@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 10:22 UTC",
+ "generated": "2026-12-21 10:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -765,6 +765,30 @@
    "sha": "6eda90ebf829bddef26c2ec8f0d337a31f77152d",
    "evidence": "",
    "waiting": "Waiting on Acelogic, malik-na and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 717,
+   "draft": false,
+   "state": "needs review",
+   "title": "github: list the maintainers team and Core as code owners",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/717",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "9db6e34da00bf46418142d8e509ad1d1f376787c",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-21"
