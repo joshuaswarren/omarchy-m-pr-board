@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 03:04 UTC",
+ "generated": "2026-12-21 03:26 UTC",
  "rows": [
   {
    "group": "team",
@@ -768,6 +768,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-20"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 714,
+   "draft": false,
+   "state": "needs review",
+   "title": "Offer to share anonymous install statistics",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/714",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "8377657154cbabfb5a95e8294142e32965429355",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and maralcbr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
   },
   {
    "group": "team",
@@ -2795,7 +2819,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/212",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
