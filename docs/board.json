@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 05:35 UTC",
+ "generated": "2026-12-21 06:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -6172,30 +6172,6 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 305,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-macos-vm: add the package that sets a Mac up as a macOS VM host",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/305",
-   "owner": "sapoepsilon",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "84df299d6ae247e57033bf996e5291a4bdf53dfb",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-21"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 322,
    "draft": false,
    "state": "ready to merge",
@@ -7968,6 +7944,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-17"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 305,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-macos-vm: add the package that sets a Mac up as a macOS VM host",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/305",
+   "owner": "sapoepsilon",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "d527ccfbe9813462c14e52d2c1ae27d958f6057c",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
   },
   {
    "group": "other",
