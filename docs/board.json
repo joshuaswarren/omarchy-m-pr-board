@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 12:05 UTC",
+ "generated": "2026-12-21 12:27 UTC",
  "rows": [
   {
    "group": "team",
@@ -772,30 +772,6 @@
   {
    "group": "team",
    "repo": "aurora-silicon/aurora-installer",
-   "number": 718,
-   "draft": false,
-   "state": "needs review",
-   "title": "installer: stop calling J316s and K114s experimental",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/718",
-   "owner": "RyanTheTide",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "dc80703e99fcd1511f6867059472caf6cc189988",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-21"
-  },
-  {
-   "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
    "number": 719,
    "draft": false,
    "state": "needs review",
@@ -803,7 +779,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/719",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
