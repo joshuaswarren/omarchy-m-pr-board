@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 10:05 UTC",
+ "generated": "2026-12-21 10:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -1485,6 +1485,30 @@
    "sha": "d3ba365a6478d6945db0e96c0976e2282b00f9a7",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 716,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "recovery: time the waits for the person and say how long signing takes",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/716",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "failing: pr-text / pr-text",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Failing check",
+   "blocker": "Failing check: pr-text / pr-text",
+   "can_merge": false,
+   "sha": "88408b83d3175acef8b4ab8d64fee25d38abd24b",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-21"
@@ -5274,12 +5298,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "bf79e80def048e8b71f458083e32a8677e7aaf7d",
+   "sha": "fe94cf07d0e18971d057c683b3dcd6ad7e678460",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "group": "contributor",
