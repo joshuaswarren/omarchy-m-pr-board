@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 13:06 UTC",
+ "generated": "2026-12-21 13:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -4611,6 +4611,30 @@
   },
   {
    "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 721,
+   "draft": false,
+   "state": "needs review",
+   "title": "whole-disk: check encrypted Btrfs copy space before removal",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/721",
+   "owner": "tuxpepe1893",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "62f59502a897337288ffab1000eda222cfa6e27a",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 154,
    "draft": false,
@@ -4895,7 +4919,7 @@
    "waiting": "Waiting on thomasbrugman to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "group": "contributor",
@@ -4919,7 +4943,7 @@
    "waiting": "Waiting on thomasbrugman to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "group": "contributor",
