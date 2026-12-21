@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 13:36 UTC",
+ "generated": "2026-12-21 14:04 UTC",
  "rows": [
   {
    "group": "team",
@@ -786,7 +786,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "4c185cfa3f01509fc4095e646e8fc0f297e087d2",
+   "sha": "4c7fc529b5f4ecdfb5d410f50a3d62404fb290d8",
    "evidence": "",
    "waiting": "Waiting on Acelogic and scottjones for an approving review",
    "act": true,
@@ -4626,7 +4626,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "62f59502a897337288ffab1000eda222cfa6e27a",
+   "sha": "016d88bb7141257680fae597d211d99806a35e2b",
    "evidence": "",
    "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
@@ -4643,7 +4643,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/722",
    "owner": "tuxpepe1893",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
