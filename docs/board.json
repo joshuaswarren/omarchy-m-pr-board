@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 12:35 UTC",
+ "generated": "2026-12-21 13:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -765,6 +765,30 @@
    "sha": "e4e4ab639b89ce334726afc9d5176c37243d1f86",
    "evidence": "",
    "waiting": "Waiting on Acelogic, malik-na and DjDeveloperr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 720,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: give Ubuntu a tile icon of our own",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/720",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "4c185cfa3f01509fc4095e646e8fc0f297e087d2",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-21"
