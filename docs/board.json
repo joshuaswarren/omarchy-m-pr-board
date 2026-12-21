@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 07:25 UTC",
+ "generated": "2026-12-21 08:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -768,6 +768,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-20"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 715,
+   "draft": false,
+   "state": "needs review",
+   "title": "ci: put the published Ubuntu profiles in the installer DMG",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/715",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "cab8836fd2b6c74e0c90f67f63e5969f97b74ea5",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
   },
   {
    "group": "team",
