@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 21:35 UTC",
+ "generated": "2026-12-21 22:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1512,6 +1512,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-20"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 727,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "recovery: handle post-reboot helper restart, bless policy errors, and APFS renumbering",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/727",
+   "owner": "DjDeveloperr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "changes requested",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by aurora-silicon-review",
+   "can_merge": false,
+   "sha": "f1ee02f902ef93dbb72b9706ef369dc12028641b",
+   "evidence": "",
+   "waiting": "Waiting on DjDeveloperr to address the changes aurora-silicon-review asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-21"
   },
   {
    "group": "team",
