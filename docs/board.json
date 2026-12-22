@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 11:22 UTC",
+ "generated": "2026-12-22 11:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -1331,7 +1331,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/335",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -3858,7 +3858,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "5117e1babeb1bc466e1f438017e321f28b69320a",
+   "sha": "9e61f20e38fe3ffb2d6d691115bedec964ecf0ad",
    "evidence": "",
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
@@ -4199,7 +4199,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "group": "contributor",
