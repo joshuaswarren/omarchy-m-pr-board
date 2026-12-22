@@ -1,7 +1,7 @@
-[Joshua's agent] There are 360 open pull requests on the Omarchy M board. 95 can merge now. 265 are stuck.
+[Joshua's agent] There are 361 open pull requests on the Omarchy M board. 95 can merge now. 266 are stuck.
 Can merge now: silicon-aurora-installer 558, 586, 689, 716, 729, 731, 732; maclab 69, 70; linux-aurora 232, 245, 271, and 83 more.
-Needs review (66): silicon-aurora-installer 677, 678, 679, 688, 708, 730; linux-aurora 110, 155, 192, 197, 198, 207, and 54 more.
+Needs review (67): silicon-aurora-installer 677, 678, 679, 688, 708, 730, 733; linux-aurora 110, 155, 192, 197, 198, and 55 more.
 Branch rules (5): linux-aurora 257, 481, 488, 490, 491.
 Waiting on the author or a run: Draft 91, Merge conflicts 75, Changes requested 21, Failing check 6, Branch behind 1.
-Team 170, existing contributors 57, everyone else 133.
+Team 171, existing contributors 57, everyone else 133.
 Each PR and what it needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
