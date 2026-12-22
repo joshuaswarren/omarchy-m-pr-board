@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 13:23 UTC",
+ "generated": "2026-12-22 13:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -956,7 +956,7 @@
    "can_merge": false,
    "sha": "99a1684cc2a0065568ffe0e8092317ece2198287",
    "evidence": "",
-   "waiting": "Waiting on Acelogic for an approving review",
+   "waiting": "Waiting on Acelogic and DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-22"
@@ -4931,7 +4931,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/743",
    "owner": "tuxpepe1893",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "approved by 2",
    "maclab": "",
    "maclab_title": "",
@@ -5219,14 +5219,14 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/735",
    "owner": "thomasbrugman",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
    "blocker": "Changes requested by aurora-silicon-review",
    "can_merge": false,
-   "sha": "914171e66cb5b2865aa36ff176e4a4d905f7fe72",
+   "sha": "6d4b278353e4284cefb83700bef9c88400c92c55",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to address the changes aurora-silicon-review asked for",
    "act": false,
