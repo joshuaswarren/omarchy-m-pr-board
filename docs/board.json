@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 04:05 UTC",
+ "generated": "2026-12-22 04:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -5194,20 +5194,20 @@
    "title": "Add an opt-in SteamOS Game Mode profile",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/224",
    "owner": "jgoyvaerts",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "010b0a6a128b4896728058348510bdb7d32aebbe",
+   "sha": "5b2e638a82e273b152b80b51a3b9efdef09dc69a",
    "evidence": "",
    "waiting": "Waiting on jgoyvaerts to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-22"
   },
   {
    "group": "contributor",
