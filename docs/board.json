@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 06:05 UTC",
+ "generated": "2026-12-22 07:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -884,7 +884,7 @@
    "can_merge": false,
    "sha": "65c381eac3dde6ee202651cb2c915d5beed4d5d4",
    "evidence": "",
-   "waiting": "Waiting on Acelogic for an approving review",
+   "waiting": "Waiting on Acelogic and DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-22"
@@ -4559,7 +4559,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "group": "contributor",
