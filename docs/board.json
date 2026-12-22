@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 00:05 UTC",
+ "generated": "2026-12-22 00:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -4635,6 +4635,30 @@
   },
   {
    "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 353,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac-boot: apply overlays to preset DTBS and skip dtbs/-less dirs",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/353",
+   "owner": "tony-nexartis",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "0d873c6838aeb6dbeef113e5bd03b50742cac7ed",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-22"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 154,
    "draft": false,
@@ -5208,30 +5232,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-19"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 353,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac-boot: apply overlays to preset DTBS and skip dtbs/-less dirs",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/353",
-   "owner": "tony-nexartis",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "0d873c6838aeb6dbeef113e5bd03b50742cac7ed",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-22"
   },
   {
    "group": "contributor",
