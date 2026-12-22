@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 10:05 UTC",
+ "generated": "2026-12-22 11:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -900,7 +900,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
@@ -8088,6 +8088,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-17"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 360,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: keep light scroll/typing on E-cores and tune RT uclamp_min",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/360",
+   "owner": "AxxzyWasTaken",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "c64395e10f04ec99fc257ec13cfd3e0af460bb44",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-22"
   },
   {
    "group": "other",
