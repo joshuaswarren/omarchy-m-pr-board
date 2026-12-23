@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 10:38 UTC",
+ "generated": "2026-12-23 11:08 UTC",
  "rows": [
   {
    "group": "team",
@@ -1511,7 +1511,7 @@
    "waiting": "Waiting on RyanTheTide to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -2951,7 +2951,7 @@
    "waiting": "Waiting on DjDeveloperr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-20"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -2999,7 +2999,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -3023,7 +3023,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -3047,7 +3047,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -3071,7 +3071,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -3215,7 +3215,7 @@
    "waiting": "Waiting on DjDeveloperr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-20"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -4347,6 +4347,30 @@
   },
   {
    "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 748,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "restore: leave disk space reserved by an unfinished whole-disk migration",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/748",
+   "owner": "tuxpepe1893",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "6f9dea223418e9662344c4aee216676b45d8bdd9",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-23"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 284,
    "draft": false,
@@ -4899,6 +4923,30 @@
   },
   {
    "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 365,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: disable OWE on brcmfmac in iwd defaults",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/365",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "1a8c8d8912fddabf29023036bdf077dec6a5cac0",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-23"
+  },
+  {
+   "group": "contributor",
    "repo": "aurora-silicon/aurora-installer",
    "number": 735,
    "draft": false,
@@ -4920,30 +4968,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-23"
-  },
-  {
-   "group": "contributor",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 748,
-   "draft": false,
-   "state": "needs review",
-   "title": "restore: leave disk space reserved by an unfinished whole-disk migration",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/748",
-   "owner": "tuxpepe1893",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "6f9dea223418e9662344c4aee216676b45d8bdd9",
-   "evidence": "",
-   "waiting": "Waiting on Acelogic for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-22"
   },
   {
    "group": "contributor",
@@ -5523,30 +5547,6 @@
   },
   {
    "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 365,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: disable OWE on brcmfmac in iwd defaults",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/365",
-   "owner": "allanclempe",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "1a8c8d8912fddabf29023036bdf077dec6a5cac0",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-23"
-  },
-  {
-   "group": "contributor",
    "repo": "aurora-silicon/aurora-installer",
    "number": 224,
    "draft": true,
@@ -5567,7 +5567,7 @@
    "waiting": "Waiting on jgoyvaerts to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "group": "contributor",
@@ -8327,7 +8327,7 @@
    "waiting": "Waiting on Nissoco23 to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-18"
+   "updated": "2026-12-23"
   },
   {
    "group": "other",
