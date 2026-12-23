@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 10:23 UTC",
+ "generated": "2026-12-23 10:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -1458,7 +1458,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "ad60783b3a1ac94ff64880b1559c898234cd7bbd",
+   "sha": "ae615b1af4bcb3e2227643292b0fe71feb5f6037",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
@@ -5520,6 +5520,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-21"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 365,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: disable OWE on brcmfmac in iwd defaults",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/365",
+   "owner": "allanclempe",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "1a8c8d8912fddabf29023036bdf077dec6a5cac0",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-23"
   },
   {
    "group": "contributor",
