@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 00:35 UTC",
+ "generated": "2026-12-23 01:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -1056,6 +1056,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-22"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 754,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: list free space and show one Linux system as one row",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/754",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "cce6e18ad103066a7658dbfc2be9102d763f971a",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
