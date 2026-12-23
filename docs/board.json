@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 21:37 UTC",
+ "generated": "2026-12-23 22:09 UTC",
  "rows": [
   {
    "group": "team",
@@ -600,6 +600,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-22"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 698,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry.toml: carry aurora-silicon/linux#7989 (mt7932 command-ring wait for AU 6 GHz tables)",
+   "url": "https://github.com/omacom/linux-aurora/pull/698",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "4d8d67d65a6e94a7d5b6fa3aea7c9e6f762409af",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -2951,7 +2975,7 @@
    "waiting": "Waiting on malik-na to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-23"
   },
   {
    "group": "team",
@@ -6743,7 +6767,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-19"
+   "updated": "2026-12-23"
   },
   {
    "group": "other",
@@ -6955,6 +6979,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "4b3616384964a6be129be838e8c2990ba64bdaf3",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-23"
+  },
+  {
+   "group": "other",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 777,
+   "draft": false,
+   "state": "needs review",
+   "title": "firmware: extract the M5 Max's second ProRes table",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/777",
+   "owner": "BL3IP",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "f98cb0ca396afbfe41cde042b675c7dce6d97d9f",
    "evidence": "",
    "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
