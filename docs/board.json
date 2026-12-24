@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 13:22 UTC",
+ "generated": "2026-12-24 13:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -1019,7 +1019,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/550",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -1043,7 +1043,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/558",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -1052,7 +1052,7 @@
    "can_merge": false,
    "sha": "64c0d81cd5fa2876912991f2e8fafec03bfe622c",
    "evidence": "",
-   "waiting": "Waiting on LiamRay11 and malik-na for an approving review",
+   "waiting": "Waiting on LiamRay11, malik-na and scottjones for an approving review",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-24"
@@ -2016,30 +2016,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-18"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 693,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "carry.toml: carry aurora-silicon/linux#7694 (keep t600x SPI4/DP855 disabled on rtb-1)",
-   "url": "https://github.com/omacom/linux-aurora/pull/693",
-   "owner": "maralcbr",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "8b080036ee170279f92a8617973d78a4f77b74b0",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-22"
   },
   {
    "group": "team",
