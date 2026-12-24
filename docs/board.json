@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 03:52 UTC",
+ "generated": "2026-12-24 04:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -3443,7 +3443,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/784",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -8568,30 +8568,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-23"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 355,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "mac-manual: stop `</proc` in inline code from truncating the hardware page",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/355",
-   "owner": "YU08142010",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "6216768db7ca50d9c566639fc70ffaf825723b16",
-   "evidence": "",
-   "waiting": "Waiting on YU08142010 to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-24"
   },
   {
    "group": "other",
