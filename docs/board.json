@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 11:05 UTC",
+ "generated": "2026-12-24 11:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -5706,12 +5706,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "18a4af3eab1cdeb66605fc98f97cdbf873f85d86",
+   "sha": "255a506952ef511800f19428c5f7e3e163d75a4a",
    "evidence": "",
    "waiting": "Waiting on thomasbrugman to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-22"
+   "updated": "2026-12-24"
   },
   {
    "group": "contributor",
@@ -5867,7 +5867,7 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/372",
    "owner": "bedair81",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
