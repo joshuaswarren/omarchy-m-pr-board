@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 16:05 UTC",
+ "generated": "2026-12-24 16:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -8604,7 +8604,7 @@
    "owner": "maple-quartz18",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
