@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 22:16 UTC",
+ "generated": "2026-12-24 22:27 UTC",
  "rows": [
   {
    "group": "team",
@@ -839,7 +839,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-20"
+   "updated": "2026-12-24"
   },
   {
    "group": "team",
@@ -1403,7 +1403,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/107",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -1427,7 +1427,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/115",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -2279,7 +2279,7 @@
    "waiting": "Waiting on joshuaswarren to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-28"
+   "updated": "2026-12-24"
   },
   {
    "group": "team",
