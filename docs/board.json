@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 18:43 UTC",
+ "generated": "2026-12-24 19:11 UTC",
  "rows": [
   {
    "group": "team",
@@ -8589,6 +8589,30 @@
    "sha": "0745cbdb0c0218f612027af24ea2d03c7955837d",
    "evidence": "",
    "waiting": "Waiting on NerdyViking to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-24"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 379,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "omarchy-mac: fix Tier-3 inheritance leak, gpu-process starvation, and hidden Flatpak game escape",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/379",
+   "owner": "AxxzyWasTaken",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "changes requested",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by scottjones",
+   "can_merge": false,
+   "sha": "3b2caa13e23e9f14c5148cf25ec34d74148a4ecf",
+   "evidence": "",
+   "waiting": "Waiting on AxxzyWasTaken to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
