@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 07:36 UTC",
+ "generated": "2026-12-24 08:25 UTC",
  "rows": [
   {
    "group": "team",
@@ -6834,12 +6834,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "605947140ec78e13d534167d29538e8a83ce3761",
+   "sha": "d73131eea769665701b9057fa31292d4c80983e9",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "group": "other",
@@ -8567,7 +8567,7 @@
    "waiting": "Waiting on NerdyViking to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "group": "other",
