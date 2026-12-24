@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 14:07 UTC",
+ "generated": "2026-12-24 16:05 UTC",
  "rows": [
   {
    "group": "team",
@@ -8890,7 +8890,7 @@
    "title": "carry.toml: carry HDMI PQ 4:2:2 fallback (#5721)",
    "url": "https://github.com/omacom/linux-aurora/pull/663",
    "owner": "avillagran",
-   "merge": "conflicts",
+   "merge": "mergeable",
    "checks": "none",
    "approvals": "not required",
    "maclab": "not run",
@@ -8898,12 +8898,12 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "696f7c706362de1d737d53896b4096c62dd025bd",
+   "sha": "61d2457f6755e27e7294fb4b00d4c156edda3017",
    "evidence": "",
    "waiting": "Waiting on avillagran to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-24"
   },
   {
    "group": "other",
