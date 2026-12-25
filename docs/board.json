@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 10:37 UTC",
+ "generated": "2026-12-25 12:35 UTC",
  "rows": [
   {
    "group": "team",
@@ -863,7 +863,7 @@
    "waiting": "Waiting on DjDeveloperr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "group": "team",
@@ -2904,6 +2904,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-23"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 708,
+   "draft": false,
+   "state": "waiting",
+   "title": "Apple Silicon GPU & Web parity: carry aurora-silicon/linux#8004 and #8072 (schedutil busy_boost_us + T8132 OPP latency)",
+   "url": "https://github.com/omacom/linux-aurora/pull/708",
+   "owner": "themartiano",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "2b9bc466d47a68acadc6a3a81bb1c3d207a2385c",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-25"
   },
   {
    "group": "team",
