@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 03:07 UTC",
+ "generated": "2026-12-25 03:26 UTC",
  "rows": [
   {
    "group": "team",
@@ -4139,7 +4139,7 @@
    "url": "https://github.com/omacom/mesa/pull/102",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
@@ -4650,7 +4650,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "c5268f335b57a0a2da411465bae45d125e7e2685",
+   "sha": "67b72a584da8fce2202ed48b74af7f4ec2637311",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
@@ -4703,7 +4703,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-03"
+   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
@@ -5543,7 +5543,7 @@
    "waiting": "Waiting on tony-nexartis to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
@@ -5699,7 +5699,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/794",
    "owner": "maple-quartz18",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "failing: macOS checks",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
