@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 18:36 UTC",
+ "generated": "2026-12-25 19:11 UTC",
  "rows": [
   {
    "group": "team",
@@ -5059,6 +5059,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "18fd8c0bc6594a094180a70cd751aa8287e1a398",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-25"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 804,
+   "draft": false,
+   "state": "needs review",
+   "title": "upgrade: keep the old Stage 1 job's clusters until the new one is on disk",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/804",
+   "owner": "kaczordodgers",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "72eba46722d63afe5a0245c9b469b385d60661d6",
    "evidence": "",
    "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
