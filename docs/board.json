@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 08:51 UTC",
+ "generated": "2026-12-25 09:08 UTC",
  "rows": [
   {
    "group": "team",
@@ -5627,19 +5627,19 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/794",
    "owner": "maple-quartz18",
    "merge": "mergeable",
-   "checks": "failing: macOS checks",
+   "checks": "passing",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "9e5155c7fdaed4fbdaf0f429d95dcb6b89485735",
+   "sha": "31509e80e66cddd2c0ddd626a27d9901e9cd5343",
    "evidence": "",
    "waiting": "Waiting on maple-quartz18 to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
