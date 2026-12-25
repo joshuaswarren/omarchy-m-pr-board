@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 07:32 UTC",
+ "generated": "2026-12-25 07:47 UTC",
  "rows": [
   {
    "group": "team",
@@ -5316,7 +5316,7 @@
    "owner": "tuxpepe1893",
    "merge": "mergeable",
    "checks": "failing: Conformance matrix",
-   "approvals": "approved by 2",
+   "approvals": "approved by 3",
    "maclab": "",
    "maclab_title": "",
    "kind": "Failing check",
