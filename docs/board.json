@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 23:06 UTC",
+ "generated": "2026-12-25 23:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -5544,6 +5544,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 383,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac-boot: build stock m1n1 stage 2 with the running Mac's own device tree",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/383",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "fac11094f4a81d0acec11c79fdceffdc6e7d80b1",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
