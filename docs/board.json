@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 23:39 UTC",
+ "generated": "2026-12-25 00:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -978,7 +978,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "c2cc5fd6091ae3893d4eedeae77da559dfeecf03",
+   "sha": "0656ffe3c6fea27678c982fde31782ccea63a869",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
@@ -1506,12 +1506,36 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "20defebf1cd4eb2e084f378e0c183b750dfcce78",
+   "sha": "0a81c9bebf1255d0fe85cd8e5c8ec41a665d02c7",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 347,
+   "draft": false,
+   "state": "needs review",
+   "title": "Pre-build and cache attested native Recovery app by input key",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/347",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "623cde65531910abaf0dfc9e3e6587704094330d",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-25"
   },
   {
    "group": "team",
@@ -2284,6 +2308,30 @@
   {
    "group": "team",
    "repo": "omacom/omarchy-mac-installer",
+   "number": 136,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "Bring the Try export onto the native install, and import it at the first login",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/136",
+   "owner": "themartiano",
+   "merge": "conflicts",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Merge conflicts",
+   "blocker": "Merge conflicts with the base branch",
+   "can_merge": false,
+   "sha": "276900f2ed9425d67140422879e8444095156e5e",
+   "evidence": "",
+   "waiting": "Waiting on themartiano to fix the conflicts",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-24"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
    "number": 137,
    "draft": false,
    "state": "needs fixes",
@@ -2399,7 +2447,7 @@
    "waiting": "Waiting on maralcbr to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-11-04"
+   "updated": "2026-12-24"
   },
   {
    "group": "team",
@@ -2928,30 +2976,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-23"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 136,
-   "draft": false,
-   "state": "waiting",
-   "title": "Bring the Try export onto the native install, and import it at the first login",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/136",
-   "owner": "themartiano",
-   "merge": "unknown",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Mergeability unknown",
-   "blocker": "GitHub has not computed mergeability yet",
-   "can_merge": false,
-   "sha": "276900f2ed9425d67140422879e8444095156e5e",
-   "evidence": "",
-   "waiting": "Waiting on GitHub to compute the merge state",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-24"
   },
   {
    "group": "team",
@@ -5399,7 +5423,7 @@
    "waiting": "Waiting on allanclempe to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
@@ -7847,7 +7871,7 @@
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-05"
+   "updated": "2026-12-25"
   },
   {
    "group": "other",
@@ -7859,19 +7883,19 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/185",
    "owner": "karthikraja95",
    "merge": "mergeable",
-   "checks": "none",
+   "checks": "running",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "91a55596282b1bf646a13a4bd0d9306d1fa3fc71",
+   "sha": "8957602d5f5129d5b42acce5ba5b41e6176fc9e7",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-11-05"
+   "updated": "2026-12-25"
   },
   {
    "group": "other",
