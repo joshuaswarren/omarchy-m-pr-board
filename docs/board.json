@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 06:32 UTC",
+ "generated": "2026-12-25 07:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -1531,30 +1531,6 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "c6236af7dc7789fd3ba125fc1094bbd5f0cbaff7",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-25"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-installer",
-   "number": 351,
-   "draft": false,
-   "state": "needs review",
-   "title": "Run catalog publish when override-approval is skipped",
-   "url": "https://github.com/omacom/omarchy-mac-installer/pull/351",
-   "owner": "maralcbr",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "77b5a166304cf94129e4f1111b07fa9ea879c97c",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
