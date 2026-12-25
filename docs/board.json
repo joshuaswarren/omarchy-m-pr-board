@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 06:08 UTC",
+ "generated": "2026-12-25 06:32 UTC",
  "rows": [
   {
    "group": "team",
@@ -988,30 +988,6 @@
   {
    "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 286,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac-boot: add arm64.nosme default on linux-aurora",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/286",
-   "owner": "scottjones",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "9f1895d533152648c94782bedd7703fd0e3fe2f6",
-   "evidence": "",
-   "waiting": "Waiting on a maintainer to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-25"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 291,
    "draft": false,
    "state": "ready to merge",
@@ -1555,6 +1531,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "c6236af7dc7789fd3ba125fc1094bbd5f0cbaff7",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-25"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 351,
+   "draft": false,
+   "state": "needs review",
+   "title": "Run catalog publish when override-approval is skipped",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/351",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "77b5a166304cf94129e4f1111b07fa9ea879c97c",
    "evidence": "",
    "waiting": "Waiting on a maintainer for an approving review",
    "act": true,
@@ -8111,7 +8111,7 @@
    "waiting": "Waiting on sapoepsilon to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-25"
   },
   {
    "group": "other",
