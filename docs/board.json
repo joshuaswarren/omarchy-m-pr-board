@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 18:24 UTC",
+ "generated": "2026-12-25 18:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -5568,30 +5568,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
-  },
-  {
-   "group": "contributor",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 803,
-   "draft": false,
-   "state": "waiting",
-   "title": "restore: retry a download cut off mid-body",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/803",
-   "owner": "kaczordodgers",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 2",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "eb646a198727642f9c576e4f1e7ce055dc2311bf",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
