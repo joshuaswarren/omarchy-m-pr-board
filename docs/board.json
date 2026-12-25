@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 10:10 UTC",
+ "generated": "2026-12-25 10:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -5568,30 +5568,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
-  },
-  {
-   "group": "contributor",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 799,
-   "draft": false,
-   "state": "waiting",
-   "title": "firmware: write this Mac's Bluetooth board only, in the installer and the tool",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/799",
-   "owner": "kaczordodgers",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "approved by 1",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "2bfc64601bede466a782341e7086ca80a1d33dcd",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-25"
   },
   {
    "group": "contributor",
