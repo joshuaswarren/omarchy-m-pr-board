@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 18:12 UTC",
+ "generated": "2026-12-26 18:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -6787,6 +6787,30 @@
    "blocker": "None: can merge now",
    "can_merge": true,
    "sha": "de688aa9c6273a1997da64c1840123cd2ea285a7",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 389,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac-boot: accept an update-m1n1 that gzips U-Boot with -n",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/389",
+   "owner": "kaczordodgers",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "18fa72061f6cd5456952eb3b8815df44af82260b",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
