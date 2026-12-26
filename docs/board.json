@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 02:40 UTC",
+ "generated": "2026-12-26 03:12 UTC",
  "rows": [
   {
    "group": "team",
@@ -1451,7 +1451,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/354",
    "owner": "maralcbr",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -2387,19 +2387,19 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/162",
    "owner": "erykwieliczko",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
    "blocker": "Changes requested by scottjones",
    "can_merge": false,
-   "sha": "0d2e3d0115d971e47ad3ce98e1aae81fb5295dd1",
+   "sha": "4f36aa4d493895475c0e941358217b170a9d07ee",
    "evidence": "",
    "waiting": "Waiting on erykwieliczko to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -4962,12 +4962,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "2e0621f64d5bac3f912f7a6bdca0541299f2a0b8",
+   "sha": "a1c2e6d70cc769a1e42cec968073ec9ffb204ecc",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -5387,7 +5387,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/330",
    "owner": "allanclempe",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
