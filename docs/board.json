@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 15:36 UTC",
+ "generated": "2026-12-26 16:13 UTC",
  "rows": [
   {
    "group": "team",
@@ -1029,6 +1029,30 @@
    "sha": "cd6a08d0ee4eff7890359ec40c242190abe54c25",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 385,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: sleep deeply by default on the Macs that passed",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/385",
+   "owner": "scottjones",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "0c81a8787d2cb76b2ae9f3721c5e36a10445956d",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-26"
@@ -2591,7 +2615,7 @@
    "waiting": "Waiting on maralcbr to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -2835,30 +2859,6 @@
   },
   {
    "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 385,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: sleep deeply by default on the Macs that passed",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/385",
-   "owner": "scottjones",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "68548da0981d843a2ebee3a5696f9b7c87e31a02",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-26"
-  },
-  {
-   "group": "team",
    "repo": "aurora-silicon/aurora-installer",
    "number": 165,
    "draft": true,
@@ -2951,7 +2951,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -4660,6 +4660,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 251,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: tune Apple ANS2 Btrfs async discard and boot-time fstrim",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/251",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "22647138aaf7b12c0084a79dd417aa5b3e37449f",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 259,
    "draft": false,
    "state": "ready to merge",
@@ -4679,7 +4703,7 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -5568,30 +5592,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 251,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: tune Apple ANS2 Btrfs async discard and boot-time fstrim",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/251",
-   "owner": "IronsideXXVI",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "22647138aaf7b12c0084a79dd417aa5b3e37449f",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -6551,7 +6551,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
