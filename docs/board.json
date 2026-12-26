@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 13:48 UTC",
+ "generated": "2026-12-26 14:33 UTC",
  "rows": [
   {
    "group": "team",
@@ -47,7 +47,7 @@
    "waiting": "Waiting on LiamRay11, malik-na and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -119,7 +119,7 @@
    "waiting": "Waiting on LiamRay11 and malik-na to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-22"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -599,7 +599,31 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-10"
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 708,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Apple Silicon GPU & Web parity: carry aurora-silicon/linux#8004 and #8072 (schedutil busy_boost_us + T8132 OPP latency)",
+   "url": "https://github.com/omacom/linux-aurora/pull/708",
+   "owner": "themartiano",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "859ddd0ee2131e44ae0999a5fc12856e46b683b8",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -964,6 +988,30 @@
   {
    "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 345,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: guard M1 Air and M1 Max Touch ID for Linux 7.3+",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/345",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "15b31068955da57ee82cf287ebc4de6261f10b8d",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 350,
    "draft": false,
    "state": "ready to merge",
@@ -983,7 +1031,31 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 385,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: sleep deeply by default on the Macs that passed",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/385",
+   "owner": "scottjones",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "a02164b390624fe677ac6c38992f1bcf812f051d",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1535,7 +1607,7 @@
    "waiting": "Waiting on RyanTheTide to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1559,7 +1631,7 @@
    "waiting": "Waiting on RyanTheTide to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1631,7 +1703,7 @@
    "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1703,7 +1775,7 @@
    "waiting": "Waiting on RyanTheTide to address the changes aurora-silicon-review, DjDeveloperr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1895,7 +1967,7 @@
    "waiting": "Waiting on scottjones to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1919,7 +1991,7 @@
    "waiting": "Waiting on maralcbr to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-15"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -1943,7 +2015,7 @@
    "waiting": "Waiting on maralcbr to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-18"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -2567,7 +2639,7 @@
    "waiting": "Waiting on joshuaswarren to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -2784,78 +2856,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 345,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: guard M1 Air and M1 Max Touch ID for Linux 7.3+",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/345",
-   "owner": "maralcbr",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "a2ad3049a339dd3da2cf5e9745b08957c544fe90",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-23"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 385,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: sleep deeply by default on the Macs that passed",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/385",
-   "owner": "scottjones",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "bd26cfcd02ae2b3a8a5b93cd4ca805743aadbb52",
-   "evidence": "",
-   "waiting": "Waiting on scottjones to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-26"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 708,
-   "draft": false,
-   "state": "waiting",
-   "title": "Apple Silicon GPU & Web parity: carry aurora-silicon/linux#8004 and #8072 (schedutil busy_boost_us + T8132 OPP latency)",
-   "url": "https://github.com/omacom/linux-aurora/pull/708",
-   "owner": "themartiano",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "859ddd0ee2131e44ae0999a5fc12856e46b683b8",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -3719,7 +3719,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-11"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -3791,7 +3791,7 @@
    "waiting": "Waiting on maralcbr to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-12"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -4823,7 +4823,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -4842,12 +4842,12 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "8db6cb3a0dd9c5d9561f2f2a2fb18e5fc6ff2b44",
+   "sha": "912644b93e9bd5fe41879203ef55e074b9133f93",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -4871,7 +4871,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -5447,7 +5447,7 @@
    "waiting": "Waiting on mmdisbrow to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -5746,7 +5746,7 @@
    "title": "omarchy-mac: offer guarded Touch ID on the 14-inch and 16-inch M1 Pro",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/372",
    "owner": "bedair81",
-   "merge": "mergeable",
+   "merge": "conflicts",
    "checks": "passing",
    "approvals": "not required",
    "maclab": "",
@@ -6047,7 +6047,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -6071,7 +6071,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -6095,7 +6095,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -6119,7 +6119,7 @@
    "waiting": "Waiting on DjDeveloperr and RyanTheTide to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -6264,6 +6264,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-24"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/linux-aurora",
+   "number": 714,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry.toml: carry the G15 M3 Max GPU fixes (#7881, #7909, #7910, #7953, #8219)",
+   "url": "https://github.com/omacom/linux-aurora/pull/714",
+   "owner": "gaboe",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "4b3924b2d28450c63a9c1fe4240db15e9c2a4263",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -8951,7 +8975,7 @@
    "waiting": "Waiting on juan-LARRAYA to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-14"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -8975,7 +8999,7 @@
    "waiting": "Waiting on sapoepsilon to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-17"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -8999,7 +9023,7 @@
    "waiting": "Waiting on zipos to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -9010,7 +9034,7 @@
    "title": "omarchy-mac: guarded Touch ID on the 13-inch M1 MacBook Pro",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/357",
    "owner": "zipos",
-   "merge": "conflicts",
+   "merge": "unknown",
    "checks": "none",
    "approvals": "not required",
    "maclab": "",
@@ -9047,7 +9071,7 @@
    "waiting": "Waiting on zipos to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-21"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
