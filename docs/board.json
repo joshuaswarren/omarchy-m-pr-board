@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 05:46 UTC",
+ "generated": "2026-12-26 06:20 UTC",
  "rows": [
   {
    "group": "team",
@@ -1002,7 +1002,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "3ae7490568a0d2ed7b791e80c8f1add95aaf6ef7",
+   "sha": "5071718691f11aa3f801f8be55205747d2e4358c",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
@@ -1451,7 +1451,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/356",
    "owner": "scottjones",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
