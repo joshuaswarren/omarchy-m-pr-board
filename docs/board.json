@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 08:13 UTC",
+ "generated": "2026-12-26 08:53 UTC",
  "rows": [
   {
    "group": "team",
@@ -3355,6 +3355,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "ac9f979734a0550b63adbeee9de8ecb54f565c39",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 806,
+   "draft": true,
+   "state": "held",
+   "title": "Say so when macOS allows no shrinking",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/806",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "0082a2af52d6f0fdf391a018b0aed9569d55922e",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
