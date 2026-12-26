@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 09:24 UTC",
+ "generated": "2026-12-26 09:46 UTC",
  "rows": [
   {
    "group": "team",
@@ -3372,7 +3372,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
