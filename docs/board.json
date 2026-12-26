@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 06:20 UTC",
+ "generated": "2026-12-26 06:42 UTC",
  "rows": [
   {
    "group": "team",
@@ -1002,7 +1002,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "5071718691f11aa3f801f8be55205747d2e4358c",
+   "sha": "9f7a3e37e246e621bee02bb8df9cead234cb6f6a",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
