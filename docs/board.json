@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 06:42 UTC",
+ "generated": "2026-12-26 08:13 UTC",
  "rows": [
   {
    "group": "team",
@@ -1002,7 +1002,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "9f7a3e37e246e621bee02bb8df9cead234cb6f6a",
+   "sha": "bd26cfcd02ae2b3a8a5b93cd4ca805743aadbb52",
    "evidence": "",
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
@@ -3348,7 +3348,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
@@ -3359,7 +3359,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -4583,7 +4583,7 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -5519,7 +5519,7 @@
    "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -5651,19 +5651,19 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/745",
    "owner": "tuxpepe1893",
    "merge": "mergeable",
-   "checks": "failing: Conformance matrix",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "1aee7ced292b62468016e80cdeb4428d001a6abe",
+   "sha": "43fc50825c6b7446db1b9509125345320fafda40",
    "evidence": "",
    "waiting": "Waiting on tuxpepe1893 to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-22"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -9024,6 +9024,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-21"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 386,
+   "draft": true,
+   "state": "held",
+   "title": "Include device-policy helpers in the factory-reset integration fixture",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/386",
+   "owner": "acrogenesis",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "3d902892c6626ffe57842cf895d0700518d527ff",
+   "evidence": "",
+   "waiting": "Waiting on acrogenesis to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
   }
  ],
  "unreadable": []
