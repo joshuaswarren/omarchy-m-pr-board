@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 14:39 UTC",
+ "generated": "2026-12-26 15:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -979,6 +979,30 @@
    "blocker": "None: can merge now",
    "can_merge": true,
    "sha": "9757b4e5591f006199a79bbe0dc368be9cef43d6",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 345,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: guard M1 Air and M1 Max Touch ID for Linux 7.3+",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/345",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "def0fcfc7dc436dfd320595d97f02937ff9bad3b",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
@@ -2832,30 +2856,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-24"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 345,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: guard M1 Air and M1 Max Touch ID for Linux 7.3+",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/345",
-   "owner": "maralcbr",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "def0fcfc7dc436dfd320595d97f02937ff9bad3b",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-26"
   },
   {
    "group": "team",
@@ -5423,7 +5423,7 @@
    "waiting": "Waiting on IronsideXXVI to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "contributor",
@@ -6431,7 +6431,7 @@
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -8279,7 +8279,7 @@
    "waiting": "Waiting on AxxzyWasTaken to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "group": "other",
@@ -9034,7 +9034,7 @@
    "title": "omarchy-mac: guarded Touch ID on the 13-inch M1 MacBook Pro",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/357",
    "owner": "zipos",
-   "merge": "unknown",
+   "merge": "conflicts",
    "checks": "none",
    "approvals": "not required",
    "maclab": "",
