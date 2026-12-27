@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 19:14 UTC",
+ "generated": "2026-12-27 19:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -4195,6 +4195,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "4418b6cd855d3a968e34ed54c2e7c254885a7ab0",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-27"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 860,
+   "draft": true,
+   "state": "held",
+   "title": "wifi-firmware: keep unfinished backups out of revert",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/860",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "56bbccbc0bbbcd57ec5b712cc3fdf41dda905377",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
