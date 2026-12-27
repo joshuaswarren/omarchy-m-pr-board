@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 13:37 UTC",
+ "generated": "2026-12-27 14:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -3634,15 +3634,15 @@
    "title": "Recovery: finish publishing the recovery user after Startup Disk",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/830",
    "owner": "RyanTheTide",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "a28d6a3008b5067c9c95301171b2403c8cc2af4b",
+   "sha": "2229bf318ce5c1e75f21d385fe687dac095a6092",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
@@ -3924,7 +3924,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
@@ -3972,7 +3972,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
@@ -4020,7 +4020,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
@@ -7415,7 +7415,7 @@
    "waiting": "Waiting on RyanTheTide and DjDeveloperr for an approving review",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-27"
   },
   {
    "group": "other",
