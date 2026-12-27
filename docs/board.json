@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 04:23 UTC",
+ "generated": "2026-12-27 04:39 UTC",
  "rows": [
   {
    "group": "team",
@@ -1207,7 +1207,7 @@
    "number": 817,
    "draft": false,
    "state": "needs review",
-   "title": "conformance: expect Arch to be held back on the MacBook Neo",
+   "title": "conformance: expect the MacBook Neo to be held back",
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/817",
    "owner": "RyanTheTide",
    "merge": "mergeable",
@@ -1218,7 +1218,7 @@
    "kind": "Needs review",
    "blocker": "Needs an approving review",
    "can_merge": false,
-   "sha": "f5bcce949cc171188ab9b42a98076fcb5135c8dd",
+   "sha": "f57bec72b3cf98de09906c2811da9a244858d49c",
    "evidence": "",
    "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
@@ -3090,7 +3090,7 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "135f423f5bcac3b5e27a87f8762404f91f02d195",
+   "sha": "30767fc24d99217bdf9d6304af5a8a241b54c71a",
    "evidence": "",
    "waiting": "Waiting on scottjones to address the changes maralcbr asked for",
    "act": false,
