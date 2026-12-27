@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 15:37 UTC",
+ "generated": "2026-12-27 16:33 UTC",
  "rows": [
   {
    "group": "team",
@@ -5639,7 +5639,7 @@
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-26"
+   "updated": "2026-12-27"
   },
   {
    "group": "contributor",
@@ -7419,6 +7419,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 398,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: offer Touch ID on the 16-inch PROLED M5 Max (K116c)",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/398",
+   "owner": "errorlol414",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "5c976f74919edf6f75a82acef7b90a2fa4a99078",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-27"
+  },
+  {
+   "group": "other",
    "repo": "aurora-silicon/aurora-installer",
    "number": 755,
    "draft": false,
@@ -9024,6 +9048,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-26"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 397,
+   "draft": false,
+   "state": "waiting",
+   "title": "touchid-pam: accept the greeter-only greetd-greeter stack",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/397",
+   "owner": "chessing234",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "f83aecb9e276b0cbef0768844d7973939801a879",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-27"
   },
   {
    "group": "other",
