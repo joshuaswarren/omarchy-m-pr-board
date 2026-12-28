@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 07:37 UTC",
+ "generated": "2026-12-28 08:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -4675,6 +4675,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "dde60d72c43fb83b8c689e33c153ac8cc4bf5a40",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 890,
+   "draft": true,
+   "state": "held",
+   "title": "Allow only one Recovery handoff across installer windows",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/890",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "7b9af5683d26d0518840fa490c8b71ac6dec4782",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
