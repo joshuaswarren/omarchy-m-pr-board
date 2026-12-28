@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 11:22 UTC",
+ "generated": "2026-12-28 11:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -909,6 +909,30 @@
    "sha": "b6e5a948cac86475dee407b1c61e0b413bb0efa8",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 402,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: align Touch ID Python checks and tighten M5 consent tests",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/402",
+   "owner": "maralcbr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "082a9d93f9346f72131193aaf52aa4b4c03b6190",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-28"
@@ -2688,30 +2712,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-26"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 402,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: align Touch ID Python checks and tighten M5 consent tests",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/402",
-   "owner": "maralcbr",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "082a9d93f9346f72131193aaf52aa4b4c03b6190",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-28"
   },
   {
    "group": "team",
