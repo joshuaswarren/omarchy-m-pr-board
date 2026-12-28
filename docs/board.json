@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 15:23 UTC",
+ "generated": "2026-12-28 16:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -906,7 +906,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "a28c8f2dd35c9d0a22f1ee6b512578d54ccf2e62",
+   "sha": "337028f2081eeba05af66b40d905672acba8072d",
    "evidence": "",
    "waiting": "Waiting on scottjones to merge",
    "act": true,
@@ -4691,6 +4691,30 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/894",
    "owner": "RyanTheTide",
    "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "58e6c7dc18f2a90d0dfe5239e8094012f58c8dcd",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 895,
+   "draft": true,
+   "state": "held",
+   "title": "Recovery: close curl pipe before waiting on overlong disk images",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/895",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
    "checks": "running",
    "approvals": "not required",
    "maclab": "",
@@ -4698,7 +4722,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "58e6c7dc18f2a90d0dfe5239e8094012f58c8dcd",
+   "sha": "e6f14e4946b6280994e8c35b6350afde5981b82a",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
@@ -6311,7 +6335,7 @@
    "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-26"
+   "updated": "2026-12-28"
   },
   {
    "group": "contributor",
