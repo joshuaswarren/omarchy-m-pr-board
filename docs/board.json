@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 12:36 UTC",
+ "generated": "2026-12-28 13:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -6960,6 +6960,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-27"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 404,
+   "draft": false,
+   "state": "waiting",
+   "title": "Isolate the keyboard layout test from the optional titlebars plugin",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/404",
+   "owner": "tony-nexartis",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "692ad707f4244d45d4f678f112340b1815204ec7",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
   },
   {
    "group": "contributor",
