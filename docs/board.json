@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 18:37 UTC",
+ "generated": "2026-12-28 19:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -4731,6 +4731,30 @@
   },
   {
    "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 898,
+   "draft": true,
+   "state": "held",
+   "title": "Recovery: drain command pipes without blocking on grandchildren",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/898",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "3a0a7aa9f7b6cd39db525f66ea2cff1d1fe6a402",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
+  },
+  {
+   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 122,
    "draft": true,
@@ -8147,7 +8171,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/891",
    "owner": "jasondockery",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
@@ -10392,6 +10416,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-26"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 406,
+   "draft": true,
+   "state": "held",
+   "title": "omarchy-mac-boot: check requested HID drivers in the UKI before reboot",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/406",
+   "owner": "fraction12",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "727c2d5db24e77f1ced413ff0d8f0c439d7e0373",
+   "evidence": "",
+   "waiting": "Waiting on fraction12 to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
   }
  ],
  "unreadable": []
