@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 18:10 UTC",
+ "generated": "2026-12-28 18:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -8664,30 +8664,6 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-11-11"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/linux-aurora",
-   "number": 456,
-   "draft": false,
-   "state": "needs review",
-   "title": "power: supply: macsmc-power: optionally wake from s2idle on charger plug/unplug (opt-in)",
-   "url": "https://github.com/omacom/linux-aurora/pull/456",
-   "owner": "WilliamJohnDavisIII",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "none yet",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Needs review",
-   "blocker": "Needs an approving review",
-   "can_merge": false,
-   "sha": "5f864410dad8cf63c1a6164140f675cbe7bbf1ff",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones for an approving review",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-26"
   },
   {
    "group": "other",
