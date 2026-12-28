@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 15:08 UTC",
+ "generated": "2026-12-28 15:23 UTC",
  "rows": [
   {
    "group": "team",
@@ -887,7 +887,7 @@
    "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "group": "team",
@@ -4691,7 +4691,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/894",
    "owner": "RyanTheTide",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
@@ -5956,6 +5956,30 @@
   {
    "group": "contributor",
    "repo": "omacom/omarchy-mac-pkgs",
+   "number": 251,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: tune Apple ANS2 Btrfs async discard and boot-time fstrim",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/251",
+   "owner": "IronsideXXVI",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "30c0c6f3d491a45cff728a990f296b9e2d2c8195",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-28"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
    "number": 259,
    "draft": false,
    "state": "ready to merge",
@@ -6957,30 +6981,6 @@
    "sha": "c55b4c43c30d432cfcb5694a2376bc00cefb2d79",
    "evidence": "",
    "waiting": "Waiting on tony-nexartis to address the changes scottjones asked for",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-28"
-  },
-  {
-   "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 251,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: tune Apple ANS2 Btrfs async discard and boot-time fstrim",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/251",
-   "owner": "IronsideXXVI",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "30c0c6f3d491a45cff728a990f296b9e2d2c8195",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-28"
