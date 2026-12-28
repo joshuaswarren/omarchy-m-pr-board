@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 11:36 UTC",
+ "generated": "2026-12-28 12:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -47,7 +47,7 @@
    "waiting": "Waiting on LiamRay11, malik-na and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-26"
+   "updated": "2026-12-28"
   },
   {
    "group": "team",
@@ -95,7 +95,7 @@
    "waiting": "Waiting on LiamRay11 and malik-na to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-26"
+   "updated": "2026-12-28"
   },
   {
    "group": "team",
@@ -143,7 +143,7 @@
    "waiting": "Waiting on LiamRay11 and scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-26"
+   "updated": "2026-12-28"
   },
   {
    "group": "team",
@@ -924,7 +924,7 @@
    "owner": "maralcbr",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -932,7 +932,7 @@
    "can_merge": true,
    "sha": "082a9d93f9346f72131193aaf52aa4b4c03b6190",
    "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-28"
@@ -3719,7 +3719,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "group": "team",
