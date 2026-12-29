@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 21:46 UTC",
+ "generated": "2026-12-29 22:56 UTC",
  "rows": [
   {
    "group": "team",
@@ -9092,7 +9092,7 @@
    "can_merge": true,
    "sha": "2b0332ca836c590ed64ffa547344a8e1ffa0a466",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-29"
@@ -9116,7 +9116,7 @@
    "can_merge": true,
    "sha": "b476ea1ae24a3ce93ca25956173a982fa7e07d1d",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-29"
@@ -9140,7 +9140,7 @@
    "can_merge": true,
    "sha": "2ab2eeb21548143d84efed40af1bbd693d97a1bc",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-29"
@@ -10823,7 +10823,7 @@
    "waiting": "Waiting on p-larson to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-29"
   },
   {
    "group": "other",
