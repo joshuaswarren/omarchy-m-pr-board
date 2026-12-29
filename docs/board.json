@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 00:47 UTC",
+ "generated": "2026-12-29 01:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -8428,30 +8428,6 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 418,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac-boot: report a failed EFI variable save at shutdown",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/418",
-   "owner": "ZaneRamseyGP",
-   "merge": "mergeable",
-   "checks": "none",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "8a2650966b0e51231d5a7aa8cbbf010e17438834",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-28"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 419,
    "draft": false,
    "state": "ready to merge",
@@ -10464,6 +10440,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-28"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 418,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac-boot: report a failed EFI variable save at shutdown",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/418",
+   "owner": "ZaneRamseyGP",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "8a2650966b0e51231d5a7aa8cbbf010e17438834",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
   },
   {
    "group": "other",
