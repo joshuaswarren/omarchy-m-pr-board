@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 07:36 UTC",
+ "generated": "2026-12-29 08:02 UTC",
  "rows": [
   {
    "group": "team",
@@ -11371,6 +11371,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "f5b5b6a54abcae001fdd8d937e145fc2d2e8933d",
+   "evidence": "",
+   "waiting": "Waiting on ZaneRamseyGP to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 444,
+   "draft": true,
+   "state": "held",
+   "title": "omarchy-mac-boot: keep the kernel device tree when overlay checks fail",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/444",
+   "owner": "ZaneRamseyGP",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "c59719aed835bd714f3c2f2eda428a944e399291",
    "evidence": "",
    "waiting": "Waiting on ZaneRamseyGP to mark it ready",
    "act": false,
