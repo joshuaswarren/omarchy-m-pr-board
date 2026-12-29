@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 15:07 UTC",
+ "generated": "2026-12-29 15:43 UTC",
  "rows": [
   {
    "group": "team",
@@ -9192,6 +9192,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-28"
+  },
+  {
+   "group": "other",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 901,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: reuse a separate URLSession per payload download slot",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/901",
+   "owner": "amd-willpalacek",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "39934702e862142558414e7a0a21eb960cbe0ef6",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
   },
   {
    "group": "other",
