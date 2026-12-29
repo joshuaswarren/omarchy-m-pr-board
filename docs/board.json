@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 10:22 UTC",
+ "generated": "2026-12-29 11:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -6531,30 +6531,6 @@
   },
   {
    "group": "contributor",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 449,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "Use monotonic time while waiting for the Mac Secure Enclave",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/449",
-   "owner": "omarchybot",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "db53c17ceab04ca4710634b2655337d7616c2a58",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-29"
-  },
-  {
-   "group": "contributor",
    "repo": "aurora-silicon/aurora-installer",
    "number": 794,
    "draft": false,
@@ -7152,6 +7128,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-28"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 449,
+   "draft": false,
+   "state": "waiting",
+   "title": "Use monotonic time while waiting for the Mac Secure Enclave",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/449",
+   "owner": "omarchybot",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "4841ad93c0ebaae6c4f81b2173ea6de8923c463a",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
   },
   {
    "group": "contributor",
