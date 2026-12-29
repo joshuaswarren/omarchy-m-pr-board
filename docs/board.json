@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 17:53 UTC",
+ "generated": "2026-12-29 18:39 UTC",
  "rows": [
   {
    "group": "team",
@@ -7176,6 +7176,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-28"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/linux-aurora",
+   "number": 726,
+   "draft": false,
+   "state": "waiting",
+   "title": "carry.toml: carry active macsmc fan cooling and J604 CPU-limit removal (#7262, #7260)",
+   "url": "https://github.com/omacom/linux-aurora/pull/726",
+   "owner": "claytonfaria",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "54138b3715ec84d88552e411366c57e8e7ff5b86",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
   },
   {
    "group": "contributor",
