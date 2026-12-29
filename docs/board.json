@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 07:24 UTC",
+ "generated": "2026-12-29 07:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -9004,30 +9004,6 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 441,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac: load the headphone jack hook by default in WirePlumber",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/441",
-   "owner": "ZaneRamseyGP",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "f5b5b6a54abcae001fdd8d937e145fc2d2e8933d",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-29"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 442,
    "draft": false,
    "state": "ready to merge",
@@ -9066,7 +9042,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "1690549271d33840ee2440f70b46b830c4ab8331",
+   "sha": "119714cd02bc319edbbd77a92510df3ba79573bc",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
@@ -11376,6 +11352,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-26"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 441,
+   "draft": true,
+   "state": "held",
+   "title": "omarchy-mac: load the headphone jack hook by default in WirePlumber",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/441",
+   "owner": "ZaneRamseyGP",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "f5b5b6a54abcae001fdd8d937e145fc2d2e8933d",
+   "evidence": "",
+   "waiting": "Waiting on ZaneRamseyGP to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
   }
  ],
  "unreadable": []
