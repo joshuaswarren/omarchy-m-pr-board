@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 01:32 UTC",
+ "generated": "2026-12-29 01:36 UTC",
  "rows": [
   {
    "group": "team",
@@ -8428,30 +8428,6 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 419,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac: follow the built-in Broadcom radio across Wi-Fi resume",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/419",
-   "owner": "ZaneRamseyGP",
-   "merge": "mergeable",
-   "checks": "none",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "13c715c964ee247adac2c81b18c4258669704ca1",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-29"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 420,
    "draft": false,
    "state": "ready to merge",
@@ -10440,6 +10416,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-28"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 419,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: follow the built-in Broadcom radio across Wi-Fi resume",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/419",
+   "owner": "ZaneRamseyGP",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "b996612ee57fccde495cf6f59c4dec76152c3b96",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
   },
   {
    "group": "other",
