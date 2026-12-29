@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 11:22 UTC",
+ "generated": "2026-12-29 14:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -9115,6 +9115,30 @@
    "blocker": "None: can merge now",
    "can_merge": true,
    "sha": "f5e149c280cfb7ece2f77224db3085885f4005e7",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-29"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 451,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: auto-enable CPU frequency floor on package upgrades",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/451",
+   "owner": "claytonfaria",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "0af743265b316baee2e53cf65eb6bc41d085247f",
    "evidence": "",
    "waiting": "Waiting on maralcbr and scottjones to merge",
    "act": true,
