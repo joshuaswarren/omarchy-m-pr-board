@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 13:23 UTC",
+ "generated": "2026-12-30 13:44 UTC",
  "rows": [
   {
    "group": "team",
@@ -6108,7 +6108,7 @@
    "owner": "rbalage",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -8484,7 +8484,7 @@
    "owner": "chessing234",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -8492,7 +8492,7 @@
    "can_merge": true,
    "sha": "565d0a60f5927cf725cfb099aae7beae2c9e24d5",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-30"
@@ -8580,7 +8580,7 @@
    "owner": "bgub",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -8588,7 +8588,7 @@
    "can_merge": true,
    "sha": "450da512b2e50c2653b3cf03d6c69b0725b3a1a7",
    "evidence": "",
-   "waiting": "Waiting on scottjones to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-30"
@@ -8627,7 +8627,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/923",
    "owner": "DAnaselo",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
