@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 09:23 UTC",
+ "generated": "2026-12-30 10:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -6092,7 +6092,7 @@
    "can_merge": true,
    "sha": "5d3432a1584e0921e35cbcbb2e6cf07f3bf12fb7",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-30"
@@ -8668,30 +8668,6 @@
   {
    "group": "other",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 401,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "omarchy-mac-boot: add arm64.nomte kernel cmdline guard for apple,t8142",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/401",
-   "owner": "jasondockery",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "ad0d387d199e1d5c24628b9b37ef27b3b6f35c42",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2026-12-28"
-  },
-  {
-   "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 406,
    "draft": false,
    "state": "ready to merge",
@@ -8700,7 +8676,7 @@
    "owner": "fraction12",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -8708,10 +8684,10 @@
    "can_merge": true,
    "sha": "727c2d5db24e77f1ced413ff0d8f0c439d7e0373",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   {
    "group": "other",
@@ -8780,10 +8756,10 @@
    "can_merge": true,
    "sha": "3d6b7c9a286413118b4641756a67710acf7822a2",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "group": "other",
@@ -8804,10 +8780,10 @@
    "can_merge": true,
    "sha": "89f0515419f94a746d4dc09bc1bf58a0171728b2",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on scottjones to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "group": "other",
@@ -10464,6 +10440,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-28"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 401,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "omarchy-mac-boot: add arm64.nomte kernel cmdline guard for apple,t8142",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/401",
+   "owner": "jasondockery",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "changes requested",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by maralcbr",
+   "can_merge": false,
+   "sha": "ad0d387d199e1d5c24628b9b37ef27b3b6f35c42",
+   "evidence": "",
+   "waiting": "Waiting on jasondockery to address the changes maralcbr asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-30"
   },
   {
    "group": "other",
