@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 18:06 UTC",
+ "generated": "2026-12-30 18:25 UTC",
  "rows": [
   {
    "group": "team",
@@ -816,6 +816,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-25"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 337,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "omarchy-mac: restore 5-second audio suspend timeout on J313",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/337",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "04fb1e879571f4708ebea204775f992321d7e026",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-30"
   },
   {
    "group": "team",
@@ -2520,30 +2544,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-29"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 337,
-   "draft": false,
-   "state": "waiting",
-   "title": "omarchy-mac: restore 5-second audio suspend timeout on J313",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/337",
-   "owner": "malik-na",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "04fb1e879571f4708ebea204775f992321d7e026",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-30"
   },
   {
    "group": "team",
@@ -7667,7 +7667,7 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/463",
    "owner": "ZaneRamseyGP",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "not required",
    "maclab": "",
    "maclab_title": "",
