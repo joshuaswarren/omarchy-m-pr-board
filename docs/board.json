@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 03:25 UTC",
+ "generated": "2026-12-30 03:39 UTC",
  "rows": [
   {
    "group": "team",
@@ -5859,6 +5859,30 @@
   },
   {
    "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 915,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "installer: check startup and resume Recovery from Partitions",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/915",
+   "owner": "amd-willpalacek",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "9004fd888773bb9baeacbfdbc6f827af766dfe20",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-30"
+  },
+  {
+   "group": "contributor",
    "repo": "omacom/linux-aurora",
    "number": 284,
    "draft": false,
@@ -7392,30 +7416,6 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-29"
-  },
-  {
-   "group": "contributor",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 915,
-   "draft": false,
-   "state": "waiting",
-   "title": "installer: check startup and resume Recovery from Partitions",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/915",
-   "owner": "amd-willpalacek",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Checks running",
-   "blocker": "Checks still running",
-   "can_merge": false,
-   "sha": "51a58dd03d561a519b04b760352c841de4c25f5a",
-   "evidence": "",
-   "waiting": "Waiting on CI to finish",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-30"
   },
   {
    "group": "contributor",
