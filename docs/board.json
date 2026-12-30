@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 17:39 UTC",
+ "generated": "2026-12-30 18:06 UTC",
  "rows": [
   {
    "group": "team",
@@ -2476,30 +2476,6 @@
   {
    "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
-   "number": 337,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "omarchy-mac: restore 5-second audio suspend timeout on J313",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/337",
-   "owner": "malik-na",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "3d8c041fba0ad0530746c83318933b572fa02283",
-   "evidence": "",
-   "waiting": "Waiting on malik-na to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-27"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/omarchy-mac-pkgs",
    "number": 345,
    "draft": false,
    "state": "needs fixes",
@@ -2544,6 +2520,30 @@
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-29"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 337,
+   "draft": false,
+   "state": "waiting",
+   "title": "omarchy-mac: restore 5-second audio suspend timeout on J313",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/337",
+   "owner": "malik-na",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "04fb1e879571f4708ebea204775f992321d7e026",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-30"
   },
   {
    "group": "team",
@@ -7151,7 +7151,7 @@
    "waiting": "Waiting on only21mil to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-25"
+   "updated": "2026-12-30"
   },
   {
    "group": "contributor",
@@ -7651,6 +7651,30 @@
    "blocker": "Draft",
    "can_merge": false,
    "sha": "7bc3bb259b71c0b5b53c270ad9adecd6667c08ab",
+   "evidence": "",
+   "waiting": "Waiting on ZaneRamseyGP to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-30"
+  },
+  {
+   "group": "contributor",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 463,
+   "draft": true,
+   "state": "held",
+   "title": "Guard retained M1 Touch ID options and preserve the J313 microphone",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/463",
+   "owner": "ZaneRamseyGP",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "577a19f9666395bc1121573eb7594e0e1af7c626",
    "evidence": "",
    "waiting": "Waiting on ZaneRamseyGP to mark it ready",
    "act": false,
@@ -10031,7 +10055,7 @@
    "waiting": "Waiting on kaczordodgers to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   {
    "group": "other",
