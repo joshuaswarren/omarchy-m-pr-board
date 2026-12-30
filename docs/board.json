@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 04:24 UTC",
+ "generated": "2026-12-30 05:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -5403,6 +5403,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 727,
+   "draft": true,
+   "state": "held",
+   "title": "carry.toml: light sleep while a MagSafe charger supplies the 15-inch M2 Air and 14-inch M1 Max (aurora-7.3.0-23)",
+   "url": "https://github.com/omacom/linux-aurora/pull/727",
+   "owner": "scottjones",
+   "merge": "mergeable",
+   "checks": "none",
+   "approvals": "not required",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "d803cbac4b37f35da6eb5df369e008fda2f3d45e",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-30"
+  },
+  {
+   "group": "team",
    "repo": "omacom/mesa",
    "number": 7,
    "draft": true,
@@ -7427,7 +7451,7 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/745",
    "owner": "tuxpepe1893",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "failing: Portable checks",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
