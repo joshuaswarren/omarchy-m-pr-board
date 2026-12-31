@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 16:24 UTC",
+ "generated": "2026-12-31 16:38 UTC",
  "rows": [
   {
    "group": "team",
@@ -980,7 +980,7 @@
    "can_merge": true,
    "sha": "ea4359e0e19d2e679db85a96a9e3a02262ff534a",
    "evidence": "",
-   "waiting": "Waiting on maralcbr to merge",
+   "waiting": "Waiting on a maintainer to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-31"
@@ -5711,7 +5711,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   {
    "group": "contributor",
@@ -6460,6 +6460,30 @@
   {
    "group": "contributor",
    "repo": "aurora-silicon/aurora-installer",
+   "number": 913,
+   "draft": false,
+   "state": "needs review",
+   "title": "installer: resume verified APFS startup volume setup",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/913",
+   "owner": "amd-willpalacek",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "approved by 1",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "af32a0b66c46b14e73397f283d28c965d756d1e9",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-31"
+  },
+  {
+   "group": "contributor",
+   "repo": "aurora-silicon/aurora-installer",
    "number": 946,
    "draft": false,
    "state": "needs review",
@@ -6741,30 +6765,6 @@
    "sha": "3a33f9dd0ce1c8f8a6a9320833fe5354a1222759",
    "evidence": "",
    "waiting": "Waiting on maple-quartz18 to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-31"
-  },
-  {
-   "group": "contributor",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 913,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "installer: resume verified APFS startup volume setup",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/913",
-   "owner": "amd-willpalacek",
-   "merge": "conflicts",
-   "checks": "passing",
-   "approvals": "approved by 2",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
-   "can_merge": false,
-   "sha": "60801d9998040c1e812ff23d69400ff664c00757",
-   "evidence": "",
-   "waiting": "Waiting on amd-willpalacek to fix the conflicts",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-31"
