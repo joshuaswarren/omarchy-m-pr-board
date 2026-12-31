@@ -2,8 +2,11 @@
 Can merge now: silicon-aurora-installer 550, 558, 678, 679, 688, 689, 729, 731, 732, 733, 740, 741, and 91 more.
 Stuck team PRs, and the one thing each needs. Those waiting on a review or a maintainer come first:
 PR silicon-aurora-installer 806 by RyanTheTide: Needs an approving review.
+PR silicon-aurora-installer 846 by RyanTheTide: Needs an approving review.
+PR silicon-aurora-installer 865 by RyanTheTide: Needs an approving review.
 PR silicon-aurora-installer 870 by RyanTheTide: Needs an approving review.
 PR silicon-aurora-installer 872 by RyanTheTide: Needs an approving review.
+PR silicon-aurora-installer 873 by RyanTheTide: Needs an approving review.
 PR silicon-aurora-installer 889 by RyanTheTide: Needs an approving review.
 PR silicon-aurora-installer 933 by DjDeveloperr: Needs an approving review.
 PR silicon-aurora-installer 938 by DjDeveloperr: Needs an approving review.
@@ -18,9 +21,6 @@ PR linux-aurora 262 by RyanTheTide: Needs an approving review.
 PR linux-aurora 270 by DjDeveloperr: Needs an approving review.
 PR linux-aurora 283 by erykwieliczko: Needs an approving review.
 PR linux-aurora 348 by satchlj: Needs an approving review.
-PR linux-aurora 359 by joshuaswarren: Needs an approving review.
-PR linux-aurora 457 by scottjones: Needs an approving review.
-PR installer 115 by maralcbr: Needs an approving review.
-...and 57 more on the board.
-122 team drafts are not listed.
+...and 61 more on the board.
+118 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
