@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 14:26 UTC",
+ "generated": "2026-12-31 15:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -8010,7 +8010,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "d36a0162a4b1aa4f0341a8fc1cc80069bb07f9fe",
+   "sha": "2c6ded6164c646543bbee7175e3c392f903c7d26",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
@@ -8460,7 +8460,7 @@
    "owner": "kaczordodgers",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -8468,7 +8468,7 @@
    "can_merge": true,
    "sha": "b75c1e7965bf24dd2d25654cf372e63ee542c09e",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-31"
@@ -8484,7 +8484,7 @@
    "owner": "kaczordodgers",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "not required",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -8492,7 +8492,7 @@
    "can_merge": true,
    "sha": "89e4b4b124be86fee4498f5cebb66e97cc3fdbfc",
    "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "waiting": "Waiting on maralcbr to merge",
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-31"
