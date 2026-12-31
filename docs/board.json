@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 05:22 UTC",
+ "generated": "2026-12-31 05:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -576,6 +576,30 @@
    "act": true,
    "rc_blocker": "no",
    "updated": "2026-12-26"
+  },
+  {
+   "group": "team",
+   "repo": "omacom/linux-aurora",
+   "number": 731,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "carry.toml: deep sleep, display, Secure Enclave and M3 Max JPEG fixes (aurora-7.3.0-24)",
+   "url": "https://github.com/omacom/linux-aurora/pull/731",
+   "owner": "scottjones",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 1",
+   "maclab": "not run",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "f2ef786fbef89064d963d57edefd3b8545b41a65",
+   "evidence": "",
+   "waiting": "Waiting on a maintainer to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-31"
   },
   {
    "group": "team",
@@ -2325,30 +2349,6 @@
    "sha": "d78a22ce0688db096c6fd51d5461def64ba37502",
    "evidence": "",
    "waiting": "Waiting on themartiano to fix the conflicts",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-31"
-  },
-  {
-   "group": "team",
-   "repo": "omacom/linux-aurora",
-   "number": 731,
-   "draft": false,
-   "state": "needs fixes",
-   "title": "carry.toml: deep sleep, display, Secure Enclave and M3 Max JPEG fixes (aurora-7.3.0-24)",
-   "url": "https://github.com/omacom/linux-aurora/pull/731",
-   "owner": "scottjones",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "changes requested",
-   "maclab": "not run",
-   "maclab_title": "",
-   "kind": "Changes requested",
-   "blocker": "Changes requested by maralcbr",
-   "can_merge": false,
-   "sha": "a0cade1c6a65615a80df0bf1e597ab47dbed861d",
-   "evidence": "",
-   "waiting": "Waiting on scottjones to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-31"

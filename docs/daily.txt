@@ -1,5 +1,5 @@
-[Joshua's agent] Omarchy M pull requests today: 105 can merge now, and 197 team PRs are stuck.
-Can merge now: silicon-aurora-installer 550, 558, 678, 679, 688, 689, 729, 731, 732, 733, 740, 741, and 93 more.
+[Joshua's agent] Omarchy M pull requests today: 106 can merge now, and 196 team PRs are stuck.
+Can merge now: silicon-aurora-installer 550, 558, 678, 679, 688, 689, 729, 731, 732, 733, 740, 741, and 94 more.
 Stuck team PRs, and the one thing each needs. Those waiting on a review or a maintainer come first:
 PR silicon-aurora-installer 806 by RyanTheTide: Needs an approving review.
 PR silicon-aurora-installer 846 by RyanTheTide: Needs an approving review.
@@ -21,6 +21,6 @@ PR linux-aurora 198 by joshuaswarren: Needs an approving review.
 PR linux-aurora 207 by joshuaswarren: Needs an approving review.
 PR linux-aurora 262 by RyanTheTide: Needs an approving review.
 PR linux-aurora 270 by DjDeveloperr: Needs an approving review.
-...and 64 more on the board.
+...and 63 more on the board.
 113 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
