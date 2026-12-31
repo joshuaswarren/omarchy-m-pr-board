@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 08:29 UTC",
+ "generated": "2026-12-31 08:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -2157,6 +2157,30 @@
    "sha": "8dbdf238624bcd46f961ba11f774cb0d9f3d8fce",
    "evidence": "",
    "waiting": "Waiting on RyanTheTide to fix the failing check: pr-text / pr-text",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2026-12-31"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 944,
+   "draft": false,
+   "state": "needs fixes",
+   "title": "helper: preserve real helper error domain and code in persisted job failures",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/944",
+   "owner": "RyanTheTide",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "changes requested",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by sithglan",
+   "can_merge": false,
+   "sha": "d4b9aa88a7501a3b1796fe34411bdf2154a911e4",
+   "evidence": "",
+   "waiting": "Waiting on RyanTheTide to address the changes sithglan asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2026-12-31"
