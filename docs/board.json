@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 06:37 UTC",
+ "generated": "2026-12-31 07:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -1291,6 +1291,30 @@
    "blocker": "Needs an approving review",
    "can_merge": false,
    "sha": "4afc315864d0756fb15e9b1924b02b65dc11e910",
+   "evidence": "",
+   "waiting": "Waiting on Acelogic for an approving review",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2026-12-31"
+  },
+  {
+   "group": "team",
+   "repo": "aurora-silicon/aurora-installer",
+   "number": 942,
+   "draft": false,
+   "state": "needs review",
+   "title": "firmware: preserve Bluetooth board names when removing ES2 suffix",
+   "url": "https://github.com/aurora-silicon/aurora-installer/pull/942",
+   "owner": "DjDeveloperr",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "approved by 2",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Needs review",
+   "blocker": "Needs an approving review",
+   "can_merge": false,
+   "sha": "1852cb0d07946f64c1be1a662643d12e8e13d608",
    "evidence": "",
    "waiting": "Waiting on Acelogic for an approving review",
    "act": true,
@@ -4755,30 +4779,6 @@
   },
   {
    "group": "team",
-   "repo": "aurora-silicon/aurora-installer",
-   "number": 942,
-   "draft": true,
-   "state": "held",
-   "title": "firmware: preserve Bluetooth board names when removing ES2 suffix",
-   "url": "https://github.com/aurora-silicon/aurora-installer/pull/942",
-   "owner": "DjDeveloperr",
-   "merge": "mergeable",
-   "checks": "running",
-   "approvals": "none yet",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "Draft",
-   "blocker": "Draft",
-   "can_merge": false,
-   "sha": "1852cb0d07946f64c1be1a662643d12e8e13d608",
-   "evidence": "",
-   "waiting": "Waiting on DjDeveloperr to mark it ready",
-   "act": false,
-   "rc_blocker": "no",
-   "updated": "2026-12-31"
-  },
-  {
-   "group": "team",
    "repo": "omacom/linux-aurora",
    "number": 122,
    "draft": true,
@@ -7535,7 +7535,7 @@
    "waiting": "Waiting on Sedmio to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   {
    "group": "contributor",
