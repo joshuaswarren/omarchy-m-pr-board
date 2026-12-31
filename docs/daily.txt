@@ -21,6 +21,6 @@ PR linux-aurora 110 by chriskearney: Needs an approving review.
 PR linux-aurora 155 by LiamRay11: Needs an approving review.
 PR linux-aurora 192 by joshuaswarren: Needs an approving review.
 PR linux-aurora 197 by joshuaswarren: Needs an approving review.
-...and 67 more on the board.
-107 team drafts are not listed.
+...and 68 more on the board.
+106 team drafts are not listed.
 All PRs and what each needs: https://joshuaswarren.github.io/omarchy-m-pr-board/
