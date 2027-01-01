@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 09:23 UTC",
+ "generated": "2027-01-01 09:37 UTC",
  "rows": [
   {
    "group": "team",
@@ -1548,7 +1548,7 @@
    "owner": "DjDeveloperr",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "none yet",
+   "approvals": "approved by 2",
    "maclab": "",
    "maclab_title": "",
    "kind": "Needs review",
