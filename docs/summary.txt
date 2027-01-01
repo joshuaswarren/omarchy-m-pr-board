@@ -2,6 +2,6 @@
 Can merge now: silicon-aurora-installer 550, 678, 679, 688, 689, 729, 731, 732, 733, 740, 741, 742, and 105 more.
 Needs review (82): silicon-aurora-installer 165, 397, 955, 958, 959, 960, 961, 962, 964, 965, 966, 967, and 70 more.
 Branch rules (5): linux-aurora 257, 481, 488, 490, 491.
-Waiting on the author or a run: Draft 127, Merge conflicts 82, Changes requested 30, Failing check 12.
+Waiting on the author or a run: Draft 127, Merge conflicts 81, Changes requested 31, Failing check 12.
 Team 201, existing contributors 116, everyone else 138.
 Each PR and what it needs: https://joshuaswarren.github.io/omarchy-m-pr-board/

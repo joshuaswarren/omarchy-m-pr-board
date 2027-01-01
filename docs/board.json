@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 11:37 UTC",
+ "generated": "2027-01-01 13:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -3370,17 +3370,17 @@
    "title": "Apple Silicon GPU & Web parity: enable Chromium Skia Graphite and ANGLE Vulkan on Apple Silicon",
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/391",
    "owner": "themartiano",
-   "merge": "conflicts",
-   "checks": "passing",
+   "merge": "mergeable",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
-   "kind": "Merge conflicts",
-   "blocker": "Merge conflicts with the base branch",
+   "kind": "Changes requested",
+   "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "084b0ef45ce72d154d058d64ef5a65ab4a178ce3",
+   "sha": "98eef5958cdd12d344eb9b74885b023934f11ef1",
    "evidence": "",
-   "waiting": "Waiting on themartiano to fix the conflicts",
+   "waiting": "Waiting on themartiano to address the changes maralcbr asked for",
    "act": false,
    "rc_blocker": "no",
    "updated": "2027-01-01"
