@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 23:07 UTC",
+ "generated": "2027-01-01 23:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -3467,14 +3467,14 @@
    "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/480",
    "owner": "scottjones",
    "merge": "mergeable",
-   "checks": "passing",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
    "blocker": "Changes requested by maralcbr",
    "can_merge": false,
-   "sha": "847f0abd64b107b41d3eddf9b744e88d4fdccd00",
+   "sha": "678da1391d16a82512e2ebf68464a049d04f926d",
    "evidence": "",
    "waiting": "Waiting on scottjones to address the changes maralcbr asked for",
    "act": false,
@@ -8130,7 +8130,7 @@
    "kind": "None",
    "blocker": "None: can merge now",
    "can_merge": true,
-   "sha": "b9b47724a33c748d40a7de0975bd8fcfcdfdab55",
+   "sha": "eda5dfa4f07289b08c6eb3f1b97ac0db7285f1a0",
    "evidence": "",
    "waiting": "Waiting on a maintainer to merge",
    "act": true,
