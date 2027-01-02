@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 01:22 UTC",
+ "generated": "2027-01-02 01:39 UTC",
  "rows": [
   {
    "group": "team",
@@ -252,7 +252,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "approved by 2",
+   "approvals": "approved by 3",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -263,7 +263,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -516,7 +516,7 @@
    "owner": "RyanTheTide",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "approved by 1",
+   "approvals": "approved by 2",
    "maclab": "",
    "maclab_title": "",
    "kind": "None",
@@ -527,7 +527,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -671,7 +671,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -4715,7 +4715,7 @@
    "url": "https://github.com/omacom/omarchy-mac-installer/pull/387",
    "owner": "scottjones",
    "merge": "mergeable",
-   "checks": "running",
+   "checks": "passing",
    "approvals": "none yet",
    "maclab": "",
    "maclab_title": "",
@@ -5063,7 +5063,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "group": "contributor",
@@ -8643,30 +8643,6 @@
   },
   {
    "group": "other",
-   "repo": "omacom/omarchy-mac-pkgs",
-   "number": 525,
-   "draft": false,
-   "state": "ready to merge",
-   "title": "Document baseline receipts, scenario matrices, and deterministic test graduation",
-   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/525",
-   "owner": "marcalc",
-   "merge": "mergeable",
-   "checks": "passing",
-   "approvals": "not required",
-   "maclab": "",
-   "maclab_title": "",
-   "kind": "None",
-   "blocker": "None: can merge now",
-   "can_merge": true,
-   "sha": "f688ff420c380f380764abaa0a1e9bab35ff4220",
-   "evidence": "",
-   "waiting": "Waiting on maralcbr and scottjones to merge",
-   "act": true,
-   "rc_blocker": "no",
-   "updated": "2027-01-02"
-  },
-  {
-   "group": "other",
    "repo": "aurora-silicon/aurora-installer",
    "number": 755,
    "draft": false,
@@ -10557,6 +10533,30 @@
    "sha": "4940bd738ca67655a248a09991c56232b548308e",
    "evidence": "",
    "waiting": "Waiting on marcalc to address the changes scottjones asked for",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2027-01-02"
+  },
+  {
+   "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 525,
+   "draft": false,
+   "state": "waiting",
+   "title": "Document baseline receipts, scenario matrices, and deterministic test graduation",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/525",
+   "owner": "marcalc",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Checks running",
+   "blocker": "Checks still running",
+   "can_merge": false,
+   "sha": "566ec6041c6f9f01e0772fa7f0d771cc769debaa",
+   "evidence": "",
+   "waiting": "Waiting on CI to finish",
    "act": false,
    "rc_blocker": "no",
    "updated": "2027-01-02"
