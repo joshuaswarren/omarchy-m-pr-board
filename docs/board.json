@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 15:37 UTC",
+ "generated": "2027-01-02 16:07 UTC",
  "rows": [
   {
    "group": "team",
@@ -2675,14 +2675,14 @@
    "url": "https://github.com/aurora-silicon/aurora-installer/pull/988",
    "owner": "DjDeveloperr",
    "merge": "mergeable",
-   "checks": "failing: macOS checks",
+   "checks": "running",
    "approvals": "changes requested",
    "maclab": "",
    "maclab_title": "",
    "kind": "Changes requested",
    "blocker": "Changes requested by aurora-silicon-review",
    "can_merge": false,
-   "sha": "c700958da663d229ac259ebb8f12263593c4495f",
+   "sha": "541fa0616c0dc8670beeff8e38703539cd9eea12",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr to address the changes aurora-silicon-review asked for",
    "act": false,
@@ -4098,7 +4098,7 @@
    "kind": "Draft",
    "blocker": "Draft",
    "can_merge": false,
-   "sha": "72820b334ff3f33f25f55bc838016384c1641e54",
+   "sha": "d64ba86d3b28509c797205d46a5d0561d975eaea",
    "evidence": "",
    "waiting": "Waiting on DjDeveloperr to mark it ready",
    "act": false,
@@ -7679,7 +7679,7 @@
    "waiting": "Waiting on ZaneRamseyGP to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "group": "contributor",
@@ -10578,7 +10578,7 @@
    "kind": "Changes requested",
    "blocker": "Changes requested by DjDeveloperr, sithglan",
    "can_merge": false,
-   "sha": "a26171ec1971148e0d36cfbd21e1b86ff18fb9b7",
+   "sha": "d7777c0be778a23efbd1d86827e5b82a0a998972",
    "evidence": "",
    "waiting": "Waiting on hanthor to address the changes DjDeveloperr, sithglan asked for",
    "act": false,
