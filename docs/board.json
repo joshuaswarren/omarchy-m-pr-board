@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 00:38 UTC",
+ "generated": "2027-01-02 01:22 UTC",
  "rows": [
   {
    "group": "team",
@@ -695,7 +695,7 @@
    "waiting": "Waiting on Acelogic to merge",
    "act": true,
    "rc_blocker": "no",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -3671,7 +3671,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -3863,7 +3863,7 @@
    "waiting": "Waiting on RyanTheTide to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -4707,6 +4707,30 @@
   },
   {
    "group": "team",
+   "repo": "omacom/omarchy-mac-installer",
+   "number": 387,
+   "draft": true,
+   "state": "held",
+   "title": "Add \"Upgrade Firmware to 27.2\" for Macs already running Omarchy",
+   "url": "https://github.com/omacom/omarchy-mac-installer/pull/387",
+   "owner": "scottjones",
+   "merge": "mergeable",
+   "checks": "running",
+   "approvals": "none yet",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "Draft",
+   "blocker": "Draft",
+   "can_merge": false,
+   "sha": "a62bdb27b7664a3fde3440389a830df25a680380",
+   "evidence": "",
+   "waiting": "Waiting on scottjones to mark it ready",
+   "act": false,
+   "rc_blocker": "no",
+   "updated": "2027-01-02"
+  },
+  {
+   "group": "team",
    "repo": "omacom/omarchy-mac-pkgs",
    "number": 6,
    "draft": true,
@@ -4908,7 +4932,7 @@
    "owner": "scottjones",
    "merge": "mergeable",
    "checks": "passing",
-   "approvals": "changes requested",
+   "approvals": "approved by 1",
    "maclab": "",
    "maclab_title": "",
    "kind": "Draft",
@@ -4919,7 +4943,7 @@
    "waiting": "Waiting on scottjones to mark it ready",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "group": "team",
@@ -8619,6 +8643,30 @@
   },
   {
    "group": "other",
+   "repo": "omacom/omarchy-mac-pkgs",
+   "number": 525,
+   "draft": false,
+   "state": "ready to merge",
+   "title": "Document baseline receipts, scenario matrices, and deterministic test graduation",
+   "url": "https://github.com/omacom/omarchy-mac-pkgs/pull/525",
+   "owner": "marcalc",
+   "merge": "mergeable",
+   "checks": "passing",
+   "approvals": "not required",
+   "maclab": "",
+   "maclab_title": "",
+   "kind": "None",
+   "blocker": "None: can merge now",
+   "can_merge": true,
+   "sha": "f688ff420c380f380764abaa0a1e9bab35ff4220",
+   "evidence": "",
+   "waiting": "Waiting on maralcbr and scottjones to merge",
+   "act": true,
+   "rc_blocker": "no",
+   "updated": "2027-01-02"
+  },
+  {
+   "group": "other",
    "repo": "aurora-silicon/aurora-installer",
    "number": 755,
    "draft": false,
@@ -10511,7 +10559,7 @@
    "waiting": "Waiting on marcalc to address the changes scottjones asked for",
    "act": false,
    "rc_blocker": "no",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "group": "other",
